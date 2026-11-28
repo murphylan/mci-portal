@@ -1,0 +1,11 @@
+name = "mci-portal"
+compatibility_date = "2026-09-26"
+compatibility_flags = ["nodejs_compat"]
+keep_names = false
+
+# 部署方式（OpenNext + Cloudflare Workers）：
+#   bash deploy-prod.sh
+#
+# 线上绑定（勿删）：
+# - ASSETS (assets)
+# - IMAGES (images)

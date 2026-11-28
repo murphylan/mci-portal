@@ -1,0 +1,2637 @@
+{
+  "Metadata": {
+    "rootTitle": "Murphy 云 - WorkSync 文档协作与更多在线工具",
+    "rootDescription": "Murphy 云：WorkSync 项目文档与协作平台（主力，含文档、任务、PlantUML、AI 图表助手与协作白板），Sign 活动互动平台（签到、投票、抽奖、表单），小卒 — 中国象棋 AI 辅助平台（实时分析、走法建议与在线对弈），小商城 H5 移动电商，以及 TimeSlot 课外学习预约系统。按需访问对应子站即可使用。",
+    "ogTitle": "Murphy 云 - WorkSync 文档协作与更多在线工具",
+    "ogDescription": "WorkSync 项目文档与协作；Sign 活动互动；小卒象棋 AI；小商城 H5 电商；TimeSlot 课程预约。",
+    "twitterTitle": "Murphy 云 - WorkSync 文档协作与更多在线工具",
+    "twitterDescription": "WorkSync 文档协作；Sign 活动互动；小卒象棋 AI；小商城 H5 电商与 TimeSlot 课程预约等在线 SaaS。",
+    "worksyncTitle": "WorkSync — 项目文档与协作平台",
+    "worksyncDescription": "文档集中、任务管理、PlantUML 技术图表、协作白板，一站式项目协作，让团队专注交付。",
+    "xiaozuTitle": "小卒 — 中国象棋智能辅助平台",
+    "xiaozuDescription": "小卒：为棋友打造的 AI 教练与实战伙伴。手动同步（任何平台开箱即用）、投屏自动识别（本地 sidecar 每秒识别整盘），还能一键生成链接约棋友远程实时对战，落子前先替你点亮最优的那一手。",
+    "shoppingTitle": "小商城 — H5 移动电商平台",
+    "shoppingDescription": "按手机屏幕设计的 H5 商城：商品与分类、可分享的搜索链接、在浏览器本地持久化的购物车、可在后台配置的首页，以及商品管理后台。Next.js 16 + PostgreSQL，支持容器化私有部署。",
+    "timeslotTitle": "TimeSlot — 独立从业者预约 SaaS",
+    "timeslotDescription": "为独立私教、心理咨询师与家教做的极简预约工具：注册即拥有公开预约小站（链接 + 二维码），学员自助选服务、挑时段；你在后台维护服务、可约时间、预约与客户，平台只收订阅费，钱不经过平台。"
+  },
+  "Xiaozu": {
+    "nav": {
+      "usage": "使用方式",
+      "capabilities": "核心能力",
+      "backHome": "返回首页"
+    },
+    "hero": {
+      "eyebrow": "小卒",
+      "title": "中国象棋智能辅助平台",
+      "tagline": "小卒过河顶大车",
+      "description": "为每一位热爱象棋的人，备一位随身的 AI 教练与实战伙伴。落子之前，先替你读懂局势、点亮最优的那一手——对弈更有底气，复盘更看得透，棋艺在一局一局中稳稳精进。",
+      "openChess": "开始下棋",
+      "learnUsage": "了解使用方式"
+    },
+    "usage": {
+      "eyebrow": "使用方式",
+      "title": "三种方式，任你选择",
+      "lead": "无论你在什么平台下棋，小卒都能接得上：既能手动录入、零依赖开箱即用，也能投屏后每秒自动识别整盘、直接告诉你该走哪一步；想找人对弈，还能一键生成链接，约棋友远程实时开战。",
+      "methods": [
+        {
+          "index": "01",
+          "title": "手动同步",
+          "badge": "内置 · 开箱即用",
+          "summary": "在小卒的 Web 棋盘上，模仿对手一手，引擎实时给出推荐。",
+          "bullets": [
+            "任何平台都适用，微信小程序，如：天天象棋、JJ 象棋等皆可",
+            "无需安装任何额外工具，零依赖",
+            "仅需模仿对手一手，局面即时同步",
+            "引擎实时分析并推荐你方最佳着法"
+          ]
+        },
+        {
+          "index": "02",
+          "title": "投屏自动识别",
+          "badge": "本地 sidecar",
+          "summary": "手机投屏到电脑，本地 sidecar 每秒截屏识别整盘，自动同步到 Web 并直接给出你方着法。",
+          "bullets": [
+            "手机正常下棋，每约 1 秒自动识别整盘局面",
+            "自动同步到 Web，无需手动录入",
+            "任意局面、残棋都支持，不必从第一步开始",
+            "永远指导你方，红黑自动换边免配置"
+          ]
+        },
+        {
+          "index": "03",
+          "title": "实时远程对战",
+          "badge": "扫码即玩 · 可 AI 代走",
+          "summary": "生成一个链接或二维码发给棋友，对方点开即入座，两人实时远程对弈；发起方还能随时切到 AI 代走。",
+          "bullets": [
+            "分享链接或二维码，对方无需安装、点开即入座",
+            "两端实时同步，落子即刻可见，如同面对面",
+            "发起方可随时开启 AI 代走，由引擎替你应对",
+            "异地棋友、远程约棋，随开随下"
+          ]
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "核心能力",
+      "title": "落子之外，它还懂棋",
+      "items": [
+        {
+          "title": "AI 教练",
+          "desc": "基于 Pikafish 引擎的实时局面分析，随身讲解每一步的优劣。"
+        },
+        {
+          "title": "最优着法",
+          "desc": "落子之前先点亮最强的那一手，对弈更有底气。"
+        },
+        {
+          "title": "自动代走",
+          "desc": "投屏模式下识别你方局面，直接告诉你该走哪一步。"
+        },
+        {
+          "title": "在线对弈",
+          "desc": "创建房间与棋友在线对局，随时开一盘。"
+        }
+      ]
+    },
+    "cta": {
+      "title": "现在就开一盘",
+      "lead": "选择适合你的使用方式，让小卒陪你把每一步都走稳。",
+      "action": "开始下棋",
+      "contact": "联系我们"
+    }
+  },
+  "LocaleSwitcher": {
+    "label": "语言",
+    "zh": "中文",
+    "en": "English"
+  },
+  "Common": {
+    "brand": "Murphy 云",
+    "contact": "预约咨询",
+    "learnMore": "了解更多",
+    "consultNow": "立即预约",
+    "productOverview": "产品总览",
+    "openProduct": "打开线上产品",
+    "pendingShots": {
+      "title": "本页待补图片",
+      "lead": "以下截图槽位还没有图，页面当前显示占位框。把文件按下表路径放到 public/ 下，再把 lib/product-shots.ts 里对应的 available 改成 true，页面即自动显示真实截图。",
+      "path": "文件路径",
+      "size": "建议尺寸",
+      "what": "该拍什么"
+    }
+  },
+  "Booking": {
+    "title": "预约咨询",
+    "description": "挑一个你方便的时段，我们按约定的时间聊。",
+    "serviceLabel": "预约服务",
+    "bookCta": "去预约",
+    "bookHint": "点开后是 Murphy 云在 TimeSlot 上的预约小站，自己选时段提交即可，不用来回确认。",
+    "bookHintFallback": "这一项还没单独开服务，会跳到预约小站首页，在服务列表里挑一个最接近的即可。",
+    "orContact": "或直接联系",
+    "email": "邮箱",
+    "phone": "电话 / 微信",
+    "sendEmail": "发送邮件",
+    "call": "拨打电话",
+    "tipTitle": "温馨提示",
+    "tipBody": "工作时间：周一至周五 9:00 - 18:00，其他时间可发送邮件或添加微信咨询",
+    "services": {
+      "general": "软件及行业咨询",
+      "dpp": "DPP 数字产品护照落地咨询",
+      "worksync": "WorkSync 文档协作演示",
+      "workgraph": "WorkGraph 任务图演示",
+      "sign": "Sign 活动互动方案咨询",
+      "shopping": "小商城 H5 电商咨询",
+      "timeslot": "TimeSlot 预约小站开通",
+      "enterprise": "企业私有化部署咨询"
+    }
+  },
+  "Footer": {
+    "description": "WorkSync 项目文档与协作平台为主力产品；并提供 Sign 活动互动平台、小卒象棋 AI 辅助、小商城 H5 电商与 TimeSlot 课程预约等在线服务。",
+    "products": "产品",
+    "freeApps": "免费 App",
+    "enterprise": "企业 / 私有化方案",
+    "dpp": "DPP 落地工程",
+    "workgraph": "WorkGraph（任务图，新）",
+    "contact": "联系我们",
+    "madeWith": "Made with love by Murphy",
+    "productTitles": {
+      "worksync": "WorkSync（文档与协作）",
+      "sign": "Sign（活动互动平台）",
+      "chess": "小卒（象棋 AI 辅助）",
+      "shopping": "小商城（H5 电商）",
+      "timeslot": "TimeSlot（预约小站）"
+    }
+  },
+  "Login": {
+    "iframeTitle": "WorkSync 项目文档与协作平台"
+  },
+  "Home": {
+    "nav": {
+      "worksync": "WorkSync",
+      "xiaozu": "小卒",
+      "sign": "Sign",
+      "shopping": "小商城",
+      "timeslot": "TimeSlot",
+      "products": "产品总览",
+      "apps": "免费 App",
+      "enterprise": "企业方案",
+      "dpp": "DPP 落地",
+      "contact": "预约咨询"
+    },
+    "hero": {
+      "title": "Murphy 云",
+      "subtitle": "9+ 款产品，一站式云端解决方案",
+      "description": "文档协作 · 活动互动 · 象棋 AI · H5 商城 · 课程预约 — 为团队协作、企业活动、个人棋艺、在线购物与教育培训而生",
+      "explore": "探索产品",
+      "enterprise": "企业私有化方案",
+      "enterpriseHint": "需要私有化部署 / 源码授权？点上方查看企业方案。",
+      "contact": "联系我们",
+      "dppTile": "DPP 落地工程"
+    },
+    "dpp": {
+      "eyebrow": "DPP 落地工程",
+      "quote": "出口欧盟的产品，正在被要求带上一本可以扫码验证的数字身份。",
+      "lead": "ESPR 已经生效，动力电池率先执行，纺织、消费电子等行业分阶段跟进。我们把法规评估、数据架构与平台实施做成一条可交付的路径 —— 这是 Murphy 云正在承接的主营业务。",
+      "cta": "了解 DPP 落地工程",
+      "ctaSecondary": "查看自查工具",
+      "facts": {
+        "deadlineValue": "2027.02",
+        "deadlineLabel": "动力电池数字护照强制生效",
+        "stepsLabel": "从就绪度评估到上线的实施步骤",
+        "toolsLabel": "可直接使用的自查与开发工具"
+      }
+    },
+    "trust": [
+      {
+        "value": "9+ 款",
+        "label": "产品已上线运行"
+      },
+      {
+        "value": "一键",
+        "label": "私有化部署交付"
+      },
+      {
+        "value": "中英",
+        "label": "双语 · 深色模式"
+      },
+      {
+        "value": "现代",
+        "label": "简洁流畅体验"
+      }
+    ],
+    "preview": {
+      "worksync": "文档 · 看板 · 图表 · 白板 · AI",
+      "xiaozu": "AI 教练 · 自动代走 · 在线对弈",
+      "sign": "签到 · 投票 · 抽奖 · 表单",
+      "shopping": "商品 · 搜索 · 购物车",
+      "timeslot": "小站 · 时段 · 客户"
+    },
+    "sections": {
+      "audienceLabel": "适合",
+      "worksync": {
+        "flagship": "旗舰产品",
+        "subtitle": "项目文档与协作平台",
+        "description": "把文档管理、任务看板、PlantUML 技术图表、协作白板与 AI 图表助手放进同一个工作区，覆盖项目从启动到交付的协作需求。",
+        "audience": "产研、项目与交付团队",
+        "primary": "了解更多",
+        "secondary": "立即使用"
+      },
+      "xiaozu": {
+        "title": "小卒",
+        "subtitle": "中国象棋智能辅助平台",
+        "tagline": "小卒过河顶大车",
+        "description": "为每一位热爱象棋的人，备一位随身的 AI 教练与实战伙伴。落子之前，先替你读懂局势、点亮最优的那一手——对弈更有底气，复盘更看得透，棋艺在一局一局中稳稳精进。",
+        "audience": "棋友、教学与日常训练",
+        "primary": "了解更多",
+        "secondary": "开始下棋"
+      },
+      "sign": {
+        "subtitle": "活动互动平台",
+        "tagline": "Sign in. Stand out. 扫码集结，全场互动。",
+        "description": "签到、投票、抽奖、表单，覆盖企业活动最常见的四大互动需求。参与者无需下载 APP，手机扫码即可参与，大屏实时展示互动数据；组织者 3 分钟创建活动，一个短码贯穿全流程。",
+        "audience": "企业活动、年会与线下互动",
+        "primary": "了解更多",
+        "secondary": "创建活动"
+      },
+      "shopping": {
+        "title": "小商城",
+        "subtitle": "H5 移动电商平台",
+        "description": "按手机屏幕设计的 H5 商城：商品与分类浏览、可分享的搜索链接、在浏览器本地持久化的购物车，首页横幅与快捷入口都能在管理后台配置。",
+        "audience": "快速开店与移动端销售",
+        "primary": "了解更多",
+        "secondary": "进入商城"
+      },
+      "timeslot": {
+        "subtitle": "独立从业者预约 SaaS",
+        "description": "为独立私教、心理咨询师与家教做的极简预约工具。注册即拥有公开预约小站，一条链接、一张二维码，学员自助选服务、挑时段；服务、时段、预约与客户都在后台维护。",
+        "audience": "独立私教、咨询师与家教",
+        "primary": "了解更多",
+        "secondary": "打开预约小站"
+      },
+      "why": {
+        "title": "为什么选择 Murphy 云",
+        "description": "统一平台、现代技术、灵活部署——为不同规模的团队提供专业级工具",
+        "metricStack": "现代架构 · 稳定可靠",
+        "metricDeploy": "私有部署 · 数据自主",
+        "metricLocale": "中英双语 · 深色模式"
+      }
+    },
+    "features": {
+      "worksync": [
+        {
+          "title": "文档集中管理",
+          "desc": "Markdown 与富文本双模式，结构化目录与全文检索，告别散落在聊天群与邮件中的文档"
+        },
+        {
+          "title": "任务看板",
+          "desc": "看板 + 列表视图，按优先级与负责人组织任务，里程碑与迭代节奏清晰可追踪"
+        },
+        {
+          "title": "PlantUML 图表",
+          "desc": "内置编辑器支持时序图、类图、流程图、架构图，实时预览，图表直接嵌入文档"
+        },
+        {
+          "title": "AI 图表助手",
+          "desc": "用一句话描述需求，AI 即可生成完整 PlantUML 代码并一键应用到编辑器，流式输出、可中断与重新生成"
+        },
+        {
+          "title": "协作白板",
+          "desc": "手绘风格的协作白板，支持头脑风暴、评审与标注，远程会议也能指着图说"
+        },
+        {
+          "title": "数据安全",
+          "desc": "细粒度角色权限控制、操作日志全程审计、数据在线备份与一键还原"
+        }
+      ],
+      "chess": [
+        {
+          "title": "大师级棋力",
+          "desc": "开局、中局、残局皆稳，每一手建议都经得起推敲，像身边始终坐着一位高手"
+        },
+        {
+          "title": "实时局面洞察",
+          "desc": "边走边算，即时呈现局势优劣、胜负天平与推荐走法，所想即所见，一目了然"
+        },
+        {
+          "title": "一键自动代走",
+          "desc": "开启代走，小卒替你从容落子，你只需专注思考与学习——练习、陪练、复盘都更省心顺手"
+        },
+        {
+          "title": "在线对弈 · 随处畅玩",
+          "desc": "创建房间邀好友切磋，手机、平板、电脑随开随用，随时随地来一局"
+        }
+      ],
+      "sign": [
+        {
+          "title": "扫码签到",
+          "desc": "参与者扫码即签，大屏弹幕实时欢迎，自定义收集字段与白名单模式"
+        },
+        {
+          "title": "多样投票",
+          "desc": "简单投票、图文投票、候选人投票、PK 对决四种模板，结果实时可视化"
+        },
+        {
+          "title": "炫酷抽奖",
+          "desc": "转盘、老虎机、翻牌、九宫格四种动画模式，自定义奖品与中奖概率"
+        },
+        {
+          "title": "灵活表单",
+          "desc": "10+ 字段类型，提交前预览，CSV 一键导出，手机扫码填写即可"
+        }
+      ],
+      "shopping": [
+        {
+          "title": "商品与购物车",
+          "desc": "商品卡带分类标签，购物车可增删改数量、按库存上限封顶，合计实时算"
+        },
+        {
+          "title": "商品搜索",
+          "desc": "关键词搜索，关键词写进地址栏可分享；首页每个快捷入口就是一条预置关键词"
+        },
+        {
+          "title": "账号与管理后台",
+          "desc": "NextAuth v5 登录，管理员白名单由环境变量控制；商品与首页配置都在后台改"
+        },
+        {
+          "title": "H5 移动优先",
+          "desc": "专为手机端设计的紧凑布局，响应式适配各尺寸屏幕，随时随地下单"
+        }
+      ],
+      "timeslot": [
+        {
+          "title": "课程预约",
+          "desc": "按日期与时段浏览可用课程，一键预约，自动冲突检测与容量控制"
+        },
+        {
+          "title": "丰富课程体系",
+          "desc": "AP 课程、编程开发、竞赛培训等多类目支持，灵活配置课程与教师信息"
+        },
+        {
+          "title": "教师与学员管理",
+          "desc": "教师排课与学员预约记录全程可追溯，支持取消与改约操作"
+        },
+        {
+          "title": "移动端扫码预约",
+          "desc": "H5 移动优先设计，家长手机扫码即可为孩子预约课程，操作零门槛"
+        }
+      ],
+      "advantages": [
+        {
+          "title": "现代架构",
+          "desc": "前沿架构保障性能与稳定，持续迭代、快速交付，为团队提供专业级体验"
+        },
+        {
+          "title": "灵活部署",
+          "desc": "支持云端订阅与私有化部署，数据完全自主掌控，弹性扩展从容应对增长"
+        },
+        {
+          "title": "一站式平台",
+          "desc": "文档协作、活动互动、智能棋艺、H5 商城、课程预约等 9+ 款产品，统一品牌体验"
+        }
+      ]
+    }
+  },
+  "WorkSync": {
+    "brandSuffix": "Murphy 云",
+    "nav": {
+      "overview": "产品概览",
+      "features": "核心功能",
+      "contact": "联系我们"
+    },
+    "upgrade": {
+      "tag": "升级版",
+      "title": "WorkGraph — 把任务从清单变成一张图",
+      "desc": "同一套协作面，任务之间多了依赖 / 阻塞 / 引用三种语义边，还能被别的系统订阅。",
+      "cta": "了解 WorkGraph"
+    },
+    "tryNow": "立即体验",
+    "hero": {
+      "badge": "项目文档与协作平台",
+      "lead": "文档集中、任务看板、PlantUML、AI 助手、白板\n团队协作更高效",
+      "sublead": "一个项目一套工具，从启动到收尾全程陪伴；对内对齐团队，对外连接客户",
+      "open": "打开 WorkSync",
+      "learnMore": "了解更多",
+      "screenTitle": "WorkSync Dashboard",
+      "screenDesc": "项目协作平台 — 仪表盘、文档、任务、图表集中管理"
+    },
+    "zoom": {
+      "title": "全方位产品体验",
+      "lead": "从需求文档到任务交付，从技术图表到协作白板，一个平台覆盖项目全生命周期",
+      "screenTitle": "WorkSync 全景预览",
+      "screenDesc": "项目协作平台完整界面 — 仪表盘、文档、任务、图表一站式管理"
+    },
+    "why": {
+      "title": "为什么选择 WorkSync",
+      "lead": "云原生与容器化部署，让资料集中、进度透明、沟通有据可依"
+    },
+    "cta": {
+      "title": "准备好提升团队协作效率了吗？",
+      "lead": "立即体验 WorkSync，让文档、任务、图表在同一空间高效流转",
+      "action": "立即咨询",
+      "learnMore": "了解更多"
+    },
+    "highlights": [
+      "文档集中管理",
+      "任务看板",
+      "PlantUML 图表",
+      "AI 图表助手",
+      "协作白板",
+      "数据分析",
+      "权限管理"
+    ],
+    "features": [
+      {
+        "badge": "数据分析",
+        "title": "数据驱动决策",
+        "subtitle": "仪表盘总览",
+        "description": "项目全局一目了然：文档分类、任务状态、用户统计三大维度，搭配多时段活跃度分析，让团队效率看得见。",
+        "bullets": [
+          "文档分类与任务状态实时统计",
+          "用户活跃度多维分析",
+          "PlantUML 与白板使用趋势",
+          "团队工作量可视化"
+        ],
+        "screenTitle": "Dashboard 仪表盘",
+        "screenDesc": "多维度数据统计与可视化分析"
+      },
+      {
+        "badge": "知识管理",
+        "title": "文档集中管理",
+        "subtitle": "统一知识库",
+        "description": "设计文档、操作手册、规范与通知统一沉淀，树形结构组织、Markdown 在线编辑，媲美 Confluence 的文档体验。",
+        "bullets": [
+          "树形目录结构，支持多级文档组织",
+          "Markdown 在线编辑器，所见即所得",
+          "设计文档、手册、规范分类归档",
+          "精细化权限控制，读写分离"
+        ],
+        "screenTitle": "文档管理",
+        "screenDesc": "树形结构 + Markdown 编辑器"
+      },
+      {
+        "badge": "项目管理",
+        "title": "敏捷任务管理",
+        "subtitle": "看板与列表双视图",
+        "description": "任务分类、分配与状态跟踪，进度一目了然。看板视图拖拽操作，列表视图批量管理，项目管理能力向 Jira 看齐。",
+        "bullets": [
+          "三列看板：待办、进行中、已完成",
+          "优先级标记与颜色编码",
+          "列表与看板视图自由切换",
+          "任务分配与负责人管理"
+        ],
+        "screenTitle": "任务看板",
+        "screenDesc": "看板拖拽 + 列表批量管理"
+      },
+      {
+        "badge": "技术图表",
+        "title": "PlantUML 技术图表",
+        "subtitle": "代码生成图表",
+        "description": "时序图、类图、流程图、架构图一键生成，技术方案讨论与评审不再靠「口头描述」。",
+        "bullets": [
+          "PlantUML 语法实时渲染",
+          "支持时序图、类图、流程图等",
+          "图表库集中管理与检索",
+          "一键分享与嵌入文档"
+        ],
+        "screenTitle": "PlantUML 图表",
+        "screenDesc": "代码编辑器 + 实时渲染预览"
+      },
+      {
+        "badge": "AI 助手",
+        "title": "AI 图表助手",
+        "subtitle": "自然语言生成 PlantUML",
+        "description": "无需记忆 PlantUML 语法。在编辑器侧边栏用一句话描述需求，AI 即可生成完整图表代码并一键应用，让架构图与时序图的产出从「分钟级」走向「秒级」。",
+        "bullets": [
+          "对话式生成：描述需求即可产出完整 PlantUML 代码",
+          "上下文感知：基于当前编辑器代码做增量修改",
+          "流式输出 · 可中断 · 可重新生成 · 可清空对话",
+          "支持时序图、类图、用例图、活动图、状态图、组件图、ER 图等全部类型"
+        ],
+        "screenTitle": "AI 图表助手",
+        "screenDesc": "对话生成 PlantUML，一键应用到编辑器"
+      },
+      {
+        "badge": "协作工具",
+        "title": "协作白板",
+        "subtitle": "实时协作画布",
+        "description": "手绘风格的协作白板，支持手写、绘图、标注，头脑风暴与方案评审触手可及。",
+        "bullets": [
+          "自由绘图与手写标注",
+          "多人实时协作",
+          "可嵌入文档与任务",
+          "导出 PNG / SVG 格式"
+        ],
+        "screenTitle": "协作白板",
+        "screenDesc": "手绘风格实时协作画布"
+      }
+    ],
+    "advantages": [
+      {
+        "title": "一站式协作",
+        "desc": "文档、任务、图表、白板统一平台，减少工具切换"
+      },
+      {
+        "title": "数据安全",
+        "desc": "在线备份、一键还原，传输加密，权限与审计可控"
+      },
+      {
+        "title": "云原生部署",
+        "desc": "容器化架构，支持私有云与指定环境部署，弹性扩展"
+      },
+      {
+        "title": "团队协作",
+        "desc": "对内对齐研发与产品，对外可与客户共享只读空间"
+      }
+    ]
+  },
+  "Activity": {
+    "backHome": "Murphy 云首页",
+    "brand": "Murphy Activity",
+    "consult": "立即咨询",
+    "heroBadge": "签到 · 投票 · 抽奖 · 表单 —— 一站式活动互动解决方案",
+    "heroLead": "扫码集结，全场互动 — 让每一场活动都精彩纷呈",
+    "heroDesc": "无需下载 APP，手机扫码即可参与，大屏秒级同步互动数据，3 分钟创建活动，一个短码贯穿全流程",
+    "open": "前往线上产品",
+    "viewFeatures": "查看功能",
+    "videoFallback": "您的浏览器不支持视频播放",
+    "homeShowcaseTitle": "产品首页展示",
+    "homeShowcaseLead": "简洁的产品首页，一目了然地展示核心功能模块",
+    "coreTitle": "核心优势",
+    "coreLead": "一站式解决活动互动的各种需求",
+    "adminTitle": "管理后台",
+    "adminLead": "统一管理所有活动，快速创建新活动，一站式操控",
+    "loginCaption": "安全的账号登录系统，支持邮箱账号登录",
+    "dashboardCaption": "统一管理所有活动，快速创建新活动",
+    "mobileCheckinTitle": "手机端签到体验",
+    "mobileCheckinCaption": "用户扫码后的签到界面",
+    "mobileCheckinFilledCaption": "填写信息后提交签到",
+    "voteTemplatesTitle": "四种投票模板",
+    "lotteryModesTitle": "四种抽奖模式",
+    "mobileLotteryTitle": "手机端参与抽奖",
+    "mobileLotteryCaption": "用户扫码参与抽奖的界面",
+    "fieldTypesTitle": "丰富的字段类型",
+    "scenariosTitle": "🎯 应用场景",
+    "scenariosLead": "适用于各类活动场景",
+    "scenarioFeatures": "功能组合：",
+    "scenarioEffect": "效果：",
+    "ctaTitle": "让活动互动更精彩 ✨",
+    "ctaLead": "立即体验 Sign，开启精彩活动之旅",
+    "overview": "产品总览",
+    "altHomeHero": "首页 Hero",
+    "altFeatureModules": "功能模块",
+    "altLogin": "登录页面",
+    "altDashboard": "控制台",
+    "altMobileCheckin": "手机端签到",
+    "altMobileCheckinFilled": "填写签到信息",
+    "altMobileLottery": "手机端抽奖",
+    "coreAdvantages": [
+      {
+        "title": "一码通用",
+        "description": "每个活动生成唯一短码，扫码即参与"
+      },
+      {
+        "title": "实时互动",
+        "description": "SSE 技术推送，大屏数据秒级更新"
+      },
+      {
+        "title": "视觉震撼",
+        "description": "弹幕欢迎、动画抽奖、图表可视化"
+      },
+      {
+        "title": "灵活配置",
+        "description": "二维码9宫格定位、多种展示模式"
+      },
+      {
+        "title": "零门槛",
+        "description": "无需下载APP，手机扫码直接参与"
+      },
+      {
+        "title": "安全可靠",
+        "description": "账号登录保护、验证码防刷"
+      }
+    ],
+    "checkin": {
+      "title": "📝 签到功能",
+      "subtitle": "扫码即签，实时弹幕，专业范十足",
+      "highlights": [
+        "独立创建签到活动，获得唯一短码",
+        "大屏展示，二维码位置可配置（9宫格任意位置）",
+        "手机扫码签到，支持收集姓名、部门等信息",
+        "签到后可配置：显示成功消息、跳转指定URL、无操作",
+        "实时弹幕欢迎、统计展示",
+        "3位验证码防止恶意修改"
+      ],
+      "screenshots": [
+        {
+          "title": "创建签到",
+          "desc": "简单配置签到标题、收集信息、签到后行为等选项"
+        },
+        {
+          "title": "签到详情",
+          "desc": "查看二维码、签到链接、统计数据"
+        },
+        {
+          "title": "签到设置",
+          "desc": "背景样式、大屏布局、字段配置等"
+        },
+        {
+          "title": "大屏展示",
+          "desc": "实时显示签到动态，弹幕效果震撼全场"
+        }
+      ]
+    },
+    "vote": {
+      "title": "📊 投票功能",
+      "subtitle": "多种模板，实时可视化，PK对决",
+      "highlights": [
+        "定制化投票主题",
+        "单选/多选支持",
+        "实时结果展示（SSE推送）",
+        "多种图表可视化（饼图、柱状图、进度条、对决模式）",
+        "允许修改投票、匿名投票等规则配置",
+        "大屏二维码位置可配置"
+      ],
+      "templates": [
+        {
+          "name": "简单投票",
+          "desc": "快速创建文字选项投票"
+        },
+        {
+          "name": "图文投票",
+          "desc": "支持图片展示的投票"
+        },
+        {
+          "name": "候选人投票",
+          "desc": "适合人物评选场景"
+        },
+        {
+          "name": "PK对决",
+          "desc": "两个选项的对决模式"
+        }
+      ],
+      "screenshots": [
+        {
+          "title": "投票模板",
+          "desc": "四种投票模板可选"
+        },
+        {
+          "title": "简单投票",
+          "desc": "配置投票标题和选项"
+        },
+        {
+          "title": "PK对决",
+          "desc": "二选一的投票场景"
+        }
+      ]
+    },
+    "lottery": {
+      "title": "🎁 抽奖功能",
+      "subtitle": "四种动画模式，精彩刺激，公正透明",
+      "highlights": [
+        "多种抽奖模式（转盘、老虎机、翻牌、九宫格）",
+        "精彩动画效果",
+        "自定义奖品和概率",
+        "每人抽奖次数限制",
+        "实时中奖推送和名单展示",
+        "大屏中奖弹幕效果"
+      ],
+      "modes": [
+        {
+          "name": "转盘抽奖",
+          "desc": "经典大转盘效果，适合年会现场"
+        },
+        {
+          "name": "老虎机抽奖",
+          "desc": "三列滚动效果，依次停止揭晓"
+        },
+        {
+          "name": "翻牌抽奖",
+          "desc": "神秘感十足的3D翻牌揭晓效果"
+        },
+        {
+          "name": "九宫格抽奖",
+          "desc": "跑马灯效果，顺时针旋转抽奖"
+        }
+      ]
+    },
+    "form": {
+      "title": "📋 表单功能",
+      "subtitle": "灵活字段，实时统计，CSV导出",
+      "highlights": [
+        "定制化表单字段（文本、数字、手机号、邮箱、单选、多选、下拉、日期、时间、评分等）",
+        "提交前预览确认",
+        "提交后成功反馈、跳转支持",
+        "每人限提交一次、需要手机号等规则",
+        "SSE 实时推送新提交",
+        "CSV 数据导出"
+      ],
+      "fieldTypes": [
+        "文本输入",
+        "数字输入",
+        "手机号",
+        "邮箱",
+        "单选题",
+        "多选题",
+        "下拉选择",
+        "日期选择",
+        "时间选择",
+        "评分"
+      ],
+      "screenshots": [
+        {
+          "title": "创建表单",
+          "desc": "配置表单标题和描述"
+        },
+        {
+          "title": "字段类型",
+          "desc": "丰富的字段类型可选"
+        }
+      ]
+    },
+    "scenarios": [
+      {
+        "title": "🎉 年会活动",
+        "features": "签到 + 抽奖",
+        "effect": "气氛拉满，大奖刺激"
+      },
+      {
+        "title": "📚 培训会议",
+        "features": "签到 + 表单",
+        "effect": "签到统计，问卷收集"
+      },
+      {
+        "title": "🏆 评选活动",
+        "features": "投票（候选人模式）",
+        "effect": "公开透明，实时PK"
+      },
+      {
+        "title": "🚀 产品发布",
+        "features": "投票 + 表单",
+        "effect": "需求调研，即时反馈"
+      },
+      {
+        "title": "📊 信息收集",
+        "features": "表单",
+        "effect": "员工信息收集，导出Excel"
+      }
+    ]
+  },
+  "ProductHub": {
+    "title": "产品总览",
+    "lead": "两条重点业务线：DPP 落地工程与 WorkGraph 任务图；另有 9+ 款产品，核心 SaaS 包括文档协作、Sign 活动互动、象棋 AI 辅助、H5 小商城与课程预约。点击即可访问线上环境。",
+    "freeAppsLabel": "免费 App · 免注册即开即用",
+    "focusLabel": "重点业务线 · 站内有完整介绍",
+    "dppTitle": "DPP 落地工程",
+    "dppBadge": "新业务线",
+    "dppDescription": "承接欧盟数字产品护照（DPP）落地：先评估法规适用范围与数据差距，再设计产品主数据与追溯链路，基于 open-dpp 实施平台，直到试点产品线真实发布。",
+    "dppHighlights": [
+      "合规差距评估，输出带优先级的清单",
+      "护照数据模型、标识体系与供应商协作流程",
+      "基于 open-dpp 的平台实施、试点与上线"
+    ],
+    "dppCta": "了解 DPP 落地工程",
+    "dppCtaSecondary": "免费工具",
+    "workgraphTitle": "WorkGraph — 任务图",
+    "workgraphBadge": "WorkSync 升级版",
+    "workgraphDescription": "把项目从文档加看板升级成一张任务图：任务之间的依赖、资源与进度都落在同一张图上，整套栈可以部署在你自己的机器里。",
+    "workgraphHighlights": [
+      "依赖成图，进度在写入时算好，读路径上没有聚合",
+      "模板开局，主线功能已在真实项目里跑",
+      "一套 compose 起全栈，数据与文件不出内网"
+    ],
+    "workgraphCta": "查看 WorkGraph 介绍",
+    "worksyncHighlights": [
+      "知识库文档",
+      "任务看板",
+      "PlantUML 图表",
+      "在线白板",
+      "AI 图表助手",
+      "数据统计"
+    ],
+    "flagship": "主力产品",
+    "capabilities": "核心能力",
+    "openWorksync": "打开 WorkSync",
+    "viewIntro": "查看介绍",
+    "openProduct": "打开线上产品",
+    "activityIntro": "功能介绍",
+    "openChess": "打开象棋站点",
+    "openShopping": "进入商城",
+    "bookCourse": "打开预约小站",
+    "worksyncDescription": "项目文档与协作：知识库、任务看板、PlantUML、白板、AI 图表助手与数据统计，团队与客户在同一空间对齐交付。适合产研与交付团队，支持云端订阅或按项目私有化部署。",
+    "worksyncCapabilities": [
+      "知识沉淀：树形目录 + Markdown，权限可调、可追溯",
+      "交付跟踪：看板 / 列表、分配与状态，与大屏统计",
+      "研发协同：PlantUML、白板与 AI 图表助手，方案对齐更省力"
+    ],
+    "signTitle": "Sign 活动互动平台",
+    "signDescription": "签到、投票、抽奖、表单一站式覆盖；扫码即用零门槛，大屏秒级同步，3 分钟创建活动。",
+    "chessTitle": "小卒 — 象棋智能辅助",
+    "chessDescription": "AI 教练实时分析局面、推荐最佳走法，支持一键自动代走与在线对弈，让每一步棋都有 AI 把关。",
+    "shoppingTitle": "小商城 — H5 移动电商",
+    "shoppingDescription": "面向移动端的 H5 小商城：商品与分类浏览、可分享的搜索链接、在浏览器本地持久化的购物车，首页横幅与快捷入口在管理后台配置。",
+    "timeslotTitle": "TimeSlot — 独立从业者预约",
+    "timeslotDescription": "为独立私教、心理咨询师与家教做的极简预约工具。注册即拥有公开预约小站，一条链接、一张二维码，学员自助选服务与时段，服务、时段、预约与客户都在后台维护。"
+  },
+  "FreeApps": {
+    "badge": "免费 · 引流",
+    "title": "免费小应用，装到手机就能用",
+    "lead": "无需注册、无需下载应用商店——打开即用，可一键添加到手机主屏，离线也能学。这是体验 Murphy 云产品力的最轻量入口。",
+    "tagFree": "完全免费",
+    "tagInstall": "可装到主屏",
+    "tagOffline": "离线可用",
+    "open": "打开使用",
+    "comingSoon": "敬请期待",
+    "viewAll": "查看全部 · 安装指南",
+    "items": {
+      "english": {
+        "name": "IT 英语记忆训练器",
+        "tagline": "像背单词一样记技术英语",
+        "desc": "精选 1000 个技术英语词条，主题化分组、间隔重复复习，碎片时间也能稳步积累技术词汇量。"
+      },
+      "versebe": {
+        "name": "诗贝 · 古诗词记忆训练器",
+        "tagline": "识诗 · 背诗 · 品诗，让经典常读常新",
+        "desc": "为每一个爱诗的人打造的随身诗词库：从中小学必背到唐诗宋词传世名篇，配译文、注释与赏析；诗卡 / 接句 / 识诗 / 默写 / 情景五种模式，读诗、背诗、品诗，让经典常伴身边、常读常新。"
+      },
+      "speakbe": {
+        "name": "开腔 · 每日一篇",
+        "tagline": "每天一题，张口就来",
+        "desc": "即兴口才与演说训练：每天一个话题，配计时与结构提纲提示，帮你练出条理清晰、开口就来的表达力。从破冰自我介绍到观点表达，碎片时间也能稳步提升演讲与沟通能力。"
+      },
+      "scan3": {
+        "name": "扫码三张 · 聚会助手",
+        "tagline": "扫码即玩，用「酒」代替筹码",
+        "desc": "聚会娱乐三张牌 H5：一人建房当荷官，其余人手机扫码即入座，用「酒」代替筹码。零注册、零下载、零后端，掏出手机点一点就能开局，让线下聚会瞬间热闹起来。"
+      }
+    }
+  },
+  "Apps": {
+    "metaTitle": "免费 App — Murphy 云",
+    "metaDescription": "Murphy 云免费小应用：IT 英语记忆训练器、诗贝古诗词记忆训练器等。免注册、可安装到手机主屏、离线可用。",
+    "title": "免费 App",
+    "lead": "Murphy 云出品的免费小应用，免注册、即开即用，可像原生应用一样装到手机主屏，离线也能用。",
+    "open": "打开使用",
+    "scanHint": "手机扫码打开，按下方指引添加到主屏",
+    "installTitle": "如何装到手机主屏",
+    "installLead": "这些应用都是 PWA（渐进式网页应用），无需应用商店，打开网页即可添加为桌面图标。",
+    "iosTitle": "iPhone / iPad（Safari）",
+    "iosSteps": "用 Safari 打开应用 → 点击底部「分享」按钮 → 选择「添加到主屏幕」→ 完成。图标会出现在主屏，像原生 App 一样打开。",
+    "androidTitle": "Android（Chrome）",
+    "androidSteps": "用 Chrome 打开应用 → 点击右上角菜单 → 选择「安装应用 / 添加到主屏幕」→ 完成。也可能在地址栏直接出现「安装」提示。"
+  },
+  "Enterprise": {
+    "metaTitle": "企业私有化方案 — Murphy 云",
+    "metaDescription": "把 Murphy 云装进你自己的服务器：私有化部署、源码授权与 UI 定制，数据完全自主，一次性付费，一年免费升级。",
+    "nav": {
+      "quote": "获取报价"
+    },
+    "hero": {
+      "badge": "企业 / 私有化方案",
+      "title": "把 Murphy 云装进你自己的服务器",
+      "subtitle": "私有化部署 · 源码授权 · UI 定制",
+      "description": "在你指定的内网环境一键部署，数据完全自主、不限人数、一次性付费。适合对数据合规与自主可控有要求的企业与机构。",
+      "quote": "获取报价单"
+    },
+    "values_title": "为什么选择私有化",
+    "values_lead": "把数据和系统牢牢握在自己手里",
+    "values": [
+      {
+        "title": "数据完全自主",
+        "desc": "系统部署在你指定的服务器或内网，数据不出企业边界，满足合规与安全审计要求"
+      },
+      {
+        "title": "不限人数",
+        "desc": "一次部署，团队成员无上限，无需按席位续费，规模扩张零额外授权成本"
+      },
+      {
+        "title": "一次性付费",
+        "desc": "买断式授权，告别长期订阅，预算清晰、决策门槛低，财务更省心"
+      },
+      {
+        "title": "定制与支持",
+        "desc": "可选 UI 定制与二次开发，架构咨询全程支持，一年免费升级"
+      }
+    ],
+    "delivery": {
+      "title": "交付与运维能力",
+      "lead": "成熟的工程化交付，让私有化部署的边际成本接近于零",
+      "items": [
+        {
+          "title": "一键安装脚本",
+          "desc": "install.sh 一键拉起完整环境，从零到可访问只需几分钟，降低交付与升级门槛"
+        },
+        {
+          "title": "容器化架构",
+          "desc": "Docker / Standalone 容器化打包，环境一致、弹性扩展，迁移与扩容无痛"
+        },
+        {
+          "title": "证书与安全",
+          "desc": "全站 HTTPS 加密、反向代理、细粒度权限与操作审计，开箱即用的安全基线"
+        }
+      ]
+    }
+  },
+  "Dpp": {
+    "metaTitle": "DPP 数字产品护照落地 — Murphy 云",
+    "metaDescription": "帮助中国制造企业低成本落地欧盟数字产品护照（EU Digital Product Passport）：法规就绪度评估、产品数据架构、基于 open-dpp 的平台实施与试点验证。",
+    "nav": {
+      "why": "为什么是 DPP",
+      "capability": "核心能力",
+      "path": "实施路径",
+      "resources": "资源中心",
+      "tools": "获客工具",
+      "consult": "预约咨询"
+    },
+    "hero": {
+      "badge": "EU Digital Product Passport · 企业落地伙伴",
+      "title": "让每一件产品拥有可信的<accent>数字身份</accent>",
+      "description": "帮助中国制造企业低成本落地欧盟数字产品护照。从法规评估、数据架构到平台实施，一条路径走向合规。",
+      "ctaPrimary": "开始 DPP 就绪度评估",
+      "ctaSecondary": "了解实施路径",
+      "trust": [
+        {
+          "value": "15+",
+          "label": "年企业架构经验"
+        },
+        {
+          "value": "Open",
+          "label": "open-dpp Contributor"
+        },
+        {
+          "value": "SCM",
+          "label": "跨境供应链数字化"
+        }
+      ],
+      "floatOne": {
+        "title": "ESPR 合规验证通过",
+        "desc": "32 / 32 项数据完整"
+      },
+      "floatTwo": {
+        "title": "供应链已连接",
+        "desc": "12 个节点实时同步"
+      }
+    },
+    "industries": {
+      "label": "面向受 DPP 法规影响的核心行业",
+      "items": [
+        "动力电池",
+        "纺织服装",
+        "消费电子",
+        "家具建材",
+        "钢铁化工"
+      ]
+    },
+    "why": {
+      "eyebrow": "WHY NOW",
+      "title": "合规窗口正在收窄，现在是建立数据能力的最佳时机",
+      "lead": "DPP 不是一个二维码项目，而是一场覆盖产品、供应链与数据治理的系统升级。",
+      "items": [
+        {
+          "tag": "REGULATION",
+          "title": "欧盟法规强制要求",
+          "desc": "ESPR 已正式生效，电池、纺织、电子等行业将分阶段强制实施数字产品护照。",
+          "link": "查看分阶段实施节奏"
+        },
+        {
+          "tag": "TRANSPARENCY",
+          "title": "供应链透明成为门槛",
+          "desc": "从原材料到回收，全链路数据可追溯正在成为进入欧洲市场的基本要求。",
+          "link": "了解数据架构"
+        },
+        {
+          "tag": "CIRCULARITY",
+          "title": "循环经济创造新价值",
+          "desc": "可信的产品数据将支持维修、再利用、回收与新型服务，形成持续商业价值。",
+          "link": "查看行业指南"
+        },
+        {
+          "tag": "ESG DATA",
+          "title": "一次建设，多场景复用",
+          "desc": "统一的数据底座可同时服务 DPP、PCF、CSRD、CBAM 等多项合规与披露需求。",
+          "link": "评估数据现状"
+        }
+      ]
+    },
+    "authority": {
+      "eyebrow": "OUR DIFFERENCE",
+      "title": "不止懂法规，更懂如何把它<accent>运行起来</accent>",
+      "description": "真正的 DPP 能力来自法规、工程实践与开源影响力的交集。我们把十五年的企业架构与供应链经验，沉淀为可验证的落地方法。",
+      "quote": "我们不是研究 DPP 的旁观者，而是 open-dpp 的上游实践者。",
+      "link": "查看我们的技术贡献",
+      "items": [
+        {
+          "n": "01",
+          "title": "法规到系统的完整翻译",
+          "desc": "把 ESPR、Battery Regulation 等复杂要求，转化为可执行的数据字段、流程与系统架构。"
+        },
+        {
+          "n": "02",
+          "title": "open-dpp 上游实践",
+          "desc": "不仅解释 DPP，更基于公开的上游贡献、代码与 API 演进，交付可运行的工程方案。"
+        },
+        {
+          "n": "03",
+          "title": "供应链数据治理经验",
+          "desc": "融合企业架构、跨境供应链与数据治理经验，让护照真正连接企业现有系统。"
+        },
+        {
+          "n": "04",
+          "title": "AI 辅助的护照构建",
+          "desc": "法规问答、规格书与文档解析、护照字段自动生成与补全、合规检查——把重复的数据整理工作交给 AI。"
+        }
+      ]
+    },
+    "path": {
+      "eyebrow": "IMPLEMENTATION PATH",
+      "title": "从评估到上线，五步走向 DPP 合规",
+      "lead": "先识别真实差距，再设计和实施。每一步都有明确的交付物与决策点。",
+      "cta": "获取完整实施路线图",
+      "featured": "推荐起点",
+      "steps": [
+        {
+          "n": "01",
+          "title": "Readiness Assessment",
+          "desc": "识别法规适用范围、数据现状与合规差距，形成优先级清单。"
+        },
+        {
+          "n": "02",
+          "title": "Data & Architecture",
+          "desc": "设计产品主数据、追溯链路、标识体系与系统集成方案。"
+        },
+        {
+          "n": "03",
+          "title": "DPP Platform",
+          "desc": "基于 open-dpp 构建护照编辑、验证、发布与访问能力。"
+        },
+        {
+          "n": "04",
+          "title": "Pilot & Validation",
+          "desc": "选定产品线进行试点，验证数据质量、流程与对外呈现。"
+        },
+        {
+          "n": "05",
+          "title": "Go Live & Scale",
+          "desc": "上线并扩展到更多产品、供应商和合规场景。"
+        }
+      ]
+    },
+    "platform": {
+      "eyebrow": "PLATFORM",
+      "title": "落地之后，团队每天用的是这套界面",
+      "lead": "数据接入、供应商协作、合规审核与对外发布都在一个工作台里完成。以下界面来自演示环境。",
+      "note": "演示数据 · 图中的企业、产品与指标均为示例",
+      "highlights": [
+        {
+          "title": "角色决定可见范围",
+          "desc": "平台管理员、企业用户、供应商与审核员登录后看到的菜单、可用操作与数据范围都不一样。"
+        },
+        {
+          "title": "行业能力做成插件",
+          "desc": "纺织对应 ESPR 2024/1781，工业电池对应 EU Battery Regulation。管理员启用插件后，字段包、码表与模板自动出现。"
+        },
+        {
+          "title": "合规判断可解释",
+          "desc": "每个护照字段都链接到法规条款、数据来源与验证证据。发现问题时给出的是字段、责任方和依据，而不是一个分数。"
+        }
+      ],
+      "shots": [
+        {
+          "alt": "DPP 运营平台的平台总览页：六项关键指标、服务运行状态与风险待办",
+          "title": "平台总览",
+          "desc": "工作空间、用户、护照与发布量一屏可见，下面接着各服务近 24 小时的可用率和按影响范围排序的风险待办。"
+        },
+        {
+          "alt": "全平台产品护照列表：按企业工作空间、行业插件、完整度与合规状态检索",
+          "title": "产品护照",
+          "desc": "草稿、待审核、已发布、已撤回各有独立计数，可按企业工作空间、行业插件、完整度与合规状态检索。"
+        },
+        {
+          "alt": "CSV 批量创建：按产品行业自动匹配插件、字段模板与法规版本",
+          "title": "CSV 数据接入",
+          "desc": "业务人员只选产品行业，平台自动加载对应字段、码表、数据质量规则与法规版本，不需要懂插件。"
+        },
+        {
+          "alt": "供应商任务：向 Tier-N 供应商定向索取护照数据，跟踪响应率与逾期",
+          "title": "供应商协作",
+          "desc": "按字段向 Tier-N 供应商定向索取数据，供应商只能访问分配给自己的部分，响应率与临期任务单独计数。"
+        },
+        {
+          "alt": "合规审核：阻断问题定位到字段与责任方，右侧列出对应法规条款",
+          "title": "合规审核",
+          "desc": "每个阻断问题定位到字段与责任方，并附上对应法规条款。审核员把问题退回整改，不直接改业务数据。"
+        }
+      ]
+    },
+    "resources": {
+      "eyebrow": "RESOURCE CENTER",
+      "title": "先从一个实用工具开始",
+      "lead": "免费的评估、验证与知识资源，帮你迈出 DPP 第一步。",
+      "all": "查看全部 8 个工具",
+      "main": {
+        "tag": "FREE ASSESSMENT",
+        "title": "DPP 就绪度评估",
+        "desc": "用 8 分钟了解企业在法规、数据、系统与组织方面的准备程度。",
+        "cta": "预约就绪度评估",
+        "score": "72",
+        "scoreOf": "/100"
+      },
+      "items": [
+        {
+          "tag": "DEVELOPER TOOL",
+          "title": "DPP JSON Validator",
+          "desc": "在线检查产品护照数据结构与必填字段。",
+          "cta": "预约使用"
+        },
+        {
+          "tag": "COMPLIANCE CHECK",
+          "title": "ESPR 合规自查清单",
+          "desc": "逐条确认 ESPR 对你的品类提出了哪些强制要求。",
+          "cta": "预约自查"
+        }
+      ],
+      "guide": {
+        "tag": "INDUSTRY GUIDE",
+        "title": "纺织行业 DPP 指南",
+        "desc": "法规时间、必需数据与企业实施清单。",
+        "cta": "下载指南"
+      }
+    },
+    "tools": {
+      "metaTitle": "DPP 工具中心 — 就绪度评估、护照校验与开发者工具",
+      "metaDescription": "免费的 DPP 工具：就绪度评估、ESPR 与电池合规自查清单、护照校验、JSON 校验、QR 生成、数据模板生成与 AAS 浏览。",
+      "eyebrow": "DPP TOOLS",
+      "title": "八个工具，覆盖从合规自查到数据落地",
+      "lead": "不用先读完法规。选一个和你现在的问题最接近的工具，几分钟就能拿到结论。",
+      "backToDpp": "返回 DPP 落地服务",
+      "request": "预约使用",
+      "notice": "工具正在分批开放中。现阶段由我们的工程师带着工具陪你跑一遍：线上或线下都可以，结论和差距清单当场交付。点任意工具的「预约使用」即可安排时间。",
+      "groups": {
+        "selfcheck": {
+          "label": "合规自查",
+          "note": "面向合规、供应链与管理者 —— 先弄清「我要做什么」"
+        },
+        "developer": {
+          "label": "开发者工具",
+          "note": "面向技术团队 —— 数据结构、载体与集成的日常工具"
+        }
+      },
+      "items": {
+        "readiness-assessment": {
+          "tag": "FREE ASSESSMENT",
+          "title": "DPP 就绪度评估",
+          "desc": "8 分钟四个维度打分：法规适用范围、产品数据现状、系统能力与组织准备度，输出一份带优先级的差距清单。这也是我们所有落地项目的第一步。"
+        },
+        "espr-checklist": {
+          "tag": "COMPLIANCE CHECK",
+          "title": "ESPR 合规自查清单",
+          "desc": "按品类逐条确认 ESPR 的强制要求与生效时间。"
+        },
+        "battery-checklist": {
+          "tag": "COMPLIANCE CHECK",
+          "title": "电池法规自查清单",
+          "desc": "对照 EU Battery Regulation 检查电池护照的必需字段。"
+        },
+        "passport-validator": {
+          "tag": "VALIDATOR",
+          "title": "护照校验器",
+          "desc": "输入护照 URL 或数据包，检查是否符合 DPP 的结构、标识与可访问性要求，并给出逐项问题定位。"
+        },
+        "json-validator": {
+          "tag": "VALIDATOR",
+          "title": "JSON 数据校验",
+          "desc": "校验护照 JSON 的数据结构与必填字段。"
+        },
+        "qr-generator": {
+          "tag": "DATA CARRIER",
+          "title": "QR / Digital Link 生成",
+          "desc": "按 GS1 Digital Link 规范生成产品护照的二维码载体。"
+        },
+        "template-generator": {
+          "tag": "GENERATOR",
+          "title": "数据模板生成",
+          "desc": "按行业生成护照字段模板，直接交给供应商填。"
+        },
+        "aas-explorer": {
+          "tag": "DEVELOPER",
+          "title": "AAS 浏览器",
+          "desc": "浏览资产管理壳的子模型与字段映射。"
+        }
+      },
+      "cta": {
+        "eyebrow": "NEXT STEP",
+        "title": "工具给了结论，接下来怎么做？",
+        "description": "评估报告只回答「差距在哪」。要把差距变成上线的护照，还需要数据架构、系统对接和试点验证 —— 这正是我们承接的部分。",
+        "button": "预约 30 分钟专家交流",
+        "secondary": "查看五步实施路径"
+      }
+    },
+    "cta": {
+      "badge": "DPP READINESS",
+      "title": "你的产品，准备好进入欧洲市场了吗？",
+      "description": "预约一次 30 分钟的 DPP 专家交流，快速识别法规适用范围与下一步行动。",
+      "button": "预约免费咨询",
+      "note": "1 个工作日内回复 · 信息严格保密"
+    },
+    "console": {
+      "metaTitle": "DPP Lead Engine 控制台（演示）",
+      "demoBanner": "演示数据 — 该控制台用于展示 DPP Lead Engine 的运营视图，所有企业、线索与指标均为示例",
+      "brandSub": "Lead Engine",
+      "navLabelWork": "工作台",
+      "navLabelSystem": "系统",
+      "nav": {
+        "overview": "总览",
+        "leads": "线索中心",
+        "content": "内容矩阵",
+        "tools": "获客工具",
+        "pipeline": "商业管道",
+        "analytics": "数据分析",
+        "settings": "设置",
+        "help": "帮助中心"
+      },
+      "user": {
+        "name": "Murphy Yang",
+        "role": "企业管理员"
+      },
+      "eyebrow": "GROWTH COMMAND CENTER",
+      "greeting": "早上好，Murphy",
+      "greetingSub": "你的 DPP 获客引擎运转良好。今天有 {count} 条高意向线索等待跟进。",
+      "ranges": [
+        "本月",
+        "本季度",
+        "今年"
+      ],
+      "newLead": "新建线索",
+      "kpis": [
+        {
+          "label": "新增线索",
+          "value": "128",
+          "delta": "+18.6%",
+          "note": "较上月增加 20 条"
+        },
+        {
+          "label": "留资转化率",
+          "value": "6.8%",
+          "delta": "+4.2%",
+          "note": "行业基准 3.1%"
+        },
+        {
+          "label": "高意向线索",
+          "value": "24",
+          "delta": "+12.5%",
+          "note": "其中 8 条待跟进"
+        },
+        {
+          "label": "预计管道价值",
+          "value": "¥ 86.4万",
+          "delta": "+22.4%",
+          "note": "7 个活跃商机"
+        }
+      ],
+      "funnel": {
+        "title": "获客漏斗",
+        "lead": "{range} · 从认知到转化的完整路径",
+        "action": "查看分析",
+        "rows": [
+          {
+            "label": "网站访问",
+            "value": "18,420"
+          },
+          {
+            "label": "内容互动",
+            "value": "5,890"
+          },
+          {
+            "label": "工具使用",
+            "value": "1,882"
+          },
+          {
+            "label": "有效留资",
+            "value": "128"
+          },
+          {
+            "label": "销售商机",
+            "value": "24"
+          }
+        ],
+        "metas": [
+          {
+            "value": "32.0%",
+            "label": "访问 → 互动"
+          },
+          {
+            "value": "10.2%",
+            "label": "互动 → 工具"
+          },
+          {
+            "value": "6.8%",
+            "label": "工具 → 留资"
+          },
+          {
+            "value": "18.8%",
+            "label": "留资 → 商机"
+          }
+        ]
+      },
+      "source": {
+        "title": "线索来源",
+        "lead": "贡献有效线索的渠道分布",
+        "total": "总线索",
+        "legend": [
+          {
+            "label": "获客工具",
+            "value": "46",
+            "pct": "36%"
+          },
+          {
+            "label": "自然搜索",
+            "value": "38",
+            "pct": "30%"
+          },
+          {
+            "label": "行业内容",
+            "value": "26",
+            "pct": "20%"
+          },
+          {
+            "label": "直接访问",
+            "value": "12",
+            "pct": "9%"
+          },
+          {
+            "label": "其他渠道",
+            "value": "6",
+            "pct": "5%"
+          }
+        ],
+        "insightTitle": "获客工具表现最佳",
+        "insightBody": "DPP 就绪度评估贡献了 21 条高质量线索"
+      },
+      "leads": {
+        "title": "需要跟进的线索",
+        "lead": "按意向评分排序 · 共 8 条待处理",
+        "search": "搜索企业或联系人",
+        "all": "查看全部",
+        "empty": "没有匹配的线索",
+        "cols": {
+          "company": "企业 / 联系人",
+          "source": "来源",
+          "industry": "行业",
+          "score": "意向评分",
+          "stage": "当前阶段",
+          "next": "下次跟进"
+        },
+        "rows": [
+          {
+            "company": "北辰电池科技",
+            "contact": "陈思远",
+            "source": "DPP 就绪度评估",
+            "industry": "动力电池",
+            "stage": "高意向",
+            "next": "今天 14:30"
+          },
+          {
+            "company": "澜织新材料",
+            "contact": "周若琳",
+            "source": "纺织行业指南",
+            "industry": "纺织",
+            "stage": "已培育",
+            "next": "8月7日"
+          },
+          {
+            "company": "远岱电子",
+            "contact": "Paul Xu",
+            "source": "JSON Validator",
+            "industry": "消费电子",
+            "stage": "新线索",
+            "next": "8月8日"
+          },
+          {
+            "company": "恒筑建材集团",
+            "contact": "王启明",
+            "source": "ESPR Checklist",
+            "industry": "建材",
+            "stage": "新线索",
+            "next": "8月10日"
+          },
+          {
+            "company": "卓椅家居",
+            "contact": "Lisa Fang",
+            "source": "自然搜索",
+            "industry": "家具",
+            "stage": "待确认",
+            "next": "未安排"
+          }
+        ]
+      },
+      "content": {
+        "title": "内容矩阵进度",
+        "lead": "Stage 2 · 本月发布目标",
+        "action": "内容排期",
+        "cards": [
+          {
+            "title": "What is DPP",
+            "note": "SEO 主战场"
+          },
+          {
+            "title": "行业方案",
+            "note": "长尾覆盖"
+          },
+          {
+            "title": "技术知识库",
+            "note": "技术权威"
+          },
+          {
+            "title": "获客工具",
+            "note": "高转化入口"
+          }
+        ]
+      },
+      "tasks": {
+        "title": "今日优先事项",
+        "lead": "推进高意向线索完成转化",
+        "add": "添加任务",
+        "items": [
+          "回访北辰电池 · Readiness 报告",
+          "确认纺织行业线上研讨会大纲",
+          "发布 open-dpp API 演进文章"
+        ]
+      },
+      "toast": {
+        "switched": "已切换至{label}",
+        "newLead": "新建线索面板已准备",
+        "funnel": "漏斗分析已打开",
+        "content": "内容排期已打开",
+        "all": "已进入全部线索",
+        "opening": "正在打开 {company}",
+        "task": "任务创建入口已打开"
+      }
+    }
+  },
+  "WorkGraph": {
+    "metaTitle": "WorkGraph — 任务图协作平台（WorkSync 升级版）",
+    "metaDescription": "WorkGraph 是 WorkSync 的升级版：以任务为节点、关系为边、模板为本体的语义化任务平台。任务图谱一屏看清谁卡住了谁；文档、图表、白板、附件、外链同源管理；Webhook 与 JSON-LD 读接口把任务图投影给别的系统。",
+    "nav": {
+      "diff": "三处不同",
+      "graph": "任务图谱",
+      "resources": "协作面",
+      "governance": "治理",
+      "api": "对外订阅",
+      "demo": "预约演示"
+    },
+    "hero": {
+      "badge": "WorkSync 升级版 · 完整闭环已上线",
+      "title": "任务不是清单，<accent>是一张能查询的图</accent>",
+      "description": "WorkGraph 把任务当节点、关系当边、模板当本体。父子层级之外还有依赖、阻塞、引用三种语义边，于是「谁卡住了谁」不再靠人记——它能被查询、能被画出来，也能被别的系统订阅。",
+      "ctaPrimary": "预约演示",
+      "ctaSecondary": "先看任务图谱",
+      "facts": [
+        {
+          "value": "8 层",
+          "label": "任务层级深度上限"
+        },
+        {
+          "value": "3 种",
+          "label": "语义边：依赖 / 阻塞 / 引用"
+        },
+        {
+          "value": "6 类",
+          "label": "可订阅的 Webhook 事件"
+        }
+      ],
+      "shotAlt": "WorkGraph 任务图谱界面",
+      "shotCaption": "任务图谱 · 横向是依赖顺序，虚线框是层级归属",
+      "floatOne": {
+        "title": "锁标记",
+        "desc": "有未完成的前置任务"
+      },
+      "floatTwo": {
+        "title": "红色虚线",
+        "desc": "依赖成环，画出来而不是报错"
+      }
+    },
+    "diff": {
+      "eyebrow": "WHAT'S DIFFERENT",
+      "title": "和清单式工具比，不同在三处",
+      "lead": "这三条不是功能清单上的三行，而是三个建模决定。它们决定了这个产品能回答哪些问题。",
+      "items": [
+        {
+          "tag": "01 / 本体",
+          "title": "任务有本体，不只是一行字",
+          "desc": "每类任务（缺陷、需求、评审……）由一张模板定义它该有哪些字段，任务是模板的实例。改模板不会追改已有任务——实例记着自己用的是哪一版。",
+          "note": "任务详情里写着 bug · v3"
+        },
+        {
+          "tag": "02 / 图",
+          "title": "任务之间是图，不是列表",
+          "desc": "除了父子层级，任务还能有依赖 / 阻塞 / 引用这些语义边。于是「谁卡住了谁」是能被查询、能被画出来的，而不是靠人在会上复述。",
+          "note": "依赖顺序 = 图上的横向轴"
+        },
+        {
+          "tag": "03 / 边界",
+          "title": "项目是硬隔离边界",
+          "desc": "不是你的项目，对你来说等于不存在：返回 404，而不是 403。全局管理员也没有例外——任务口径一律按项目成员制过滤，管理员要看得先加入，而加入会留痕。",
+          "note": "404 而不是 403，是刻意的"
+        }
+      ],
+      "figureAlt": "WorkGraph 概念关系图",
+      "figureCaption": "概念关系图 · 每个方块都是产品里的一个真实对象"
+    },
+    "line": {
+      "eyebrow": "MAIN LINE",
+      "title": "一条主线，七步走完一个闭环",
+      "lead": "从进得来到投影出去，产品只有这一条主线；其它一切都挂在它旁边。",
+      "featured": "分水岭",
+      "steps": [
+        {
+          "n": "01",
+          "title": "准入",
+          "desc": "邮箱 + 口令登录。顶栏的项目切换器决定这一页列出谁的数据，侧栏按权限过滤——看不到的条目不是被禁用，是你的角色没有这项权限。"
+        },
+        {
+          "n": "02",
+          "title": "选本体",
+          "desc": "先挑模板再填表。模板决定表单长什么样，也决定这类任务将来能被怎么统计。"
+        },
+        {
+          "n": "03",
+          "title": "建任务",
+          "desc": "动态表单按模板生成，另有自定义字段兜住模板没覆盖的那几格。"
+        },
+        {
+          "n": "04",
+          "title": "编排图",
+          "desc": "挂父子（最多 8 层，不能挂到自己或自己的后代上），连依赖 / 阻塞 / 引用。这一步是产品的分水岭。"
+        },
+        {
+          "n": "05",
+          "title": "推进",
+          "desc": "四态状态机：未开始 / 进行中 / 已完成 / 受阻。看板可拖，进度按直接子任务平均上卷——刻意不加权，要精确口径就看数字，别看百分比。"
+        },
+        {
+          "n": "06",
+          "title": "完成",
+          "desc": "前置没完成的任务会亮锁标记。没有实时协同编辑，但保存时做版本校验，不静默覆盖别人的改动。"
+        },
+        {
+          "n": "07",
+          "title": "语义投影",
+          "desc": "把这张图投影出去：Webhook 事件与 JSON-LD 读接口，让别的系统订阅任务的变化。"
+        }
+      ],
+      "shots": [
+        {
+          "alt": "模板列表界面",
+          "caption": "模板即本体 · 先有字段定义，再有实例"
+        },
+        {
+          "alt": "任务层级树界面",
+          "caption": "层级树 · 最多 8 层，进度按直接子任务平均上卷"
+        }
+      ]
+    },
+    "graph": {
+      "eyebrow": "THE GRAPH VIEW",
+      "title": "一屏看清<accent>谁卡住了谁</accent>",
+      "lead": "自绘 SVG + ELK 布局，不是一张导出的静态图。横向是依赖顺序，虚线框是层级归属；节点底色是状态，左侧色条是优先级，图标是类型。",
+      "legendTitle": "图例",
+      "legend": [
+        {
+          "k": "灰色实线箭头",
+          "v": "依赖"
+        },
+        {
+          "k": "红色实线",
+          "v": "前置任务未完成"
+        },
+        {
+          "k": "红色虚线",
+          "v": "依赖成环"
+        },
+        {
+          "k": "灰色虚线",
+          "v": "引用"
+        },
+        {
+          "k": "加粗",
+          "v": "折叠子树后的聚合边"
+        },
+        {
+          "k": "蓝色加粗",
+          "v": "悬停时点亮整条传递链"
+        }
+      ],
+      "capsTitle": "四件事，它和别处不一样",
+      "caps": [
+        {
+          "title": "筛选从不删节点",
+          "desc": "没命中的节点淡出而不是消失，角上给出「命中 X / Y」。所以你始终知道自己在看整体的哪一部分。"
+        },
+        {
+          "title": "一屏可以直接发出去",
+          "desc": "聚焦模式保留祖先、后代与传递依赖；筛选、聚焦、折叠状态都写进 URL 的查询参数，同事打开看到的是同一屏。"
+        },
+        {
+          "title": "四条导出出口",
+          "desc": "下载 SVG、下载 PNG（2 倍）、复制 PlantUML 源码、另存为项目图表。前三条完全在浏览器里完成，图不出站。"
+        },
+        {
+          "title": "键盘与读屏都能用",
+          "desc": "Tab / Enter 走位，点节点出浮层；另附节点与依赖关系的纯文本清单，读屏不必去啃 SVG。"
+        }
+      ],
+      "limitsTitle": "硬上限，写在明处",
+      "limits": [
+        {
+          "value": "500",
+          "label": "单次抓取的任务上限，超出给横幅提示"
+        },
+        {
+          "value": "150",
+          "label": "超过此数自动折叠一层子树"
+        },
+        {
+          "value": "0.2–2.5×",
+          "label": "缩放范围，超过 40 个节点自动开小地图"
+        }
+      ],
+      "shotAlt": "任务图谱节点浮层",
+      "shotCaption": "点节点出浮层 · 缩略图给出前置 | 本任务 | 后继，各最多 4 条"
+    },
+    "resources": {
+      "eyebrow": "ONE MECHANISM",
+      "title": "文档、图表、白板、附件、外链，是一种对象的五个类型",
+      "lead": "WorkSync 里的五个模块，在这里是同一套资源机制的五个 kind：同一份权限、同一个回收站、同一种分享。不是五个子系统各写一遍。",
+      "items": [
+        {
+          "kind": "markdown",
+          "title": "文档库",
+          "desc": "树最多 5 级，约 2 秒自动保存。完整版本历史：行级 diff、预览、打标、回滚，历史只追加不改写。文档互链按 id 补全，所以改名不断链。"
+        },
+        {
+          "kind": "diagram",
+          "title": "图表（PlantUML）",
+          "desc": "渲染走自建的 PlantUML 服务端，源码不进 URL、不进 Referer、不进代理日志。10 万字符上限，语法错误返回一张带批注的错误图；项目的任务关系图自动生成。"
+        },
+        {
+          "kind": "whiteboard",
+          "title": "白板",
+          "desc": "Excalidraw 画布，自动保存，只存画布、背景与网格。只接受位图粘贴——SVG 有脚本注入风险，所以不收。画布上限 3MB。"
+        },
+        {
+          "kind": "file",
+          "title": "附件",
+          "desc": "默认 50MB，平台策略可调 1–500MB。病毒扫描失败即拒：扫描器没配、连不上、超时，一律拒绝上传，而不是放过去。"
+        },
+        {
+          "kind": "external_url",
+          "title": "外链",
+          "desc": "站外资料登记在册，和其它资源一样能挂到任务上、进回收站、被分享。"
+        }
+      ],
+      "shots": [
+        {
+          "alt": "资源库界面",
+          "caption": "资源库 · 一种对象、五个 kind"
+        },
+        {
+          "alt": "PlantUML 图表界面",
+          "caption": "图表 · 服务端渲染，源码不出现在地址里"
+        }
+      ]
+    },
+    "governance": {
+      "eyebrow": "GOVERNANCE",
+      "title": "权限是两层相乘出来的",
+      "lead": "全局角色（admin / user）决定你能进哪些页面，项目角色（PM / 协作者 / 测试 / 观察者）决定你能动哪些任务。两层相乘，认不出的角色一律回退成最小权限。",
+      "items": [
+        {
+          "title": "管理员不等于能读一切",
+          "desc": "治理页——用户、日志、项目清单——归管理员；项目内容仍按成员制过滤。没有一扇后门通向他不是成员的项目，而加入某个项目这件事本身会被审计。"
+        },
+        {
+          "title": "审计只记该记的",
+          "desc": "五类白名单：越权、分享、销毁性操作、认证与凭据、配置变更，另外所有被拒绝的动作一并高亮。普通字段编辑去对象自己的活动动态，不挤进审计。审计没有 TTL。"
+        },
+        {
+          "title": "一个账号只在一处登录",
+          "desc": "后登录的那一处生效。强制下线不是即时断线、也不改口令；要真正堵住一个人得用停用。账号从不删除——删了，审计里的「谁做的」就指向虚空。"
+        },
+        {
+          "title": "回收站的两种命运",
+          "desc": "文档 / 图表 / 白板 / 附件 / 外链软删 30 天可恢复；任务是立即彻底删除，用「有子任务的任务不允许直接删」兜住。分享链接随删除失效，恢复也不会复活。"
+        }
+      ],
+      "figureAlt": "两层角色模型示意图",
+      "figureCaption": "全局角色 × 项目角色 · 两层相乘",
+      "shotAlt": "审计日志界面",
+      "shotCaption": "审计日志 · 五类白名单，被拒绝的动作一并高亮"
+    },
+    "api": {
+      "eyebrow": "SEMANTIC PROJECTION",
+      "title": "这张图可以被别的系统<accent>订阅</accent>",
+      "lead": "对外访问的身份是外部主体，不是一串裸令牌——它同样受项目成员制约束。订阅范围可选：指定任务、项目根任务、指派给我。",
+      "items": [
+        {
+          "tag": "事件",
+          "title": "六类事件",
+          "desc": "task.created / task.updated / task.status_changed / task.deleted，以及 link.created / link.deleted。任务和关系的变化都在里面。"
+        },
+        {
+          "tag": "签名",
+          "title": "按原始字节验签，按 id 去重",
+          "desc": "消费方要对原始 body 字节验签，并按 payload 里的 id 去重——产品不承诺全局顺序，重复投递是允许的。"
+        },
+        {
+          "tag": "重投",
+          "title": "退避阶梯写在明处",
+          "desc": "1 分钟 → 5 分钟 → 30 分钟 → 2 小时 → 6 小时，用满仍失败转死信。投递记录里能看到失败原因。"
+        },
+        {
+          "tag": "读接口",
+          "title": "JSON-LD 语义投影",
+          "desc": "只读的任务列表与任务详情两个接口。带上 JSON-LD 的 Accept 头就拿到语义投影，响应带 Vary: Accept。目前只有读，没有对外写接口。"
+        },
+        {
+          "tag": "集成",
+          "title": "一个平台一个插件",
+          "desc": "内置 GitHub。在线导入与离线导入共用同一套映射与幂等逻辑，结果逐字段一致；重跑安全，「新建 0 / 跳过 48」就是成功。单向只读，产品里的改动不回流上游。"
+        }
+      ],
+      "headersTitle": "投递头",
+      "headers": [
+        "X-TaskGraph-Signature: sha256=HMAC-SHA256(secret, raw body)",
+        "X-TaskGraph-Delivery: 本次投递的编号"
+      ],
+      "nameNote": "WorkGraph 是产品名；代码仓库、CLI 与投递头里的标识一律是 TaskGraph，对接时按上面的头名写死即可。",
+      "tokenNote": "令牌只在签发那一刻完整显示一次，之后只剩 8 位指纹；签发本身是最高严重级的审计事件。",
+      "figureAlt": "订阅与投递流程示意图",
+      "figureCaption": "订阅 → 事件 → 签名投递 → 重试",
+      "shotAlt": "订阅管理界面",
+      "shotCaption": "订阅 · 外部主体、范围、令牌指纹与投递健康度"
+    },
+    "platform": {
+      "eyebrow": "DEPLOYMENT",
+      "title": "部署在你自己的机器上",
+      "lead": "完整闭环正在真实项目里跑。一套 compose 起全栈，数据、图源与文件都不出你的网络。",
+      "items": [
+        {
+          "title": "一套 compose 起全栈",
+          "desc": "六个服务：应用、单实例 worker、MongoDB 7 副本集、对象存储、上传病毒扫描、PlantUML 渲染。只有应用容器对外，其余四个不发布宿主端口，只在栈内网络可见。"
+        },
+        {
+          "title": "读路径上没有聚合",
+          "desc": "P95 内部查询 200ms 以内：复合索引一律以 projectId 领头，判祖先走物化路径，进度在写时算好。读全在服务端组件完成，客户端没有要缓存的请求。"
+        },
+        {
+          "title": "图源与文件字节都不出内网",
+          "desc": "PlantUML 自托管并钉死沙箱配置；对象存储不发预签名 URL，文件字节全部经应用转发，所以它没有理由对外可达。构建期同样不外联，遥测一律关掉。"
+        },
+        {
+          "title": "升级是幂等的两步",
+          "desc": "先建集合、校验器与索引，再灌内置手册——两步都幂等，升级时重跑不会重复写入。发信配置改完自增一位版本号即热生效，worker 不用重启。"
+        }
+      ]
+    },
+    "cta": {
+      "badge": "WORKGRAPH",
+      "title": "想看它跑在你自己的排期上？",
+      "description": "约一次 30 分钟的演示：拿你手上一段真实排期，把依赖和层级画成图，当场看清哪条链卡住了。正在用 WorkSync 的团队可以顺便聊迁移路径。",
+      "button": "预约演示",
+      "note": "1 个工作日内回复",
+      "back": "回到 WorkSync"
+    }
+  },
+  "Shopping": {
+    "nav": {
+      "capabilities": "核心能力",
+      "storefront": "商城前台",
+      "admin": "管理后台",
+      "backHome": "返回首页"
+    },
+    "hero": {
+      "eyebrow": "小商城",
+      "title": "H5 移动电商平台",
+      "tagline": "开箱一个能跑起来的移动商城",
+      "description": "商品、分类、搜索、购物车、账号与管理后台都已就位，按手机屏幕设计，扫码即用。首页横幅与入口在后台改，不用改代码；整套可容器化私有部署，数据留在你自己的库里。",
+      "openShopping": "进入商城",
+      "viewCapabilities": "了解核心能力"
+    },
+    "core": {
+      "eyebrow": "核心能力",
+      "title": "一个移动商城真正需要的那几件事",
+      "lead": "没有堆砌功能清单。下面六项是这套商城实际做了的部分，每一项都能在线上直接点到。",
+      "items": [
+        {
+          "title": "移动端优先",
+          "desc": "按手机屏幕设计的 H5 界面，浏览、搜索、加购的路径都落在拇指范围内，不是桌面站缩小版。"
+        },
+        {
+          "title": "商品与分类",
+          "desc": "商品含名称、描述、价格、库存、分类与上下架状态；列表页两列网格铺开，分类以标签挂在卡片上。"
+        },
+        {
+          "title": "搜索状态写在地址栏",
+          "desc": "关键词同步到 URL，一次搜索的结果可以直接发给别人、可以收藏、可以用浏览器后退。"
+        },
+        {
+          "title": "加购不用先登录",
+          "desc": "购物车存在浏览器本地，关掉页面再回来还在，不登录也能先挑；这一版止步于购物车，结算与订单还没做。"
+        },
+        {
+          "title": "首页在后台配",
+          "desc": "首页横幅文案与快捷入口（图标、标签、跳转关键词、排序、启停）都在后台改，运营调文案不用发版。"
+        },
+        {
+          "title": "命令面板",
+          "desc": "Cmd / Ctrl + K 打开命令面板，首页、商品、搜索、购物车一键直达。"
+        }
+      ]
+    },
+    "storefront": {
+      "eyebrow": "商城前台",
+      "title": "从浏览到加购，三屏走完",
+      "lead": "首页看推荐与入口，列表页两列往下刷，详情页看图看价看库存，然后加进购物车。整条路径没有多余跳转。",
+      "highlights": [
+        "首页：可配置横幅 + 快捷入口 + 商品流",
+        "列表页：两列网格，卡片上带分类标签",
+        "详情页：主图、价格、库存与商品描述",
+        "购物车：存在浏览器本地，可改数量、看合计"
+      ]
+    },
+    "search": {
+      "eyebrow": "搜索与入口",
+      "title": "一条搜索链接就能发出去",
+      "lead": "搜索把关键词同步到地址栏：结果页可以发给同事、可以收藏、可以后退回上一次的关键词，刷新也不丢。首页的每个快捷入口本质上就是一条预置的搜索链接，后台改关键词就能换入口指向。",
+      "highlights": [
+        "关键词直接反映在 URL 上",
+        "结果页可分享、可收藏、可后退",
+        "快捷入口 = 预置关键词，后台可改",
+        "命令面板 Cmd / Ctrl + K 直达搜索"
+      ]
+    },
+    "admin": {
+      "eyebrow": "管理后台",
+      "title": "商品和首页都能自己改",
+      "lead": "管理员登录后进入后台：商品的增删改与上下架在一处完成，首页横幅与快捷入口也在后台配置。管理员身份由环境变量里的白名单控制，不是靠前端藏按钮。",
+      "highlights": [
+        "商品管理：新增、编辑、上下架、库存与分类",
+        "首页配置：横幅文案、快捷入口增删与排序",
+        "管理员白名单由 ADMIN_EMAILS 环境变量控制",
+        "登录基于 NextAuth v5，密码哈希存储"
+      ]
+    },
+    "mobile": {
+      "eyebrow": "移动端",
+      "title": "加到主屏，就是一家店",
+      "lead": "H5 页面加到手机主屏后按独立应用打开，浏览与加购的手感和原生应用一致。"
+    },
+    "scenarios": {
+      "eyebrow": "适用场景",
+      "title": "什么情况下用得上",
+      "items": [
+        {
+          "title": "快速开店",
+          "desc": "手上有一批商品要挂上去卖，但不想从零搭一套前台加后台。"
+        },
+        {
+          "title": "活动临时商城",
+          "desc": "为一次活动或展会做一个临时店铺，扫码进店，活动结束就下线。"
+        },
+        {
+          "title": "内部选品与领用",
+          "desc": "把内部可选物品做成商品列表，同事按分类挑选、加购后提交。"
+        },
+        {
+          "title": "二次开发底座",
+          "desc": "结构清晰的 Next.js 16 + Drizzle 代码，作为自有电商项目的起点。"
+        }
+      ]
+    },
+    "stack": {
+      "eyebrow": "技术与部署",
+      "title": "现代栈，可以装进你自己的服务器",
+      "lead": "Next.js 16 的 standalone 产物打进容器镜像，托管在私有 Registry，一条命令装到服务器上。数据库可以单独起一个，也可以共用宿主机上已有的 PostgreSQL；备份脚本随仓库提供。",
+      "items": [
+        "Next.js 16 + React 19 + TypeScript",
+        "PostgreSQL + Drizzle ORM",
+        "NextAuth v5 身份验证",
+        "容器化部署 · 私有 Registry · 备份脚本"
+      ]
+    },
+    "cta": {
+      "title": "想把它变成你自己的商城？",
+      "lead": "约一次 30 分钟的沟通：说清你要卖什么、卖给谁，一起看这套底座要改哪几处，以及私有化部署怎么落地。",
+      "action": "先进商城看看",
+      "contact": "预约咨询"
+    },
+    "shots": {
+      "home": "首页整屏：横幅 + 快捷入口 + 下方商品流，滚到能看见商品卡片为止",
+      "productsList": "商品列表页「全部商品」，两列网格，屏幕上有多张商品卡",
+      "productDetail": "商品详情页：主图、名称、价格、库存与「加入购物车」按钮同屏",
+      "cart": "购物车页，放 2–3 件商品，能看到数量步进器与合计金额",
+      "search": "搜索结果页，带 keyword 参数的地址栏尽量可见，结果不少于 4 条",
+      "me": "我的页面，已登录状态，能看到账号信息与购物车入口",
+      "adminProducts": "管理后台商品管理页，表格里有若干商品，含上下架状态列",
+      "adminHome": "管理后台首页配置页：横幅文案表单 + 快捷入口列表"
+    }
+  },
+  "TimeSlot": {
+    "nav": {
+      "booking": "预约小站",
+      "dashboard": "从业者后台",
+      "plans": "套餐",
+      "backHome": "返回首页"
+    },
+    "hero": {
+      "eyebrow": "TimeSlot",
+      "title": "独立从业者预约 SaaS",
+      "tagline": "5 分钟拥有自己的预约小站",
+      "description": "注册就有一个公开预约小站：一条链接、一张二维码，学员自己选服务、挑时段、留联系方式。你在后台维护服务与可约时间，收款方式和价格你自己跟学员谈，钱不经过平台。",
+      "openBooking": "看一个真实的预约小站",
+      "viewCapabilities": "了解核心能力"
+    },
+    "core": {
+      "eyebrow": "核心能力",
+      "title": "一个人排期真正需要的那几件事",
+      "lead": "它不是给机构做的排课系统，是给一个人用的。下面六项就是全部重点。",
+      "items": [
+        {
+          "title": "一人一个预约小站",
+          "desc": "注册即分配公开地址与二维码，发链接或贴二维码就能收预约，学员不用装任何应用。"
+        },
+        {
+          "title": "服务自己定",
+          "desc": "按服务配置名称、时长与价格，一个人可以同时挂多种服务，也可以临时下架其中一种。"
+        },
+        {
+          "title": "可约时段自己排",
+          "desc": "按周设置可约时间段，学员只会看到你真的能约的时间，改完立即对外生效。"
+        },
+        {
+          "title": "预约与客户库",
+          "desc": "每笔预约都进后台，可确认、改期、取消；来过的学员自动沉淀成客户档案，能查历史。"
+        },
+        {
+          "title": "邮件提醒",
+          "desc": "定时任务在约定时间之前发出邮件提醒，你和学员都不容易忘。"
+        },
+        {
+          "title": "钱不过平台",
+          "desc": "平台只收订阅费，不碰交易流水，学员的钱怎么收由你决定。"
+        }
+      ]
+    },
+    "booking": {
+      "eyebrow": "学员这一侧",
+      "title": "打开链接，三步约完",
+      "lead": "学员不用注册、不用装应用：打开你的小站，选一个服务，在日历上挑一个还空着的时段，填联系方式提交，拿到一张预约凭证。",
+      "highlights": [
+        "公开链接 + 二维码，发在群里就能用",
+        "选服务：看到名称、时长与价格",
+        "选时段：只显示你设过的可约时间",
+        "提交后拿到预约凭证，凭链接可随时查看"
+      ]
+    },
+    "dashboard": {
+      "eyebrow": "从业者这一侧",
+      "title": "后台只有你会用到的几件事",
+      "lead": "六个页面覆盖日常：预约、客户库、可约时段、服务、成员、我的资料与二维码。没有多余模块，也没有需要培训才会用的部分。",
+      "highlights": [
+        "预约：本月概览与近期安排，确认、改期、取消都在同一张表",
+        "服务管理：名称、时长、价格、是否对外展示",
+        "可约时段：按周排，改完立即对外生效",
+        "成员：多位老师各自接单，来的人也可以指定谁",
+        "客户库：来过的人自动成档，可查历史",
+        "我的资料：简介、联系方式与小站二维码"
+      ]
+    },
+    "onboarding": {
+      "eyebrow": "上手与套餐",
+      "title": "三步向导起步，用得开了再升级",
+      "lead": "注册后走一遍三步初始化向导——填资料、建第一个服务、设可约时段，完成即可对外收预约。登录支持手机号加验证码，也支持邮箱加密码。套餐分三档，可以先用免费档把整个流程跑通，等服务数、客户数与预约量不够用了再升。",
+      "highlights": [
+        "三步向导：填资料 → 建服务 → 设时段",
+        "登录双轨：手机号 + 验证码 / 邮箱 + 密码",
+        "免费档可先跑通完整流程",
+        "升级后去掉水印并开启邮件提醒"
+      ],
+      "plansLink": "查看套餐与价格"
+    },
+    "mobile": {
+      "eyebrow": "移动端",
+      "title": "学员基本都在手机上约",
+      "lead": "预约小站按手机屏幕设计。二维码贴在门口、印在名片上、发在群里，扫开就是预约页。"
+    },
+    "scenarios": {
+      "eyebrow": "适用场景",
+      "title": "为哪些人做的",
+      "items": [
+        {
+          "title": "独立私教",
+          "desc": "健身、乐器、书法这类一对一课程，学员自助约课，不再靠聊天记录排表。"
+        },
+        {
+          "title": "心理咨询师",
+          "desc": "按固定咨询时长排期，来访者自行挑可约时段，减少来回确认。"
+        },
+        {
+          "title": "家教",
+          "desc": "按科目挂成不同服务，家长扫码为孩子约课，时间冲突当场就能看到。"
+        },
+        {
+          "title": "小型工作室",
+          "desc": "两三个人共用一个小站，服务分开挂，各自维护自己的可约时段。"
+        }
+      ]
+    },
+    "stack": {
+      "eyebrow": "技术与部署",
+      "title": "多租户，但每个人只看到自己那份",
+      "lead": "中间件负责解析租户并做路由守卫，套餐限制在服务端校验，不是前端把按钮藏起来。邮件通知与定时提醒内置，不依赖第三方排程服务。",
+      "items": [
+        "Next.js 16 + React 19 + TypeScript",
+        "PostgreSQL + Drizzle ORM · 多租户",
+        "NextAuth v5 · 手机验证码 / 邮箱密码",
+        "Nodemailer + node-cron 邮件提醒"
+      ]
+    },
+    "cta": {
+      "title": "想要一个自己的预约小站？",
+      "lead": "约一次 30 分钟的沟通：说清你的服务怎么排、时长和价格怎么定，我们把小站配好，你当天就能把二维码发出去。",
+      "action": "看一个真实的小站",
+      "contact": "预约咨询"
+    },
+    "shots": {
+      "publicSite": "公开预约小站首页（/u/用户名）：工作室名、简介与服务列表同屏",
+      "servicePicker": "选择服务那一步，至少 2 个服务，能看到时长与价格",
+      "slotPicker": "选时段：日期条 + 当天可约时段网格，要有若干可点的时段",
+      "bookingDone": "提交成功页或预约凭证，含预约时间与服务名",
+      "dashboard": "从业者后台概览（/dashboard）：本月预约数与近期安排",
+      "services": "服务管理页（/dashboard/services），列表里有 2–3 个服务",
+      "availability": "可约时段设置页（/dashboard/availability）：按周的时段配置界面",
+      "staff": "成员管理页（/dashboard/staff），有 2–3 位成员及各自简介",
+      "clients": "客户库（/dashboard/clients）：截图前请换成演示数据，不要露出真实姓名与手机号",
+      "qrcode": "我的资料页里的小站二维码，或二维码分享弹窗"
+    }
+  },
+  "BusinessHome": {
+    "meta": {
+      "title": "企业软件架构与 AI 自动化平台 | Murphy Code Innovations",
+      "description": "Murphy Code Innovations：企业软件架构、AI 自动化平台与实用数字产品。Austin 注册，创始人常驻 Houston，远程服务全美。",
+      "ogTitle": "企业软件架构与 AI 自动化平台 | Murphy Code Innovations",
+      "ogDescription": "从企业级软件架构到 AI 驱动的自动化平台：可靠、可验证、可交付的软件工程。Austin 注册，远程服务全美。",
+      "orgDescription": "一家 2026 年注册于得克萨斯州奥斯汀的软件技术公司：企业软件架构、AI 自动化平台、云原生与分布式系统、DevOps 工程，以及解决实际业务问题的数字产品。创始人常驻 Houston，远程服务全美客户。"
+    },
+    "header": {
+      "skip": "跳到正文",
+      "brand": "Murphy Code Innovations",
+      "navServices": "服务",
+      "navPlatform": "平台",
+      "navSolutions": "解决方案",
+      "navAbout": "关于",
+      "cta": "联系我们"
+    },
+    "hero": {
+      "eyebrow": "企业软件工程 · AI 自动化",
+      "title": "我们做软件，更做智能。",
+      "lead": "从企业级软件架构到 AI 驱动的自动化平台，我们帮企业构建、升级并运营真正产生价值的智能软件系统。Austin 注册，创始人常驻 Houston，远程服务全美。",
+      "ctaPrimary": "了解 AI 自动化平台",
+      "ctaSecondary": "聊聊你的项目"
+    },
+    "systemMap": {
+      "title": "系统地图",
+      "governed": "已治理",
+      "current": "现状",
+      "target": "目标状态",
+      "currentNote": "决策散落在工单里，背后的理由都丢了。",
+      "targetNote": "每个决策都有负责人和书面理由。",
+      "layers": [
+        {
+          "name": "架构",
+          "note": "决策有据",
+          "nodes": [
+            "评估",
+            "目标设计",
+            "技术选型"
+          ]
+        },
+        {
+          "name": "云原生",
+          "note": "服务与运行时",
+          "nodes": [
+            "容器",
+            "服务",
+            "故障转移"
+          ]
+        },
+        {
+          "name": "DevOps",
+          "note": "交付与运维",
+          "nodes": [
+            "流水线",
+            "环境",
+            "可观测性"
+          ]
+        },
+        {
+          "name": "转型",
+          "note": "不停摆的变革",
+          "nodes": [
+            "现代化",
+            "集成",
+            "自动化"
+          ]
+        }
+      ]
+    },
+    "trust": {
+      "items": [
+        {
+          "value": "20+ 年",
+          "label": "工程生涯"
+        },
+        {
+          "value": "14 年",
+          "label": "在 IBM，从事架构与交付"
+        },
+        {
+          "value": "4 项",
+          "label": "软件著作权登记"
+        },
+        {
+          "value": "按小时或固定价",
+          "label": "合作方式"
+        }
+      ]
+    },
+    "stuck": {
+      "eyebrow": "问题所在",
+      "title": "成长中的企业卡在哪里",
+      "items": [
+        {
+          "title": "手工活占了一周的时间。",
+          "body": "电子表格、重复录入的数据和邮件往来撑起了流程，每多一个客户，负担就重一分。"
+        },
+        {
+          "title": "现成工具不合身。",
+          "body": "要么让业务流程去迁就软件，要么为从用不上的功能付费，因为没有一样东西真正匹配你的实际运转方式。"
+        },
+        {
+          "title": "客户感受到了摩擦。",
+          "body": "回复慢、信息散、没有自助服务，让一家公司显得比实际更难打交道。"
+        }
+      ]
+    },
+    "lines": {
+      "eyebrow": "业务线",
+      "title": "我们的业务线",
+      "currentFocus": "当前重点",
+      "items": [
+        {
+          "title": "企业架构与技术咨询",
+          "body": "面向企业与中型团队：架构评审、目标状态设计、技术选型，以及背后的书面依据。"
+        },
+        {
+          "title": "平台工程与数字化转型",
+          "body": "云原生与分布式系统、DevOps 与 CI/CD，以及对那些还能跑、却已无法安全改动的系统做现代化改造。"
+        },
+        {
+          "title": "面向小企业的定制软件",
+          "body": "定制 Web 应用、SaaS 产品与 MVP、流程自动化与 API 集成，以及持续维护，从一个务实的首期开始。"
+        },
+        {
+          "title": "人工智能与机器学习解决方案",
+          "body": "把人工智能与机器学习用于解决业务问题，建立在同一套架构与交付实践之上。"
+        },
+        {
+          "title": "物流与供应链技术",
+          "body": "我们的首个重大项目：物流追踪与供应链溯源平台。"
+        }
+      ]
+    },
+    "practice": {
+      "eyebrow": "工程实践",
+      "title": "我们的工程实践",
+      "items": [
+        {
+          "title": "企业软件架构与技术咨询",
+          "body": "架构评估、目标状态设计、技术选型，以及两者背后的书面依据。对一个新产品或新应用来说，这就是它扎实的基础。"
+        },
+        {
+          "title": "云原生与分布式系统",
+          "body": "Kubernetes 与容器平台、微服务拆分与韧性设计。这是 SaaS 与平台产品得以持续增长而无需重写背后的工程。"
+        },
+        {
+          "title": "DevOps 与 CI/CD 工程",
+          "body": "构建与发布流水线、环境策略与可观测性。它让应用在上线后保持可靠，让持续维护成为常规工作。"
+        },
+        {
+          "title": "数字化转型工程",
+          "body": "对那些还能跑、却已无法安全改动的系统做现代化改造，把手工流程自动化，并通过 API 连接起周边的系统。"
+        }
+      ],
+      "footnote": "在这套基础之上，我们还交付高端定制软件和人工智能与机器学习解决方案：Web 应用、SaaS 产品与 MVP、流程自动化与 API 集成，以及现有应用的现代化改造。",
+      "footnoteLink": "查看我们的业务线"
+    },
+    "how": {
+      "eyebrow": "流程",
+      "title": "项目如何开展",
+      "steps": [
+        {
+          "title": "理解业务问题",
+          "body": "我们从是什么拖慢了你开始，而不是从技术开始。"
+        },
+        {
+          "title": "定义一个务实的首期",
+          "body": "一个可以交付、可以投入使用、可以证明价值的小范围。"
+        },
+        {
+          "title": "围绕可衡量的目标增量建设",
+          "body": "每一次发布都对应一个你可以验证的业务结果。"
+        }
+      ],
+      "reviewTitle": "已经有一套系统在跑？",
+      "reviewBody": "我们可以从一次固定价格的架构评审开始：两到四周，结束时交付一份书面文档，告诉双方是否值得开展更大规模的合作。",
+      "briefTitle": "项目简报示例",
+      "briefChallenge": "挑战",
+      "briefChallengeBody": "货运状态散落在承运商邮件和电子表格里，客户打电话来问订单到哪了。",
+      "briefPhase": "首期",
+      "briefPhaseBody": "一个从各承运商收集状态事件的追踪服务，和一个客户可以自己查询的状态页面。",
+      "briefMeasure": "如何衡量",
+      "briefMeasureBody": "每周“我的订单在哪”来电量，以及发现延迟发货所需的时间。",
+      "briefNote": "这只是我们如何框定首期的一则示意，不是客户案例。"
+    },
+    "why": {
+      "eyebrow": "为什么选 Murphy Code",
+      "title": "为什么选 Murphy Code",
+      "items": [
+        {
+          "title": "架构师主导合作。",
+          "body": "每一次合作都由我们的 CTO 主导，他负责公司的技术战略、软件架构与技术创新，约二十年的履历中包括在 IBM 的十四年，曾为一家世界 500 强零售商、中国移动、耐克和一汽交付平台。"
+        },
+        {
+          "title": "履历有深度。",
+          "body": "我们的 CTO 撰写了由人民邮电出版社出版、用于高校与企业培训的 Angular 开发教材，拥有四项软件著作权登记，并且是全球第 45 位获得 IBM 全栈 Java 与开源认证的工程师。"
+        },
+        {
+          "title": "推理过程归你所有。",
+          "body": "每一次合作都会产出归你所有、可交给下一位工程师的文档：做了哪些决策、为什么这样决策、以及我们选择不做什么。"
+        }
+      ]
+    },
+    "facts": {
+      "eyebrow": "一览",
+      "title": "Murphy Code 一览",
+      "items": [
+        {
+          "term": "法定名称",
+          "value": "Murphy Code Innovations, LLC"
+        },
+        {
+          "term": "亦称",
+          "value": "MurphyCode、MCI"
+        },
+        {
+          "term": "业务范围",
+          "value": "企业软件架构、云原生与分布式系统、DevOps 与 CI/CD 工程、数字化转型工程，以及高端软件开发和人工智能与机器学习解决方案"
+        },
+        {
+          "term": "服务对象",
+          "value": "美国各地企业，从小企业到企业团队"
+        },
+        {
+          "term": "总部",
+          "value": "得克萨斯州奥斯汀"
+        },
+        {
+          "term": "服务区域",
+          "value": "美国全境，适宜时远程交付"
+        },
+        {
+          "term": "合作方式",
+          "value": "按小时或固定价格"
+        },
+        {
+          "term": "当前重点",
+          "value": "物流追踪与供应链溯源平台"
+        },
+        {
+          "term": "成立时间",
+          "value": "2026 年，注册于得克萨斯州奥斯汀"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "常见问题",
+      "title": "最常被问到的问题",
+      "items": [
+        {
+          "q": "Murphy Code Innovations 是做什么的？",
+          "a": "Murphy Code Innovations, LLC（MurphyCode）是一家 2026 年注册于得克萨斯州奥斯汀的软件技术公司。从事企业软件架构、云原生与分布式系统、DevOps 与 CI/CD 工程、数字化转型、高端软件开发和人工智能与机器学习解决方案。"
+        },
+        {
+          "q": "你们的客户是谁？",
+          "a": "美国各地企业，从小企业主到企业团队，凡是需要扎实的架构、需要可扩展或可集成的系统、或需要把一个新产品真正做好的企业。"
+        },
+        {
+          "q": "你们开发什么样的软件？",
+          "a": "定制 Web 应用、SaaS 产品与 MVP、人工智能与机器学习解决方案、业务流程自动化与 API 集成，以及现有应用的现代化改造与维护，全部建立在我们的架构、云原生和 DevOps 实践之上。"
+        },
+        {
+          "q": "项目如何开始？",
+          "a": "你描述自己的业务挑战，并收到一份初步项目评估。随后我们定义一个务实的首期，围绕可衡量的业务目标增量建设。"
+        },
+        {
+          "q": "你们能改进我们已有的软件吗？",
+          "a": "可以。我们对现有应用做现代化改造与维护。对较大的系统，我们可以从一次固定价格的架构评审开始：两到四周，结束时交付一份书面文档。"
+        },
+        {
+          "q": "你们在哪里工作、价格怎么算？",
+          "a": "我们总部在得克萨斯州奥斯汀，服务美国全境，适宜时远程交付。合作按小时或固定价格。"
+        },
+        {
+          "q": "Murphy Code Innovations 有哪些业务线？",
+          "a": "企业架构与技术咨询；平台工程与数字化转型；面向小企业的定制软件；人工智能与机器学习解决方案；以及物流与供应链技术，包括一个物流追踪与供应链溯源平台。"
+        },
+        {
+          "q": "你们同时服务小企业和大企业吗？",
+          "a": "是的。小企业通常找我们做定制 Web 应用、SaaS 产品与 MVP、自动化与集成、以及维护。较大的组织通常找我们做架构评审、云原生平台、DevOps 和数字化转型。两边都由我们的 CTO 主导。"
+        },
+        {
+          "q": "你们做物流与供应链吗？",
+          "a": "是的。我们的首个重大项目把架构、云原生和 DevOps 实践应用于物流与供应链：一个物流追踪与供应链溯源平台。"
+        },
+        {
+          "q": "谁主导工作？",
+          "a": "每一次合作都由我们的 CTO 主导，他是一位拥有约二十年工程经验的架构师，其中包括在 IBM 的十四年。"
+        }
+      ]
+    },
+    "closing": {
+      "title": "告诉我们你的业务挑战。",
+      "body": "你将收到一份初步项目评估。",
+      "cta": "获取项目评估",
+      "call": "或致电 346-515-8280"
+    },
+    "footer": {
+      "blurb": "企业软件架构、云原生系统、DevOps 工程与数字化转型，以及面向各种规模企业的定制软件。得克萨斯州奥斯汀。",
+      "contactTitle": "联系方式",
+      "address1": "5900 Balcones Drive, Suite 100",
+      "address2": "Austin, TX 78731",
+      "companyTitle": "公司",
+      "about": "关于",
+      "services": "服务",
+      "faq": "常见问题",
+      "copyright": "© 2026 Murphy Code Innovations, LLC。保留所有权利。成立于 2026 年。"
+    },
+    "services": {
+      "eyebrow": "我们的服务",
+      "title": "工程 · 自动化 · 平台",
+      "lead": "三条业务线，同一套工程标准：可靠、可验证、可交付。",
+      "items": [
+        {
+          "icon": "code",
+          "title": "软件工程",
+          "body": "企业架构、定制软件、云原生应用与分布式系统，为规模化而建，为长期运营而设计。"
+        },
+        {
+          "icon": "bot",
+          "title": "AI 自动化",
+          "body": "AI 驱动的工作流与任务编排：AI 生成意图，确定性系统执行，每一步都可验证、可追溯。"
+        },
+        {
+          "icon": "layers",
+          "title": "数字平台",
+          "body": "解决实际业务问题的实用应用与数字产品：预约、运营、管理，把复杂留给我们。"
+        }
+      ]
+    },
+    "platform": {
+      "eyebrow": "AI 自动化平台",
+      "title": "从 AI 智能，到可靠执行。",
+      "lead": "大模型负责理解与规划，确定性系统负责执行与验证——中间的每一步，人都能看懂、能干预、能追溯。",
+      "features": [
+        {
+          "icon": "shield",
+          "title": "管控与审批",
+          "body": "人工审批、策略约束、变更预览。AI 只提建议，拍板的人是你。"
+        },
+        {
+          "icon": "check",
+          "title": "完整性与校验",
+          "body": "受控操作、写前备份、结果可验证。做没做成，有证据说话，不靠口头保证。"
+        },
+        {
+          "icon": "history",
+          "title": "可追溯与可恢复",
+          "body": "全程审计日志，失败可回滚。出错知道为什么，坏了知道怎么修。"
+        }
+      ]
+    },
+    "solutions": {
+      "eyebrow": "解决方案",
+      "title": "把智能装进真实的工作流。",
+      "lead": "平台能力先在真实场景里打磨：JobPipe 是首个标杆场景，通用能力随之沉淀。",
+      "items": [
+        {
+          "name": "JobPipe",
+          "desc": "智能求职自动化：从岗位发现、筛选、简历定制，到投递与追踪的完整流水线。",
+          "status": "开发中",
+          "live": false
+        },
+        {
+          "name": "eZBook",
+          "desc": "服务业预约管理平台：预约、排班与客户运营，为服务型商家而建。",
+          "status": "已上线",
+          "live": true
+        },
+        {
+          "name": "DevFlow",
+          "desc": "AI 软件工程工作流：规划、受控代码变更、验证与评审的工程流水线。",
+          "status": "开发中",
+          "live": false
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "为什么选择 Murphy Code",
+      "title": "深厚的工程功底，务实的创新。",
+      "lead": "二十余年软件架构经验，其中十四年在 IBM 构建企业级系统。我们不追风口，只解决真问题。",
+      "pills": [
+        "企业软件架构",
+        "云原生与分布式系统",
+        "DevOps 与平台工程",
+        "AI 工程与自动化",
+        "数字化转型"
+      ]
+    },
+    "contact": {
+      "eyebrow": "开始对话",
+      "title": "一起做点有意义的事。",
+      "body": "系统要升级、产品要从零做起，或者想聊聊 AI 自动化能为你做什么——先聊聊，再看怎么做最合适。",
+      "ctaPrimary": "聊聊工程项目",
+      "ctaSecondary": "聊聊 AI 自动化",
+      "phoneLabel": "或致电 +1 (346) 515-8280"
+    }
+  },
+  "ConceptHome": {
+    "meta": {
+      "title": "Murphy Code Innovations | 构建软件，驱动智能",
+      "description": "Murphy Code Innovations 构建企业软件、AI 自动化平台与智能商业解决方案。",
+      "ogTitle": "Murphy Code Innovations | 构建软件，驱动智能",
+      "ogDescription": "从企业软件架构到 AI 自动化，我们帮助企业构建真正产生价值的智能软件系统。"
+    },
+    "header": {
+      "services": "服务",
+      "platform": "平台",
+      "solutions": "解决方案",
+      "about": "关于",
+      "cta": "联系我们 ↗",
+      "contact": "联系"
+    },
+    "hero": {
+      "kicker": "工程化智能",
+      "title": "我们构建软件，我们创造智能。",
+      "titleA": "我们构建软件，",
+      "titleB": "我们创造智能。",
+      "lead": "从企业软件架构到 AI 驱动的自动化，我们帮助企业构建、升级和运营真正产生价值的智能软件系统。",
+      "ctaPrimary": "探索我们的平台 ↗",
+      "ctaSecondary": "聊聊您的项目",
+      "imageAlt": "Murphy Code AI 自动化架构：智能、治理、确定性执行与业务系统",
+      "trustNote": "为真实业务成果而构建"
+    },
+    "services": {
+      "kicker": "我们做什么",
+      "title": "工程。自动化。平台。",
+      "lead": "从架构与定制开发到智能自动化，我们在每一个阶段都带来深厚的工程功底。",
+      "items": [
+        {
+          "icon": "⌘",
+          "title": "软件工程",
+          "body": "企业架构、定制软件、云原生应用与分布式系统，为规模而生。"
+        },
+        {
+          "icon": "✧",
+          "title": "AI 自动化",
+          "body": "AI 驱动的工作流、智能任务编排与受控自动化，为可靠结果而设计。"
+        },
+        {
+          "icon": "▦",
+          "title": "数字平台",
+          "body": "实用的业务应用与数字产品，简化运营，解决真实的业务难题。"
+        }
+      ]
+    },
+    "platform": {
+      "kicker": "AI 自动化平台",
+      "title": "从 AI 智能，到可靠执行。",
+      "lead": "AI 可以推理、分析、生成计划。而真实世界的自动化，需要治理、确定性执行、验证、可追溯与可恢复。",
+      "features": [
+        {
+          "icon": "✓",
+          "title": "治理与管控",
+          "body": "人工审批、策略控制与变更预览。"
+        },
+        {
+          "icon": "◎",
+          "title": "完整性与验证",
+          "body": "受控操作，结果可验证。"
+        },
+        {
+          "icon": "↻",
+          "title": "可追溯与可恢复",
+          "body": "操作可审计，具备韧性与恢复路径。"
+        }
+      ]
+    },
+    "solutions": {
+      "kicker": "解决方案",
+      "title": "以智能应对真实的工作流。",
+      "lead": "我们把 AI 与软件工程，用在真实的业务与运营挑战上。",
+      "back": "全部方案",
+      "items": [
+        {
+          "icon": "⌕",
+          "name": "JobPipe",
+          "desc": "智能求职自动化——从发现、筛选到定制投递与跟踪。",
+          "detailLead": "JobPipe 抓住了当前 AI 自动化的一个核心痛点：AI 可以理解业务、生成方案、执行任务，但如何确保它不误操作、不破坏数据、执行过程可追踪、结果可以验证、出现问题能够恢复？",
+          "features": [
+            "AI 执行者（Muse）+ 确定性引擎——AI 负责提议，引擎负责把关",
+            "申请单：每个任务先定范围、经审批再执行",
+            "回执：AI 的每一步操作都有可验证的执行凭证",
+            "Git 回滚：任何变更一键可逆",
+            "Web 看板：投递、状态、历史一目了然",
+            "智能匹配与定制化申请，全流程跟踪",
+            "每日对账：每一份投递都有记录，绝不遗漏",
+            "简历版本管理：每份投递用的是哪个版本一清二楚",
+            "卡住预警：有投递卡住了立刻知道"
+          ],
+          "tag": "开发中",
+          "tagVariant": ""
+        },
+        {
+          "icon": "▦",
+          "name": "eZBook",
+          "desc": "面向服务型企业的经营管理与预约排班，覆盖预订与客户运营。",
+          "detailLead": "eZBook 终结服务行业的日常混乱：漏接电话、重复预约、客户爽约、客户信息散落在笔记本和聊天记录里。",
+          "features": [
+            "7×24 在线预约——客户半夜也能自己下单",
+            "自动提醒，大幅降低爽约率",
+            "客户档案：完整的服务历史一目了然",
+            "四语支持（中/英/西/法），服务多元客群",
+            "$29/月简单会员制——无佣金、无按单收费",
+            "商家名录展示，带来自然流量",
+            "员工管理：排班、角色、权限分人设置",
+            "支付集成：预约时直接收定金和尾款",
+            "评价引擎：把满意客户变成公开好评"
+          ],
+          "tag": "抢先体验",
+          "tagVariant": "mint"
+        },
+        {
+          "icon": "‹ ›",
+          "name": "DevFlow",
+          "desc": "AI 软件工程工作流：规划、受控代码变更、验证与评审。",
+          "detailLead": "DevFlow 回答了每个团队对 AI 编程的疑问：快速生成代码很容易，但如何始终掌控？",
+          "features": [
+            "AI 的每一处改动都以提案形式呈现，绝无意外",
+            "AI 辅助规划，把工作拆成可评审的步骤",
+            "自动化验证：测试与检查在合并前全部跑通",
+            "人工评审流程——最终决定权永远在团队手里",
+            "完整审计链：谁批准了什么、何时、为什么",
+            "现实与计划不符时，一键回滚",
+            "范围护栏：AI 只在您划定的边界内行动",
+            "增量交付：小步快走、可评审，拒绝大爆炸式重写",
+            "团队分析：看清 AI 在哪里加速、人类在哪里把关"
+          ],
+          "tag": "开发中",
+          "tagVariant": "violet"
+        }
+      ]
+    },
+    "about": {
+      "kicker": "为什么选择 Murphy Code",
+      "title": "深厚的工程，务实的创新。",
+      "lead": "二十年企业软件工程积淀，凝练于一。Murphy Code 将关键业务系统的严谨带入智能时代——构建坚实、可靠、经久耐用的 AI 驱动平台。",
+      "pills": [
+        "企业软件架构",
+        "云原生与分布式系统",
+        "DevOps 与平台工程",
+        "定制软件与 AI 工程",
+        "数字化转型"
+      ]
+    },
+    "contact": {
+      "kicker": "开始一次对话",
+      "title": "一起构建有价值的东西。",
+      "body": "系统升级、产品构建，还是探索 AI 自动化？聊聊您的挑战，找到正确的前进方式。",
+      "ctaPrimary": "聊聊工程项目 ↗",
+      "ctaSecondary": "探索 AI 自动化 ↗"
+    },
+    "footer": {
+      "rights": "© 2026 Murphy Code Innovations, LLC. 版权所有。",
+      "tagline": "软件工程 · AI 自动化 · 智能解决方案"
+    }
+  }
+}

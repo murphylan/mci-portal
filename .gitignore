@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Next.js and deployment build output
+.next/
+.open-next/
+out/
+
+# Local deployment state
+.vercel/
+.wrangler/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local tooling
+*.log
+.DS_Store
+*.tsbuildinfo
+

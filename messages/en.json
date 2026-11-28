@@ -1,0 +1,2637 @@
+{
+  "Metadata": {
+    "rootTitle": "Murphy Cloud - WorkSync Docs Collaboration and More Online Tools",
+    "rootDescription": "Murphy Cloud brings together 9+ products, with core SaaS including WorkSync for project documentation and collaboration, Sign for event engagement, Xiaozu for AI-assisted Chinese chess, a mobile H5 store, and TimeSlot for course booking.",
+    "ogTitle": "Murphy Cloud - WorkSync Docs Collaboration and More Online Tools",
+    "ogDescription": "WorkSync collaboration, Sign event engagement, Xiaozu chess AI, mobile commerce, and TimeSlot course booking.",
+    "twitterTitle": "Murphy Cloud - WorkSync Docs Collaboration and More Online Tools",
+    "twitterDescription": "Online SaaS products for documentation, events, chess AI, mobile shopping, and course booking.",
+    "worksyncTitle": "WorkSync - Project Documentation and Collaboration",
+    "worksyncDescription": "Centralized docs, task management, PlantUML diagrams, and collaborative whiteboards in one workspace.",
+    "xiaozuTitle": "Xiaozu - Chinese Chess AI Assistant",
+    "xiaozuDescription": "Xiaozu: an AI coach and playing partner for chess lovers. Sync moves by hand on any platform, mirror your screen for whole-board recognition every second, or share a link to play a friend live — lighting up the strongest move before you commit.",
+    "shoppingTitle": "Mobile Store - H5 commerce platform",
+    "shoppingDescription": "A phone-first H5 store: products and categories, shareable search links, a cart that persists per user, a homepage you configure from the admin, and product management. Next.js 16 + PostgreSQL, deployable to your own server as a container.",
+    "timeslotTitle": "TimeSlot - Booking SaaS for solo practitioners",
+    "timeslotDescription": "A minimal booking tool for independent coaches, therapists, and tutors. Sign up and you get a public booking site — one link, one QR code. Clients pick a service and a slot themselves; you manage services, availability, bookings, and clients. Subscription only, no money through the platform."
+  },
+  "Xiaozu": {
+    "nav": {
+      "usage": "How it works",
+      "capabilities": "Capabilities",
+      "backHome": "Back to home"
+    },
+    "hero": {
+      "eyebrow": "Xiaozu",
+      "title": "Chinese Chess AI Assistant",
+      "tagline": "A small pawn can change the game",
+      "description": "A personal AI coach and playing partner for every Chinese chess lover. Before you commit a move, Xiaozu reads the position and lights up the strongest option — play with more confidence, review with more clarity, and sharpen your game one match at a time.",
+      "openChess": "Start playing",
+      "learnUsage": "See how it works"
+    },
+    "usage": {
+      "eyebrow": "How it works",
+      "title": "Three ways, your choice",
+      "lead": "Whatever platform you play on, Xiaozu keeps up: enter moves by hand with zero setup, or mirror your screen and let it read the whole board every second and tell you exactly what to play — or spin up a link and play a friend live from anywhere.",
+      "methods": [
+        {
+          "index": "01",
+          "title": "Manual sync",
+          "badge": "Built in · zero setup",
+          "summary": "Play your moves and enter your opponent's on Xiaozu's web board — the engine recommends in real time.",
+          "bullets": [
+            "Works on any platform, from WeChat mini-programs to JJ Xiangqi",
+            "No extra tools to install — zero dependencies",
+            "You move, you log the opponent's move, the position syncs instantly",
+            "The engine analyzes and recommends your best move live"
+          ]
+        },
+        {
+          "index": "02",
+          "title": "Screen-mirror recognition",
+          "badge": "Local sidecar",
+          "summary": "Mirror your phone to your computer; a local sidecar reads the whole board every second, syncs to the web, and gives you your move.",
+          "bullets": [
+            "Play normally on your phone — the board is recognized about once a second",
+            "Auto-synced to the web, no manual entry",
+            "Any position or endgame works — no need to start from move one",
+            "Always guides your side; red/black switches automatically"
+          ]
+        },
+        {
+          "index": "03",
+          "title": "Live remote match",
+          "badge": "Scan to play · AI stand-in",
+          "summary": "Send a link or QR code to a friend — one tap and they're seated for a live remote match; the host can hand any move to the AI at any time.",
+          "bullets": [
+            "Share a link or QR code — no install, your opponent taps in and sits down",
+            "Both sides sync in real time; every move shows instantly, like playing in person",
+            "The host can switch on AI stand-in anytime and let the engine respond",
+            "Perfect for far-away friends and long-distance matches — start anytime"
+          ]
+        }
+      ]
+    },
+    "capabilities": {
+      "eyebrow": "Capabilities",
+      "title": "More than moving pieces",
+      "items": [
+        {
+          "title": "AI coach",
+          "desc": "Real-time position analysis powered by the Pikafish engine, explaining every move."
+        },
+        {
+          "title": "Best move",
+          "desc": "Lights up the strongest option before you commit, so you play with confidence."
+        },
+        {
+          "title": "Auto-move",
+          "desc": "In mirror mode it reads your side and tells you exactly what to play."
+        },
+        {
+          "title": "Online play",
+          "desc": "Create a room and play a live match with friends anytime."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Start a game now",
+      "lead": "Pick the way that fits you and let Xiaozu help you play every move with confidence.",
+      "action": "Start playing",
+      "contact": "Contact us"
+    }
+  },
+  "LocaleSwitcher": {
+    "label": "Language",
+    "zh": "中文",
+    "en": "English"
+  },
+  "Common": {
+    "brand": "Murphy Cloud",
+    "contact": "Book a consult",
+    "learnMore": "Learn more",
+    "consultNow": "Book a consult",
+    "productOverview": "Products",
+    "openProduct": "Open product",
+    "pendingShots": {
+      "title": "Screenshots still needed",
+      "lead": "These slots have no image yet, so the page renders a placeholder frame. Drop each file at the path below under public/, then flip the matching available flag in lib/product-shots.ts to true and the real screenshot appears.",
+      "path": "File path",
+      "size": "Target size",
+      "what": "What to shoot"
+    }
+  },
+  "Booking": {
+    "title": "Book a consult",
+    "description": "Pick a time that suits you and we will talk then.",
+    "serviceLabel": "Booking",
+    "bookCta": "Go to booking",
+    "bookHint": "This opens Murphy Cloud's booking site on TimeSlot — pick a slot, submit, and there is nothing to confirm back and forth.",
+    "bookHintFallback": "This one does not have its own service yet, so the link opens the booking site home — pick the closest match from the list there.",
+    "orContact": "Or reach us directly",
+    "email": "Email",
+    "phone": "Phone / WeChat",
+    "sendEmail": "Send email",
+    "call": "Call",
+    "tipTitle": "Note",
+    "tipBody": "Business hours: Monday to Friday, 9:00-18:00. You can also email us or add WeChat outside business hours.",
+    "services": {
+      "general": "Software and industry consulting",
+      "dpp": "DPP digital product passport delivery",
+      "worksync": "WorkSync docs collaboration demo",
+      "workgraph": "WorkGraph task graph demo",
+      "sign": "Sign event engagement consulting",
+      "shopping": "Mobile Store H5 commerce consulting",
+      "timeslot": "Setting up a TimeSlot booking site",
+      "enterprise": "Private deployment consulting"
+    }
+  },
+  "Footer": {
+    "description": "WorkSync is the flagship project documentation and collaboration platform. Murphy Cloud also provides Sign event engagement, Xiaozu chess AI, mobile commerce, and TimeSlot course booking services.",
+    "products": "Products",
+    "freeApps": "Free apps",
+    "enterprise": "Enterprise & self-hosting",
+    "dpp": "DPP implementation",
+    "workgraph": "WorkGraph (task graph, new)",
+    "contact": "Contact",
+    "madeWith": "Made with love by Murphy",
+    "productTitles": {
+      "worksync": "WorkSync (Docs & collaboration)",
+      "sign": "Sign (Event engagement)",
+      "chess": "Xiaozu (Chess AI assistant)",
+      "shopping": "Mobile Store (H5 commerce)",
+      "timeslot": "TimeSlot (Booking site)"
+    }
+  },
+  "Login": {
+    "iframeTitle": "WorkSync project documentation and collaboration platform"
+  },
+  "Home": {
+    "nav": {
+      "worksync": "WorkSync",
+      "xiaozu": "Xiaozu",
+      "sign": "Sign",
+      "shopping": "Store",
+      "timeslot": "TimeSlot",
+      "products": "Products",
+      "apps": "Free apps",
+      "enterprise": "Enterprise",
+      "dpp": "DPP",
+      "contact": "Book a consult"
+    },
+    "hero": {
+      "title": "Murphy Cloud",
+      "subtitle": "9+ products, one cloud solution suite",
+      "description": "Docs collaboration · event engagement · chess AI · H5 commerce · course booking - built for teams, events, learning, shopping, and training",
+      "explore": "Explore products",
+      "enterprise": "Self-hosting & licensing",
+      "enterpriseHint": "Need private deployment or a source license? See the enterprise plans above.",
+      "contact": "Contact us",
+      "dppTile": "DPP implementation"
+    },
+    "dpp": {
+      "eyebrow": "DPP implementation",
+      "quote": "Products sold into the EU are being required to carry a digital identity anyone can scan and verify.",
+      "lead": "ESPR is already in force: batteries go first, textiles and consumer electronics phase in behind them. We turn regulatory assessment, data architecture and platform delivery into one deliverable path — this is the business Murphy Cloud is building on.",
+      "cta": "See the DPP practice",
+      "ctaSecondary": "Browse the self-check tools",
+      "facts": {
+        "deadlineValue": "2027.02",
+        "deadlineLabel": "battery passport becomes mandatory",
+        "stepsLabel": "steps from readiness assessment to go-live",
+        "toolsLabel": "self-check and developer tools ready to use"
+      }
+    },
+    "trust": [
+      {
+        "value": "9+",
+        "label": "products live in production"
+      },
+      {
+        "value": "1-click",
+        "label": "private deployment"
+      },
+      {
+        "value": "EN/中",
+        "label": "bilingual · dark mode"
+      },
+      {
+        "value": "Modern",
+        "label": "clean, fast experience"
+      }
+    ],
+    "preview": {
+      "worksync": "Docs · boards · diagrams · whiteboards · AI",
+      "xiaozu": "AI coach · auto-move · online matches",
+      "sign": "Check-in · voting · lottery · forms",
+      "shopping": "Products · search · cart",
+      "timeslot": "Site · slots · clients"
+    },
+    "sections": {
+      "audienceLabel": "Best for",
+      "worksync": {
+        "flagship": "Flagship product",
+        "subtitle": "Project documentation and collaboration platform",
+        "description": "WorkSync brings document management, task boards, PlantUML diagrams, collaborative whiteboards, and an AI diagram assistant into one workspace — from kickoff to delivery.",
+        "audience": "Product, engineering & delivery teams",
+        "primary": "Learn more",
+        "secondary": "Use now"
+      },
+      "xiaozu": {
+        "title": "Xiaozu",
+        "subtitle": "Chinese chess AI assistant",
+        "tagline": "A small pawn can change the game",
+        "description": "A personal AI coach and playing partner for every Chinese chess lover. Before you commit a move, Xiaozu reads the position and lights up the strongest option — play with more confidence, review with more clarity, and sharpen your game one match at a time.",
+        "audience": "Chess players, coaching & practice",
+        "primary": "Learn more",
+        "secondary": "Start playing"
+      },
+      "sign": {
+        "subtitle": "Event engagement platform",
+        "tagline": "Sign in. Stand out. Scan, gather, and engage.",
+        "description": "Sign covers check-in, voting, lottery, and forms for enterprise events. Participants scan with their phones, organizers get live big-screen updates, and an event can be created in minutes.",
+        "audience": "Corporate events & on-site interaction",
+        "primary": "Learn more",
+        "secondary": "Create event"
+      },
+      "shopping": {
+        "title": "Mobile Store",
+        "subtitle": "H5 mobile commerce platform",
+        "description": "An H5 store designed for the phone screen: product and category browsing, shareable search links, a cart that persists in the browser, with the homepage banner and quick entries configurable from the admin.",
+        "audience": "Quick storefronts & mobile selling",
+        "primary": "Learn more",
+        "secondary": "Enter store"
+      },
+      "timeslot": {
+        "subtitle": "Booking SaaS for solo practitioners",
+        "description": "A minimal booking tool built for independent coaches, therapists, and tutors. Sign up and you have a public booking site — one link, one QR code. Clients pick their own service and slot; services, availability, bookings, and clients are all maintained from the dashboard.",
+        "audience": "Solo coaches, therapists & tutors",
+        "primary": "Learn more",
+        "secondary": "Open booking site"
+      },
+      "why": {
+        "title": "Why Murphy Cloud",
+        "description": "A unified platform, modern engineering, and flexible deployment for teams of different sizes",
+        "metricStack": "Modern architecture · reliable",
+        "metricDeploy": "Private deployment · data ownership",
+        "metricLocale": "Bilingual · dark mode"
+      }
+    },
+    "features": {
+      "worksync": [
+        {
+          "title": "Centralized docs",
+          "desc": "Markdown and rich text modes, structured folders, and full-text search keep knowledge out of chats and inboxes."
+        },
+        {
+          "title": "Task boards",
+          "desc": "Kanban and list views organize work by priority and owner so milestones stay visible."
+        },
+        {
+          "title": "PlantUML diagrams",
+          "desc": "Built-in editor for sequence, class, flow, and architecture diagrams with live previews."
+        },
+        {
+          "title": "AI diagram assistant",
+          "desc": "Describe a diagram in natural language and generate PlantUML code with streaming output and one-click apply."
+        },
+        {
+          "title": "Collaborative whiteboards",
+          "desc": "Hand-drawn style whiteboards for brainstorming, reviews, and visual discussion."
+        },
+        {
+          "title": "Data security",
+          "desc": "Fine-grained role permissions, audit logs, online backups, and one-click restore."
+        }
+      ],
+      "chess": [
+        {
+          "title": "Master-level strength",
+          "desc": "Rock-solid from opening to endgame — every suggested move holds up to scrutiny, like a master sitting beside you."
+        },
+        {
+          "title": "Real-time position insight",
+          "desc": "Analyzes as you play, instantly showing who stands better, the win balance, and the recommended move."
+        },
+        {
+          "title": "One-tap auto-move",
+          "desc": "Turn on auto-move and let Xiaozu place your pieces, so you can focus on thinking and learning — practice and review made effortless."
+        },
+        {
+          "title": "Online play, anywhere",
+          "desc": "Create a room and invite friends; play seamlessly across phone, tablet, and desktop."
+        }
+      ],
+      "sign": [
+        {
+          "title": "Scan check-in",
+          "desc": "Participants scan to check in, big screens show live welcomes, and organizers can collect custom fields."
+        },
+        {
+          "title": "Flexible voting",
+          "desc": "Simple, image, candidate, and versus voting templates with live results."
+        },
+        {
+          "title": "Animated lottery",
+          "desc": "Wheel, slot, card flip, and grid modes with custom prizes and probabilities."
+        },
+        {
+          "title": "Smart forms",
+          "desc": "10+ field types, preview before submit, CSV export, and phone-friendly scanning."
+        }
+      ],
+      "shopping": [
+        {
+          "title": "Products and cart",
+          "desc": "Product cards carry category tags; the cart takes quantity edits, caps them at the stock on hand, and totals as you go."
+        },
+        {
+          "title": "Product search",
+          "desc": "Keyword search, with the keyword in the address bar so a result page can be shared; each homepage shortcut is a preset keyword."
+        },
+        {
+          "title": "Accounts and admin",
+          "desc": "NextAuth v5 sign-in with the admin allowlist in an environment variable; products and the homepage are both edited in the admin."
+        },
+        {
+          "title": "H5 mobile first",
+          "desc": "Compact responsive layouts designed for phones and easy mobile ordering."
+        }
+      ],
+      "timeslot": [
+        {
+          "title": "Course booking",
+          "desc": "Browse available dates and slots, book with one click, and prevent conflicts automatically."
+        },
+        {
+          "title": "Rich course catalog",
+          "desc": "Supports AP courses, programming, contest training, teachers, and course metadata."
+        },
+        {
+          "title": "Teacher and student management",
+          "desc": "Track teacher schedules and student bookings with cancellation and rescheduling support."
+        },
+        {
+          "title": "Mobile scan booking",
+          "desc": "Parents scan on mobile to book courses with minimal friction."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Modern architecture",
+          "desc": "A modern architecture built for performance, stability, and fast, reliable delivery."
+        },
+        {
+          "title": "Flexible deployment",
+          "desc": "Cloud subscription or private deployment with full data ownership and elastic scaling."
+        },
+        {
+          "title": "One suite",
+          "desc": "Docs collaboration, events, chess AI, H5 commerce, and course booking under one brand."
+        }
+      ]
+    }
+  },
+  "WorkSync": {
+    "brandSuffix": "Murphy Cloud",
+    "nav": {
+      "overview": "Overview",
+      "features": "Features",
+      "contact": "Contact"
+    },
+    "upgrade": {
+      "tag": "Upgrade",
+      "title": "WorkGraph - tasks as a graph, not a list",
+      "desc": "The same collaboration surface, plus dependency, blocking and reference edges between tasks - and other systems can subscribe to them.",
+      "cta": "Explore WorkGraph"
+    },
+    "tryNow": "Try now",
+    "hero": {
+      "badge": "Project documentation and collaboration platform",
+      "lead": "Centralized docs, task boards, PlantUML, AI assistant, and whiteboards\nfor more efficient teamwork",
+      "sublead": "One toolset per project, from kickoff to delivery, aligning teams internally and clients externally.",
+      "open": "Open WorkSync",
+      "learnMore": "Learn more",
+      "screenTitle": "WorkSync Dashboard",
+      "screenDesc": "Project collaboration platform - dashboards, docs, tasks, and diagrams in one place"
+    },
+    "zoom": {
+      "title": "Complete Product Experience",
+      "lead": "From requirements to delivery, from technical diagrams to whiteboards, one platform covers the full project lifecycle.",
+      "screenTitle": "WorkSync Full Preview",
+      "screenDesc": "A complete project collaboration interface with dashboards, docs, tasks, and diagrams"
+    },
+    "why": {
+      "title": "Why WorkSync",
+      "lead": "Cloud-native and containerized deployment keeps knowledge centralized, progress transparent, and communication traceable."
+    },
+    "cta": {
+      "title": "Ready to improve team collaboration?",
+      "lead": "Try WorkSync and keep docs, tasks, and diagrams flowing in one workspace.",
+      "action": "Contact us",
+      "learnMore": "Learn more"
+    },
+    "highlights": [
+      "Centralized docs",
+      "Task boards",
+      "PlantUML diagrams",
+      "AI diagram assistant",
+      "Whiteboards",
+      "Analytics",
+      "Permissions"
+    ],
+    "features": [
+      {
+        "badge": "Analytics",
+        "title": "Data-driven decisions",
+        "subtitle": "Dashboard overview",
+        "description": "See the whole project at a glance across document categories, task status, and user activity.",
+        "bullets": [
+          "Live document and task statistics",
+          "Multi-dimensional user activity",
+          "PlantUML and whiteboard usage trends",
+          "Team workload visualization"
+        ],
+        "screenTitle": "Dashboard",
+        "screenDesc": "Multi-dimensional statistics and visual analytics"
+      },
+      {
+        "badge": "Knowledge",
+        "title": "Centralized docs",
+        "subtitle": "Unified knowledge base",
+        "description": "Keep design docs, manuals, standards, and notices in a structured tree with online Markdown editing.",
+        "bullets": [
+          "Tree folders for multi-level organization",
+          "Online Markdown editor with live preview",
+          "Design docs, manuals, and standards in one place",
+          "Fine-grained read/write permissions"
+        ],
+        "screenTitle": "Document management",
+        "screenDesc": "Tree folders + Markdown editor"
+      },
+      {
+        "badge": "Project management",
+        "title": "Agile task management",
+        "subtitle": "Board and list views",
+        "description": "Categorize, assign, and track tasks with clear progress. Drag on boards or manage in lists.",
+        "bullets": [
+          "Three-column boards: todo, doing, done",
+          "Priority labels and color coding",
+          "Switch freely between list and board views",
+          "Task assignment and owner management"
+        ],
+        "screenTitle": "Task board",
+        "screenDesc": "Kanban drag-and-drop + batch list management"
+      },
+      {
+        "badge": "Technical diagrams",
+        "title": "PlantUML diagrams",
+        "subtitle": "Generate diagrams from code",
+        "description": "Create sequence, class, flow, and architecture diagrams for technical discussions and reviews.",
+        "bullets": [
+          "Live PlantUML rendering",
+          "Support for sequence, class, and flow diagrams",
+          "Centralized diagram library and search",
+          "Share and embed diagrams in docs"
+        ],
+        "screenTitle": "PlantUML diagrams",
+        "screenDesc": "Code editor + live preview"
+      },
+      {
+        "badge": "AI assistant",
+        "title": "AI diagram assistant",
+        "subtitle": "Natural language to PlantUML",
+        "description": "Describe what you need and let AI generate complete diagram code that can be applied to the editor.",
+        "bullets": [
+          "Conversational generation from natural language",
+          "Context-aware edits based on current code",
+          "Streaming output, interrupt, regenerate, and clear chat",
+          "Supports sequence, class, use case, activity, state, component, and ER diagrams"
+        ],
+        "screenTitle": "AI diagram assistant",
+        "screenDesc": "Generate PlantUML in chat and apply with one click"
+      },
+      {
+        "badge": "Collaboration",
+        "title": "Collaborative whiteboards",
+        "subtitle": "Realtime shared canvas",
+        "description": "Hand-drawn style whiteboards for sketching, annotation, brainstorming, and solution reviews.",
+        "bullets": [
+          "Freehand drawing and annotations",
+          "Realtime multi-user collaboration",
+          "Embed in docs and tasks",
+          "Export PNG / SVG"
+        ],
+        "screenTitle": "Whiteboard",
+        "screenDesc": "Realtime collaborative whiteboard canvas"
+      }
+    ],
+    "advantages": [
+      {
+        "title": "One collaboration hub",
+        "desc": "Docs, tasks, diagrams, and whiteboards in one platform to reduce tool switching."
+      },
+      {
+        "title": "Data security",
+        "desc": "Online backup, one-click restore, encrypted transfer, permissions, and audit controls."
+      },
+      {
+        "title": "Cloud-native deployment",
+        "desc": "Containerized architecture for private cloud or specified environments with elastic scaling."
+      },
+      {
+        "title": "Team collaboration",
+        "desc": "Align product and engineering internally and share read-only spaces with clients."
+      }
+    ]
+  },
+  "Activity": {
+    "backHome": "Murphy Cloud Home",
+    "brand": "Murphy Activity",
+    "consult": "Contact us",
+    "heroBadge": "Check-in · voting · lottery · forms - one event engagement solution",
+    "heroLead": "Scan to gather, engage the whole room",
+    "heroDesc": "No app download required. Participants scan on mobile, big-screen data syncs in seconds, and organizers can create an event in minutes with one short code.",
+    "open": "Open product",
+    "viewFeatures": "View features",
+    "videoFallback": "Your browser does not support video playback",
+    "homeShowcaseTitle": "Homepage Showcase",
+    "homeShowcaseLead": "A clean product homepage that presents the core modules at a glance.",
+    "coreTitle": "Core Advantages",
+    "coreLead": "A one-stop answer for event engagement needs.",
+    "adminTitle": "Admin Console",
+    "adminLead": "Manage all events, create new ones quickly, and control everything in one place.",
+    "loginCaption": "Secure account login with email support.",
+    "dashboardCaption": "Manage all events and create new ones quickly.",
+    "mobileCheckinTitle": "Mobile Check-in Experience",
+    "mobileCheckinCaption": "The check-in screen after users scan the code.",
+    "mobileCheckinFilledCaption": "Submit check-in after filling information.",
+    "voteTemplatesTitle": "Four Voting Templates",
+    "lotteryModesTitle": "Four Lottery Modes",
+    "mobileLotteryTitle": "Mobile Lottery Participation",
+    "mobileLotteryCaption": "The mobile screen for users joining the lottery.",
+    "fieldTypesTitle": "Rich Field Types",
+    "scenariosTitle": "🎯 Use Cases",
+    "scenariosLead": "Works for many event scenarios.",
+    "scenarioFeatures": "Feature mix:",
+    "scenarioEffect": "Effect:",
+    "ctaTitle": "Make event engagement shine ✨",
+    "ctaLead": "Try Sign and start a more engaging event journey.",
+    "overview": "Products",
+    "altHomeHero": "Homepage hero",
+    "altFeatureModules": "Feature modules",
+    "altLogin": "Login page",
+    "altDashboard": "Dashboard",
+    "altMobileCheckin": "Mobile check-in",
+    "altMobileCheckinFilled": "Filled check-in form",
+    "altMobileLottery": "Mobile lottery",
+    "coreAdvantages": [
+      {
+        "title": "One code for all",
+        "description": "Each event gets a unique short code. Scan and join instantly."
+      },
+      {
+        "title": "Realtime engagement",
+        "description": "SSE pushes data to big screens within seconds."
+      },
+      {
+        "title": "Visual impact",
+        "description": "Welcome walls, animated lottery, and live charts."
+      },
+      {
+        "title": "Flexible setup",
+        "description": "Nine-position QR layout and multiple display modes."
+      },
+      {
+        "title": "Zero friction",
+        "description": "No app download. Scan on mobile and participate."
+      },
+      {
+        "title": "Secure and reliable",
+        "description": "Account protection and verification codes reduce abuse."
+      }
+    ],
+    "checkin": {
+      "title": "📝 Check-in",
+      "subtitle": "Scan to check in with live welcome screens.",
+      "highlights": [
+        "Create an independent check-in event with a unique short code",
+        "Big-screen display with configurable QR position",
+        "Mobile check-in with custom fields such as name and department",
+        "Configurable after-check-in behavior: message, redirect, or no action",
+        "Live welcome wall and statistics",
+        "Three-digit verification code to prevent abuse"
+      ],
+      "screenshots": [
+        {
+          "title": "Create check-in",
+          "desc": "Configure title, collected fields, and post-check-in behavior."
+        },
+        {
+          "title": "Check-in details",
+          "desc": "View QR code, link, and statistics."
+        },
+        {
+          "title": "Check-in settings",
+          "desc": "Configure background, big-screen layout, and fields."
+        },
+        {
+          "title": "Big-screen display",
+          "desc": "Show check-in activity live with a strong visual effect."
+        }
+      ]
+    },
+    "vote": {
+      "title": "📊 Voting",
+      "subtitle": "Multiple templates, live visualization, and versus mode.",
+      "highlights": [
+        "Custom voting topics",
+        "Single and multiple choice support",
+        "Live result updates with SSE",
+        "Multiple visualization styles: pie, bar, progress, and versus",
+        "Optional vote modification and anonymous voting rules",
+        "Configurable big-screen QR position"
+      ],
+      "templates": [
+        {
+          "name": "Simple vote",
+          "desc": "Quick text-option voting."
+        },
+        {
+          "name": "Image vote",
+          "desc": "Voting with image display."
+        },
+        {
+          "name": "Candidate vote",
+          "desc": "Ideal for people selection scenarios."
+        },
+        {
+          "name": "Versus",
+          "desc": "A head-to-head two-option voting mode."
+        }
+      ],
+      "screenshots": [
+        {
+          "title": "Voting templates",
+          "desc": "Choose from four voting templates."
+        },
+        {
+          "title": "Simple vote",
+          "desc": "Configure title and options."
+        },
+        {
+          "title": "Versus",
+          "desc": "A two-choice voting scenario."
+        }
+      ]
+    },
+    "lottery": {
+      "title": "🎁 Lottery",
+      "subtitle": "Four animated modes that are exciting and transparent.",
+      "highlights": [
+        "Multiple lottery modes: wheel, slot, card flip, and grid",
+        "Engaging animation effects",
+        "Custom prizes and probabilities",
+        "Limit draw count per participant",
+        "Live winner push and winner list",
+        "Big-screen winner bullet effects"
+      ],
+      "modes": [
+        {
+          "name": "Wheel lottery",
+          "desc": "Classic wheel effect for annual meetings."
+        },
+        {
+          "name": "Slot lottery",
+          "desc": "Three scrolling columns stop in sequence to reveal winners."
+        },
+        {
+          "name": "Card flip lottery",
+          "desc": "A mysterious 3D card-flip reveal."
+        },
+        {
+          "name": "Grid lottery",
+          "desc": "Marquee-style clockwise grid drawing."
+        }
+      ]
+    },
+    "form": {
+      "title": "📋 Forms",
+      "subtitle": "Flexible fields, live stats, and CSV export.",
+      "highlights": [
+        "Custom fields: text, number, phone, email, radio, checkbox, dropdown, date, time, rating, and more",
+        "Preview before submit",
+        "Success feedback and redirect support",
+        "One submission per person and phone-required rules",
+        "SSE live push for new submissions",
+        "CSV data export"
+      ],
+      "fieldTypes": [
+        "Text",
+        "Number",
+        "Phone",
+        "Email",
+        "Radio",
+        "Checkbox",
+        "Dropdown",
+        "Date",
+        "Time",
+        "Rating"
+      ],
+      "screenshots": [
+        {
+          "title": "Create form",
+          "desc": "Configure form title and description."
+        },
+        {
+          "title": "Field types",
+          "desc": "Choose from rich field types."
+        }
+      ]
+    },
+    "scenarios": [
+      {
+        "title": "🎉 Annual meeting",
+        "features": "Check-in + lottery",
+        "effect": "High energy and exciting prizes"
+      },
+      {
+        "title": "📚 Training meeting",
+        "features": "Check-in + forms",
+        "effect": "Attendance stats and survey collection"
+      },
+      {
+        "title": "🏆 Selection event",
+        "features": "Voting (candidate mode)",
+        "effect": "Transparent results and live matchups"
+      },
+      {
+        "title": "🚀 Product launch",
+        "features": "Voting + forms",
+        "effect": "Demand research and instant feedback"
+      },
+      {
+        "title": "📊 Information collection",
+        "features": "Forms",
+        "effect": "Collect employee information and export Excel"
+      }
+    ]
+  },
+  "ProductHub": {
+    "title": "Product Overview",
+    "lead": "Two focus lines - DPP implementation and the WorkGraph task graph - alongside 9+ products, with core SaaS covering docs collaboration, Sign event engagement, chess AI, mobile commerce, and course booking. Open each live product from here.",
+    "freeAppsLabel": "Free apps · no sign-up, open instantly",
+    "focusLabel": "Focus lines · introduced in full on this site",
+    "dppTitle": "DPP implementation",
+    "dppBadge": "New business line",
+    "dppDescription": "EU Digital Product Passport delivery: establish regulatory scope and data gaps first, then design product master data and traceability, implement the platform on open-dpp, and take a pilot product line all the way to publishing.",
+    "dppHighlights": [
+      "Compliance gap assessment, delivered as a prioritised list",
+      "Passport data model, identifier scheme and supplier collaboration flow",
+      "Platform implementation on open-dpp, from pilot to go-live"
+    ],
+    "dppCta": "Explore DPP implementation",
+    "dppCtaSecondary": "Free tools",
+    "workgraphTitle": "WorkGraph - task graph",
+    "workgraphBadge": "WorkSync successor",
+    "workgraphDescription": "Turns a project from documents plus boards into a single task graph: dependencies, resources and progress all land on one graph, and the whole stack can run on your own machines.",
+    "workgraphHighlights": [
+      "Dependencies form a graph; progress is computed on write, never aggregated on read",
+      "Start from templates - the main feature line already runs on real projects",
+      "One compose file brings up the stack; data and files stay inside your network"
+    ],
+    "workgraphCta": "See the WorkGraph intro",
+    "worksyncHighlights": [
+      "Knowledge base",
+      "Task boards",
+      "PlantUML diagrams",
+      "Online whiteboard",
+      "AI diagram assistant",
+      "Data analytics"
+    ],
+    "flagship": "Flagship product",
+    "capabilities": "Core capabilities",
+    "openWorksync": "Open WorkSync",
+    "viewIntro": "View intro",
+    "openProduct": "Open product",
+    "activityIntro": "Feature intro",
+    "openChess": "Open chess site",
+    "openShopping": "Enter store",
+    "bookCourse": "Open booking site",
+    "worksyncDescription": "Project documentation and collaboration: knowledge base, task boards, PlantUML, whiteboards, AI diagram assistant, and analytics so teams and clients stay aligned in one workspace. Ideal for product, engineering, and delivery teams with cloud or private deployment options.",
+    "worksyncCapabilities": [
+      "Knowledge: tree folders + Markdown, adjustable permissions, traceable changes",
+      "Delivery tracking: boards / lists, assignments, statuses, and large-screen metrics",
+      "Engineering collaboration: PlantUML, whiteboards, and AI diagrams for faster alignment"
+    ],
+    "signTitle": "Sign event engagement platform",
+    "signDescription": "Check-in, voting, lottery, and forms in one place. Scan to join, sync to big screens in seconds, and create events in minutes.",
+    "chessTitle": "Xiaozu - Chess AI assistant",
+    "chessDescription": "Real-time position analysis, best-move suggestions, one-tap auto-move, and online play — so every move gets AI support.",
+    "shoppingTitle": "Mobile Store - H5 commerce",
+    "shoppingDescription": "A mobile-first H5 store: product and category browsing, shareable search links, a cart that persists in the browser, with the homepage banner and quick entries configured from the admin.",
+    "timeslotTitle": "TimeSlot - Booking for solo practitioners",
+    "timeslotDescription": "A minimal booking tool for independent coaches, therapists, and tutors. Sign up and you have a public booking site — one link, one QR code. Clients pick their own service and slot; services, availability, bookings, and clients are maintained from the dashboard."
+  },
+  "FreeApps": {
+    "badge": "Free · lead-in",
+    "title": "Free mini-apps, ready on your home screen",
+    "lead": "No sign-up, no app store — open and use instantly, add to your phone's home screen in one tap, and keep learning offline. The lightest way to feel what Murphy Cloud can build.",
+    "tagFree": "Completely free",
+    "tagInstall": "Installable",
+    "tagOffline": "Works offline",
+    "open": "Open",
+    "comingSoon": "Coming soon",
+    "viewAll": "See all · install guide",
+    "items": {
+      "english": {
+        "name": "IT English Trainer",
+        "tagline": "Learn tech English like flashcards",
+        "desc": "1000 curated technical English terms, grouped by topic with spaced repetition — build your tech vocabulary in spare moments."
+      },
+      "versebe": {
+        "name": "Versebe · Poetry Trainer",
+        "tagline": "Read, memorize, and savor classical poems",
+        "desc": "A pocket poetry library for everyone who loves verse — from school must-learns to the great Tang and Song classics, with translations, notes, and analysis; five modes (cards, completion, recognition, fill-in, scenario) to read, memorize, and truly savor poems that stay fresh."
+      },
+      "speakbe": {
+        "name": "Speakbe · A Topic a Day",
+        "tagline": "A topic a day — speak it out",
+        "desc": "Impromptu speaking and public-speaking practice: a fresh topic every day with a timer and structure prompts, helping you build clear, ready-to-go expression — from icebreaker intros to making your point, level up your speaking and communication in spare moments."
+      },
+      "scan3": {
+        "name": "Scan3 · Party Card Game",
+        "tagline": "Scan to play — drinks as chips",
+        "desc": "A three-card party game as an H5 app: one person hosts a room as dealer, everyone else scans a QR code to take a seat, and drinks stand in for chips. No sign-up, no download, no backend — just tap on your phone to deal and get the party going."
+      }
+    }
+  },
+  "Apps": {
+    "metaTitle": "Free apps — Murphy Cloud",
+    "metaDescription": "Murphy Cloud's free mini-apps: IT English Trainer, Versebe poetry trainer, and more. No sign-up, installable to your home screen, works offline.",
+    "title": "Free apps",
+    "lead": "Free mini-apps by Murphy Cloud — no sign-up, instant to use, installable to your phone's home screen like a native app, and usable offline.",
+    "open": "Open",
+    "scanHint": "Scan with your phone, then follow the guide below to install",
+    "installTitle": "How to add to your home screen",
+    "installLead": "These are PWAs (Progressive Web Apps) — no app store needed; just open the page and add it as a home-screen icon.",
+    "iosTitle": "iPhone / iPad (Safari)",
+    "iosSteps": "Open the app in Safari → tap the Share button → choose \"Add to Home Screen\" → done. The icon appears on your home screen and opens like a native app.",
+    "androidTitle": "Android (Chrome)",
+    "androidSteps": "Open the app in Chrome → tap the top-right menu → choose \"Install app / Add to Home screen\" → done. An \"Install\" prompt may also appear in the address bar."
+  },
+  "Enterprise": {
+    "metaTitle": "Enterprise & self-hosting — Murphy Cloud",
+    "metaDescription": "Run Murphy Cloud on your own servers: private deployment, source licensing, and UI customization. Full data ownership, one-time payment, one year of free upgrades.",
+    "nav": {
+      "quote": "Get a quote"
+    },
+    "hero": {
+      "badge": "Enterprise & self-hosting",
+      "title": "Run Murphy Cloud on your own servers",
+      "subtitle": "Private deployment · source licensing · UI customization",
+      "description": "One-click deployment into your own intranet, with full data ownership, unlimited users, and a one-time payment. Built for organizations with compliance and control requirements.",
+      "quote": "Request a quote"
+    },
+    "values_title": "Why self-host",
+    "values_lead": "Keep your data and system fully in your own hands",
+    "values": [
+      {
+        "title": "Full data ownership",
+        "desc": "Deployed on your own servers or intranet, data never leaves your boundary — meeting compliance and security audit requirements"
+      },
+      {
+        "title": "Unlimited users",
+        "desc": "Deploy once with no seat cap and no per-seat renewals; scaling up adds zero licensing cost"
+      },
+      {
+        "title": "One-time payment",
+        "desc": "Perpetual license instead of an ongoing subscription — clear budgeting and an easy approval decision"
+      },
+      {
+        "title": "Customization & support",
+        "desc": "Optional UI customization and bespoke development, architecture consulting throughout, and one year of free upgrades"
+      }
+    ],
+    "delivery": {
+      "title": "Delivery & operations",
+      "lead": "Mature engineering delivery brings the marginal cost of self-hosting close to zero",
+      "items": [
+        {
+          "title": "One-click installer",
+          "desc": "install.sh brings up the full environment in minutes — from zero to live — lowering delivery and upgrade overhead"
+        },
+        {
+          "title": "Containerized",
+          "desc": "Docker / standalone container packaging keeps environments consistent and scaling painless"
+        },
+        {
+          "title": "Certs & security",
+          "desc": "Site-wide HTTPS, reverse proxy, fine-grained permissions, and audit logging — a security baseline out of the box"
+        }
+      ]
+    }
+  },
+  "Dpp": {
+    "metaTitle": "EU Digital Product Passport implementation — Murphy Cloud",
+    "metaDescription": "DPP implementation for Chinese manufacturers: readiness assessment, product data architecture, open-dpp based platform delivery, and pilot validation.",
+    "nav": {
+      "why": "Why DPP",
+      "capability": "Capabilities",
+      "path": "Implementation",
+      "resources": "Resources",
+      "tools": "Tools",
+      "consult": "Book a call"
+    },
+    "hero": {
+      "badge": "EU Digital Product Passport · implementation partner",
+      "title": "Give every product a trusted <accent>digital identity</accent>",
+      "description": "We help Chinese manufacturers meet the EU Digital Product Passport at a workable cost — from regulatory assessment and data architecture through to platform rollout.",
+      "ctaPrimary": "Start a readiness assessment",
+      "ctaSecondary": "See the implementation path",
+      "trust": [
+        {
+          "value": "15+",
+          "label": "years of enterprise architecture"
+        },
+        {
+          "value": "Open",
+          "label": "open-dpp contributor"
+        },
+        {
+          "value": "SCM",
+          "label": "cross-border supply chain digitalisation"
+        }
+      ],
+      "floatOne": {
+        "title": "ESPR validation passed",
+        "desc": "32 / 32 data points complete"
+      },
+      "floatTwo": {
+        "title": "Supply chain connected",
+        "desc": "12 nodes syncing live"
+      }
+    },
+    "industries": {
+      "label": "Built for the sectors DPP regulation reaches first",
+      "items": [
+        "Batteries",
+        "Textiles & apparel",
+        "Consumer electronics",
+        "Furniture & building materials",
+        "Steel & chemicals"
+      ]
+    },
+    "why": {
+      "eyebrow": "WHY NOW",
+      "title": "The compliance window is narrowing — now is the moment to build the data capability",
+      "lead": "DPP is not a QR-code project. It is a system upgrade spanning products, supply chain, and data governance.",
+      "items": [
+        {
+          "tag": "REGULATION",
+          "title": "The EU requires it",
+          "desc": "ESPR is now in force. Batteries, textiles, and electronics will be phased into mandatory digital product passports.",
+          "link": "See how the phase-in works"
+        },
+        {
+          "tag": "TRANSPARENCY",
+          "title": "Supply-chain transparency is the entry ticket",
+          "desc": "Traceable data from raw material to recycling is becoming a baseline requirement for selling into Europe.",
+          "link": "Explore the data architecture"
+        },
+        {
+          "tag": "CIRCULARITY",
+          "title": "Circularity creates new value",
+          "desc": "Trustworthy product data supports repair, reuse, recycling, and new service models — value that keeps compounding.",
+          "link": "See the industry guide"
+        },
+        {
+          "tag": "ESG DATA",
+          "title": "Build once, reuse everywhere",
+          "desc": "A single data foundation can serve DPP, PCF, CSRD, and CBAM disclosure requirements at the same time.",
+          "link": "Assess your data today"
+        }
+      ]
+    },
+    "authority": {
+      "eyebrow": "OUR DIFFERENCE",
+      "title": "Knowing the regulation is not enough — we know how to <accent>make it run</accent>",
+      "description": "Real DPP capability sits where regulation, engineering practice, and open-source influence meet. Fifteen years of enterprise architecture and supply-chain work, distilled into a method you can verify.",
+      "quote": "We are not observers studying DPP. We are upstream practitioners on open-dpp.",
+      "link": "See our technical contributions",
+      "items": [
+        {
+          "n": "01",
+          "title": "From regulation to running system",
+          "desc": "We translate ESPR, the Battery Regulation, and their peers into concrete data fields, processes, and system architecture."
+        },
+        {
+          "n": "02",
+          "title": "Upstream on open-dpp",
+          "desc": "We don't just explain DPP — we deliver working engineering built on public upstream contributions, code, and API evolution."
+        },
+        {
+          "n": "03",
+          "title": "Supply-chain data governance",
+          "desc": "Enterprise architecture, cross-border supply chain, and data governance experience, so the passport connects to the systems you already run."
+        },
+        {
+          "n": "04",
+          "title": "AI-assisted passport build-out",
+          "desc": "Regulatory Q&A, spec-sheet and document parsing, automatic field generation and completion, compliance checks — the repetitive data work handled by AI."
+        }
+      ]
+    },
+    "path": {
+      "eyebrow": "IMPLEMENTATION PATH",
+      "title": "Five steps from assessment to go-live",
+      "lead": "Find the real gaps first, then design and build. Every step has a defined deliverable and decision point.",
+      "cta": "Get the full implementation roadmap",
+      "featured": "Recommended start",
+      "steps": [
+        {
+          "n": "01",
+          "title": "Readiness Assessment",
+          "desc": "Establish regulatory scope, current data state, and compliance gaps as a prioritised list."
+        },
+        {
+          "n": "02",
+          "title": "Data & Architecture",
+          "desc": "Design product master data, traceability chains, identifier schemes, and system integration."
+        },
+        {
+          "n": "03",
+          "title": "DPP Platform",
+          "desc": "Build passport authoring, validation, publishing, and access on top of open-dpp."
+        },
+        {
+          "n": "04",
+          "title": "Pilot & Validation",
+          "desc": "Pilot one product line to prove data quality, process, and public presentation."
+        },
+        {
+          "n": "05",
+          "title": "Go Live & Scale",
+          "desc": "Launch, then extend across more products, suppliers, and compliance scenarios."
+        }
+      ]
+    },
+    "platform": {
+      "eyebrow": "PLATFORM",
+      "title": "What your team actually works in",
+      "lead": "Data intake, supplier collaboration, compliance review and publishing all happen in one workspace. The screens below come from a demo environment.",
+      "note": "Demo data - the companies, products and figures shown are samples",
+      "highlights": [
+        {
+          "title": "Roles decide what is visible",
+          "desc": "Platform admins, enterprise users, suppliers and reviewers each see a different menu, a different set of actions and a different slice of the data."
+        },
+        {
+          "title": "Industry capability ships as plugins",
+          "desc": "Textiles maps to ESPR 2024/1781, industrial batteries to the EU Battery Regulation. Once an admin enables a plugin, its field pack, code lists and templates simply appear."
+        },
+        {
+          "title": "Compliance verdicts are explainable",
+          "desc": "Every passport field links back to a regulatory clause, a data source and its verification evidence. A finding names the field, the owner and the rule - not just a score."
+        }
+      ],
+      "shots": [
+        {
+          "alt": "DPP operations platform overview: six key metrics, service health and the risk queue",
+          "title": "Platform overview",
+          "desc": "Workspaces, users, passports and published DPPs on one screen, followed by 24-hour availability per service and a risk queue sorted by blast radius."
+        },
+        {
+          "alt": "Product passport list filtered by workspace, industry plugin, completeness and compliance state",
+          "title": "Product passports",
+          "desc": "Draft, in review, published and withdrawn are counted separately, and the list filters by workspace, industry plugin, completeness and compliance state."
+        },
+        {
+          "alt": "CSV bulk create: picking a product industry auto-matches the plugin, field template and regulation version",
+          "title": "CSV data intake",
+          "desc": "Business users only pick a product industry - the platform loads the matching fields, code lists, data quality rules and regulation version for them."
+        },
+        {
+          "alt": "Supplier tasks: targeted passport data requests to Tier-N suppliers with response rate and overdue tracking",
+          "title": "Supplier collaboration",
+          "desc": "Request data field by field from Tier-N suppliers. A supplier only reaches the fields assigned to it, and response rate and near-due tasks are tracked on their own."
+        },
+        {
+          "alt": "Compliance review: blocking findings pinned to a field and an owner, with the matching regulation alongside",
+          "title": "Compliance review",
+          "desc": "Each blocking finding is pinned to a field and an owner and carries the clause behind it. Reviewers send issues back for correction instead of editing business data."
+        }
+      ]
+    },
+    "resources": {
+      "eyebrow": "RESOURCE CENTER",
+      "title": "Start with one practical tool",
+      "lead": "Free assessment, validation, and reference material to take your first DPP step.",
+      "all": "All eight tools",
+      "main": {
+        "tag": "FREE ASSESSMENT",
+        "title": "DPP readiness assessment",
+        "desc": "Eight minutes to see where you stand on regulation, data, systems, and organisation.",
+        "cta": "Book a readiness assessment",
+        "score": "72",
+        "scoreOf": "/100"
+      },
+      "items": [
+        {
+          "tag": "DEVELOPER TOOL",
+          "title": "DPP JSON Validator",
+          "desc": "Check passport data structures and required fields online.",
+          "cta": "Book a session"
+        },
+        {
+          "tag": "COMPLIANCE CHECK",
+          "title": "ESPR compliance checklist",
+          "desc": "Work through exactly what ESPR mandates for your product category.",
+          "cta": "Book a session"
+        }
+      ],
+      "guide": {
+        "tag": "INDUSTRY GUIDE",
+        "title": "DPP guide for textiles",
+        "desc": "Regulatory dates, required data, and an implementation checklist.",
+        "cta": "Download the guide"
+      }
+    },
+    "tools": {
+      "metaTitle": "DPP tools — readiness assessment, passport validation, developer tools",
+      "metaDescription": "Free DPP tools: readiness assessment, ESPR and battery compliance checklists, passport validation, JSON validation, QR generation, data template generation, and AAS browsing.",
+      "eyebrow": "DPP TOOLS",
+      "title": "Eight tools, from compliance self-check to production data",
+      "lead": "You don't have to read the regulation first. Pick the tool closest to the problem in front of you and get an answer in minutes.",
+      "backToDpp": "Back to DPP implementation",
+      "request": "Book a session",
+      "notice": "The tools are opening up in batches. For now one of our engineers runs them with you — remotely or on site — and hands over the findings and the gap list in the same session. Hit “Book a session” on any tool to arrange a time.",
+      "groups": {
+        "selfcheck": {
+          "label": "Compliance self-check",
+          "note": "For compliance, supply chain, and management — work out what you actually have to do"
+        },
+        "developer": {
+          "label": "Developer tools",
+          "note": "For engineering teams — everyday tools for data structures, carriers, and integration"
+        }
+      },
+      "items": {
+        "readiness-assessment": {
+          "tag": "FREE ASSESSMENT",
+          "title": "DPP readiness assessment",
+          "desc": "Eight minutes, four dimensions: regulatory scope, current product data, system capability, and organisational readiness — out comes a prioritised gap list. This is also step one of every implementation we run."
+        },
+        "espr-checklist": {
+          "tag": "COMPLIANCE CHECK",
+          "title": "ESPR compliance checklist",
+          "desc": "Confirm ESPR's mandatory requirements and dates for your category."
+        },
+        "battery-checklist": {
+          "tag": "COMPLIANCE CHECK",
+          "title": "Battery regulation checklist",
+          "desc": "Check battery passport fields against the EU Battery Regulation."
+        },
+        "passport-validator": {
+          "tag": "VALIDATOR",
+          "title": "Passport validator",
+          "desc": "Point it at a passport URL or payload to check structure, identifiers, and accessibility against DPP requirements, with per-issue locations."
+        },
+        "json-validator": {
+          "tag": "VALIDATOR",
+          "title": "JSON validator",
+          "desc": "Validate passport JSON structure and required fields."
+        },
+        "qr-generator": {
+          "tag": "DATA CARRIER",
+          "title": "QR / Digital Link generator",
+          "desc": "Generate passport QR carriers to the GS1 Digital Link spec."
+        },
+        "template-generator": {
+          "tag": "GENERATOR",
+          "title": "Data template generator",
+          "desc": "Generate per-industry field templates to hand straight to suppliers."
+        },
+        "aas-explorer": {
+          "tag": "DEVELOPER",
+          "title": "AAS explorer",
+          "desc": "Browse Asset Administration Shell submodels and field mappings."
+        }
+      },
+      "cta": {
+        "eyebrow": "NEXT STEP",
+        "title": "The tool gave you an answer. Now what?",
+        "description": "An assessment tells you where the gaps are. Turning those gaps into a live passport still takes data architecture, system integration, and a validated pilot — which is the part we take on.",
+        "button": "Book a 30-minute call",
+        "secondary": "See the five-step path"
+      }
+    },
+    "cta": {
+      "badge": "DPP READINESS",
+      "title": "Is your product ready for the European market?",
+      "description": "Book a 30-minute conversation with a DPP specialist to scope which rules apply and what comes next.",
+      "button": "Book a free consultation",
+      "note": "Reply within one business day · Kept strictly confidential"
+    },
+    "console": {
+      "metaTitle": "DPP Lead Engine console (demo)",
+      "demoBanner": "Demo data — this console illustrates the DPP Lead Engine operating view; every company, lead, and metric is a sample",
+      "brandSub": "Lead Engine",
+      "navLabelWork": "Workspace",
+      "navLabelSystem": "System",
+      "nav": {
+        "overview": "Overview",
+        "leads": "Leads",
+        "content": "Content matrix",
+        "tools": "Lead tools",
+        "pipeline": "Pipeline",
+        "analytics": "Analytics",
+        "settings": "Settings",
+        "help": "Help"
+      },
+      "user": {
+        "name": "Murphy Yang",
+        "role": "Administrator"
+      },
+      "eyebrow": "GROWTH COMMAND CENTER",
+      "greeting": "Good morning, Murphy",
+      "greetingSub": "Your DPP lead engine is running well. {count} high-intent leads need follow-up today.",
+      "ranges": [
+        "This month",
+        "This quarter",
+        "This year"
+      ],
+      "newLead": "New lead",
+      "kpis": [
+        {
+          "label": "New leads",
+          "value": "128",
+          "delta": "+18.6%",
+          "note": "20 more than last month"
+        },
+        {
+          "label": "Form conversion",
+          "value": "6.8%",
+          "delta": "+4.2%",
+          "note": "Industry benchmark 3.1%"
+        },
+        {
+          "label": "High-intent leads",
+          "value": "24",
+          "delta": "+12.5%",
+          "note": "8 awaiting follow-up"
+        },
+        {
+          "label": "Projected pipeline",
+          "value": "¥864k",
+          "delta": "+22.4%",
+          "note": "7 active opportunities"
+        }
+      ],
+      "funnel": {
+        "title": "Acquisition funnel",
+        "lead": "{range} · from awareness to conversion",
+        "action": "View analysis",
+        "rows": [
+          {
+            "label": "Site visits",
+            "value": "18,420"
+          },
+          {
+            "label": "Content engagement",
+            "value": "5,890"
+          },
+          {
+            "label": "Tool usage",
+            "value": "1,882"
+          },
+          {
+            "label": "Qualified leads",
+            "value": "128"
+          },
+          {
+            "label": "Opportunities",
+            "value": "24"
+          }
+        ],
+        "metas": [
+          {
+            "value": "32.0%",
+            "label": "Visit → engage"
+          },
+          {
+            "value": "10.2%",
+            "label": "Engage → tool"
+          },
+          {
+            "value": "6.8%",
+            "label": "Tool → lead"
+          },
+          {
+            "value": "18.8%",
+            "label": "Lead → opportunity"
+          }
+        ]
+      },
+      "source": {
+        "title": "Lead sources",
+        "lead": "Channel mix behind qualified leads",
+        "total": "Total leads",
+        "legend": [
+          {
+            "label": "Lead tools",
+            "value": "46",
+            "pct": "36%"
+          },
+          {
+            "label": "Organic search",
+            "value": "38",
+            "pct": "30%"
+          },
+          {
+            "label": "Industry content",
+            "value": "26",
+            "pct": "20%"
+          },
+          {
+            "label": "Direct",
+            "value": "12",
+            "pct": "9%"
+          },
+          {
+            "label": "Other",
+            "value": "6",
+            "pct": "5%"
+          }
+        ],
+        "insightTitle": "Lead tools perform best",
+        "insightBody": "The DPP readiness assessment produced 21 high-quality leads"
+      },
+      "leads": {
+        "title": "Leads needing follow-up",
+        "lead": "Sorted by intent score · 8 open",
+        "search": "Search company or contact",
+        "all": "View all",
+        "empty": "No matching leads",
+        "cols": {
+          "company": "Company / contact",
+          "source": "Source",
+          "industry": "Industry",
+          "score": "Intent score",
+          "stage": "Stage",
+          "next": "Next touch"
+        },
+        "rows": [
+          {
+            "company": "Beichen Battery Tech",
+            "contact": "Chen Siyuan",
+            "source": "Readiness assessment",
+            "industry": "Batteries",
+            "stage": "High intent",
+            "next": "Today 14:30"
+          },
+          {
+            "company": "Lanzhi Materials",
+            "contact": "Zhou Ruolin",
+            "source": "Textile industry guide",
+            "industry": "Textiles",
+            "stage": "Nurtured",
+            "next": "Aug 7"
+          },
+          {
+            "company": "Yuandai Electronics",
+            "contact": "Paul Xu",
+            "source": "JSON Validator",
+            "industry": "Consumer electronics",
+            "stage": "New",
+            "next": "Aug 8"
+          },
+          {
+            "company": "Hengzhu Building Materials",
+            "contact": "Wang Qiming",
+            "source": "ESPR checklist",
+            "industry": "Building materials",
+            "stage": "New",
+            "next": "Aug 10"
+          },
+          {
+            "company": "Zhuoyi Home",
+            "contact": "Lisa Fang",
+            "source": "Organic search",
+            "industry": "Furniture",
+            "stage": "Unconfirmed",
+            "next": "Not scheduled"
+          }
+        ]
+      },
+      "content": {
+        "title": "Content matrix progress",
+        "lead": "Stage 2 · this month's publishing target",
+        "action": "Content schedule",
+        "cards": [
+          {
+            "title": "What is DPP",
+            "note": "Primary SEO"
+          },
+          {
+            "title": "Industry solutions",
+            "note": "Long-tail coverage"
+          },
+          {
+            "title": "Technical knowledge base",
+            "note": "Technical authority"
+          },
+          {
+            "title": "Lead tools",
+            "note": "High-conversion entry"
+          }
+        ]
+      },
+      "tasks": {
+        "title": "Today's priorities",
+        "lead": "Move high-intent leads toward conversion",
+        "add": "Add task",
+        "items": [
+          "Follow up with Beichen Battery · readiness report",
+          "Confirm the textile webinar outline",
+          "Publish the open-dpp API evolution article"
+        ]
+      },
+      "toast": {
+        "switched": "Switched to {label}",
+        "newLead": "New-lead panel ready",
+        "funnel": "Funnel analysis opened",
+        "content": "Content schedule opened",
+        "all": "Opened all leads",
+        "opening": "Opening {company}",
+        "task": "Task creation opened"
+      }
+    }
+  },
+  "WorkGraph": {
+    "metaTitle": "WorkGraph - Task Graph Collaboration (the WorkSync upgrade)",
+    "metaDescription": "WorkGraph is the WorkSync upgrade: a semantic task platform where tasks are nodes, relationships are edges, and templates are the ontology. The task graph shows who is blocking whom; docs, diagrams, whiteboards, attachments and external links share one mechanism; webhooks and a JSON-LD read API project the graph to other systems.",
+    "nav": {
+      "diff": "What's different",
+      "graph": "Task graph",
+      "resources": "Collaboration",
+      "governance": "Governance",
+      "api": "Subscriptions",
+      "demo": "Book a demo"
+    },
+    "hero": {
+      "badge": "The WorkSync upgrade · the full loop is live",
+      "title": "Tasks are not a list. <accent>They are a graph you can query.</accent>",
+      "description": "WorkGraph treats tasks as nodes, relationships as edges and templates as the ontology. Beyond parent/child hierarchy there are dependency, blocking and reference edges - so \"who is blocking whom\" is no longer something people have to remember. It can be queried, drawn, and subscribed to by other systems.",
+      "ctaPrimary": "Book a demo",
+      "ctaSecondary": "See the task graph",
+      "facts": [
+        {
+          "value": "8",
+          "label": "Maximum hierarchy depth"
+        },
+        {
+          "value": "3",
+          "label": "Edge types: depends / blocks / references"
+        },
+        {
+          "value": "6",
+          "label": "Subscribable webhook events"
+        }
+      ],
+      "shotAlt": "The WorkGraph task graph view",
+      "shotCaption": "Task graph · horizontal axis is dependency order, dashed frames are hierarchy",
+      "floatOne": {
+        "title": "Lock badge",
+        "desc": "An upstream task is unfinished"
+      },
+      "floatTwo": {
+        "title": "Red dashed edge",
+        "desc": "A dependency cycle - drawn, not thrown as an error"
+      }
+    },
+    "diff": {
+      "eyebrow": "WHAT'S DIFFERENT",
+      "title": "Three differences from list-style tools",
+      "lead": "These are not three lines on a feature list. They are three modelling decisions, and they decide which questions the product can answer.",
+      "items": [
+        {
+          "tag": "01 / ONTOLOGY",
+          "title": "A task has an ontology, not just a title",
+          "desc": "Each kind of task (bug, requirement, review...) gets a template that defines its fields, and a task is an instance of that template. Editing a template never rewrites existing tasks - every instance remembers the version it was created from.",
+          "note": "The task detail page says bug · v3"
+        },
+        {
+          "tag": "02 / GRAPH",
+          "title": "Tasks form a graph, not a list",
+          "desc": "On top of hierarchy, tasks carry dependency, blocking and reference edges. \"Who is blocking whom\" becomes something you query and draw, instead of something someone recites in a standup.",
+          "note": "Dependency order = the horizontal axis"
+        },
+        {
+          "tag": "03 / ISOLATION",
+          "title": "A project is a hard boundary",
+          "desc": "A project you are not a member of does not exist for you: the answer is 404, not 403. Global admins are no exception - task visibility always goes through project membership, so an admin has to join first, and joining is audited.",
+          "note": "404 instead of 403, on purpose"
+        }
+      ],
+      "figureAlt": "WorkGraph concept relationship diagram",
+      "figureCaption": "Concept map · every box is a real object in the product"
+    },
+    "line": {
+      "eyebrow": "MAIN LINE",
+      "title": "One main line, seven steps to a full loop",
+      "lead": "From getting in to projecting out, the product has exactly one main line. Everything else hangs off the side of it.",
+      "featured": "The turning point",
+      "steps": [
+        {
+          "n": "01",
+          "title": "Access",
+          "desc": "Sign in with email and password. The project switcher in the top bar decides whose data a page lists; the sidebar is filtered by permission - entries you cannot see are not disabled, your role simply does not have them."
+        },
+        {
+          "n": "02",
+          "title": "Pick the ontology",
+          "desc": "Choose a template before filling in a form. The template decides what the form looks like, and how this kind of task can be counted later."
+        },
+        {
+          "n": "03",
+          "title": "Create the task",
+          "desc": "The form is generated from the template, with custom fields to cover whatever the template does not."
+        },
+        {
+          "n": "04",
+          "title": "Wire up the graph",
+          "desc": "Attach parents (up to 8 levels, never to itself or its own descendants) and draw dependency, blocking and reference edges. This step is where the product diverges from a to-do list."
+        },
+        {
+          "n": "05",
+          "title": "Move it forward",
+          "desc": "Four states: not started, in progress, done, blocked. The board is drag-and-drop, and progress rolls up as a plain average of direct children - deliberately unweighted, so when you need an exact figure you read the numbers, not the percentage."
+        },
+        {
+          "n": "06",
+          "title": "Finish",
+          "desc": "Tasks with unfinished predecessors show a lock badge. There is no realtime co-editing, but saving does a version check, so nobody's edit is silently overwritten."
+        },
+        {
+          "n": "07",
+          "title": "Semantic projection",
+          "desc": "Project the graph outward: webhook events and a JSON-LD read API let other systems subscribe to task changes."
+        }
+      ],
+      "shots": [
+        {
+          "alt": "Template list view",
+          "caption": "Templates as ontology · field definitions first, instances second"
+        },
+        {
+          "alt": "Task hierarchy tree view",
+          "caption": "Hierarchy · up to 8 levels, progress averaged over direct children"
+        }
+      ]
+    },
+    "graph": {
+      "eyebrow": "THE GRAPH VIEW",
+      "title": "See <accent>who is blocking whom</accent> on one screen",
+      "lead": "Hand-drawn SVG with ELK layout - not an exported static picture. Horizontal is dependency order, dashed frames are hierarchy; node fill is status, the left bar is priority, the icon is type.",
+      "legendTitle": "Legend",
+      "legend": [
+        {
+          "k": "Grey solid arrow",
+          "v": "Dependency"
+        },
+        {
+          "k": "Red solid",
+          "v": "Unfinished predecessor"
+        },
+        {
+          "k": "Red dashed",
+          "v": "Dependency cycle"
+        },
+        {
+          "k": "Grey dashed",
+          "v": "Reference"
+        },
+        {
+          "k": "Bold",
+          "v": "Aggregated edge across a collapsed subtree"
+        },
+        {
+          "k": "Blue bold",
+          "v": "Hover highlight of the whole transitive chain"
+        }
+      ],
+      "capsTitle": "Four things it does differently",
+      "caps": [
+        {
+          "title": "Filtering never deletes nodes",
+          "desc": "Non-matching nodes fade instead of disappearing, and the corner shows \"X of Y matched\". You always know which part of the whole you are looking at."
+        },
+        {
+          "title": "A screen you can send as-is",
+          "desc": "Focus mode keeps ancestors, descendants and transitive dependencies; filter, focus and collapse state all live in the URL query, so a colleague opens exactly the screen you were looking at."
+        },
+        {
+          "title": "Four export outlets",
+          "desc": "Download SVG, download PNG at 2x, copy the PlantUML source, or save it as a project diagram. The first three happen entirely in the browser - the graph never leaves it."
+        },
+        {
+          "title": "Keyboard and screen readers work",
+          "desc": "Tab and Enter navigate; clicking a node opens a peek drawer. A plain-text list of nodes and dependencies ships alongside, so a screen reader never has to chew through the SVG."
+        }
+      ],
+      "limitsTitle": "Hard limits, stated up front",
+      "limits": [
+        {
+          "value": "500",
+          "label": "Task fetch cap, with a banner when exceeded"
+        },
+        {
+          "value": "150",
+          "label": "Above this, one subtree layer auto-collapses"
+        },
+        {
+          "value": "0.2-2.5x",
+          "label": "Zoom range; the minimap turns on above 40 nodes"
+        }
+      ],
+      "shotAlt": "Task graph peek drawer",
+      "shotCaption": "Click a node for a peek drawer · the thumbnail lists predecessors | this task | successors, up to four each"
+    },
+    "resources": {
+      "eyebrow": "ONE MECHANISM",
+      "title": "Docs, diagrams, whiteboards, attachments and links are five kinds of one object",
+      "lead": "The five modules you know from WorkSync are five kinds of a single resource mechanism here: one permission model, one trash, one way to share. Not five subsystems each solving it again.",
+      "items": [
+        {
+          "kind": "markdown",
+          "title": "Document library",
+          "desc": "A tree up to 5 levels deep, autosaving about every 2 seconds. Full version history: line-level diff, preview, tagging and rollback, with history append-only. Cross-document links resolve by id, so renaming never breaks them."
+        },
+        {
+          "kind": "diagram",
+          "title": "Diagrams (PlantUML)",
+          "desc": "Rendering goes through a self-hosted PlantUML server, so source never appears in a URL, a Referer header or a proxy log. 100k character cap; syntax errors come back as an annotated error image. The project's task relationship diagram is generated automatically."
+        },
+        {
+          "kind": "whiteboard",
+          "title": "Whiteboard",
+          "desc": "An Excalidraw canvas that autosaves, storing the canvas, background and grid only. Paste accepts bitmaps only - SVG carries a script-injection risk, so it is refused. 3MB canvas cap."
+        },
+        {
+          "kind": "file",
+          "title": "Attachments",
+          "desc": "50MB by default, 1-500MB by platform policy. Virus scanning fails closed: if the scanner is unconfigured, unreachable or times out, the upload is rejected rather than waved through."
+        },
+        {
+          "kind": "external_url",
+          "title": "External links",
+          "desc": "Off-site material is registered as a resource, so it attaches to tasks, goes to trash and gets shared like everything else."
+        }
+      ],
+      "shots": [
+        {
+          "alt": "Resource library view",
+          "caption": "Resources · one object, five kinds"
+        },
+        {
+          "alt": "PlantUML diagram view",
+          "caption": "Diagrams · rendered server-side, source stays out of the URL"
+        }
+      ]
+    },
+    "governance": {
+      "eyebrow": "GOVERNANCE",
+      "title": "Permission is two layers multiplied",
+      "lead": "The global role (admin / user) decides which pages you can open; the project role (PM / collaborator / tester / observer) decides which tasks you can touch. The two multiply, and any role the system cannot resolve falls back to least privilege.",
+      "items": [
+        {
+          "title": "Admin does not mean read-everything",
+          "desc": "Governance pages - users, logs, the project list - belong to admins; project content still goes through membership. There is no back door into a project they have not joined, and joining is itself an audited event."
+        },
+        {
+          "title": "The audit log records only what matters",
+          "desc": "Five whitelisted categories: authorization, sharing, destructive actions, auth and credentials, configuration changes - plus every denied action, highlighted. Ordinary field edits go to the object's own activity feed instead. The audit log has no TTL."
+        },
+        {
+          "title": "One account, one session",
+          "desc": "The newest sign-in wins. Force-logout is not an instant disconnect and does not change the password; to actually stop someone, disable the account. Accounts are never deleted - delete one and \"who did this\" in the audit log points at nothing."
+        },
+        {
+          "title": "Two fates in the trash",
+          "desc": "Docs, diagrams, whiteboards, attachments and links are soft-deleted for 30 days. Tasks are deleted immediately and irreversibly, guarded by \"a task with children cannot be deleted directly\". Share links die on delete and do not come back on restore."
+        }
+      ],
+      "figureAlt": "Two-layer role model diagram",
+      "figureCaption": "Global role x project role · multiplied, not added",
+      "shotAlt": "Audit log view",
+      "shotCaption": "Audit log · five whitelisted categories, denied actions highlighted"
+    },
+    "api": {
+      "eyebrow": "SEMANTIC PROJECTION",
+      "title": "Other systems can <accent>subscribe</accent> to this graph",
+      "lead": "External access happens through an external principal, not a bare API key - and it is bound by the same project membership. Scopes: specific tasks, the project root task, or assigned to me.",
+      "items": [
+        {
+          "tag": "EVENTS",
+          "title": "Six event types",
+          "desc": "task.created / task.updated / task.status_changed / task.deleted, plus link.created / link.deleted. Both task and relationship changes are covered."
+        },
+        {
+          "tag": "SIGNING",
+          "title": "Verify raw bytes, dedupe by id",
+          "desc": "Consumers must verify the signature against the raw request body and dedupe on the payload id - global ordering is not promised, and duplicate deliveries are allowed by design."
+        },
+        {
+          "tag": "RETRIES",
+          "title": "A backoff ladder in the open",
+          "desc": "1 minute, 5 minutes, 30 minutes, 2 hours, 6 hours - then the delivery is dead-lettered. The delivery log carries the failure reason."
+        },
+        {
+          "tag": "READ API",
+          "title": "JSON-LD semantic projection",
+          "desc": "Two read-only endpoints: task list and task detail. Ask for JSON-LD in the Accept header and you get the semantic projection, with Vary: Accept on the response. Read only for now - there is no external write API."
+        },
+        {
+          "tag": "IMPORT",
+          "title": "One plugin per platform",
+          "desc": "GitHub is built in. Online and offline import share the same mapping and idempotency code, so results match field by field; re-running is safe, and \"created 0 / skipped 48\" is a success. One-way and read-only: changes here never flow back upstream."
+        }
+      ],
+      "headersTitle": "Delivery headers",
+      "headers": [
+        "X-TaskGraph-Signature: sha256=HMAC-SHA256(secret, raw body)",
+        "X-TaskGraph-Delivery: id of this delivery"
+      ],
+      "nameNote": "WorkGraph is the product name; the repository, the CLI and the delivery headers all identify it as TaskGraph. Integrate against the header names above verbatim.",
+      "tokenNote": "A token is shown in full exactly once at issue time; after that only an 8-character fingerprint remains. Issuing one is a critical audit event.",
+      "figureAlt": "Subscription and delivery flow diagram",
+      "figureCaption": "Subscribe, event, signed delivery, retry",
+      "shotAlt": "Subscription management view",
+      "shotCaption": "Subscriptions · external principals, scopes, token fingerprints and delivery health"
+    },
+    "platform": {
+      "eyebrow": "DEPLOYMENT",
+      "title": "Runs on your own machines",
+      "lead": "The full loop runs on real projects today. One compose file brings up the whole stack, and data, diagram sources and files never leave your network.",
+      "items": [
+        {
+          "title": "One compose file, the whole stack",
+          "desc": "Six services: the app, a single-instance worker, a MongoDB 7 replica set, object storage, upload virus scanning and PlantUML rendering. Only the app container is published - the other four are reachable on the stack network alone."
+        },
+        {
+          "title": "No aggregation on the read path",
+          "desc": "P95 internal queries stay under 200ms: every compound index leads with projectId, ancestry is a materialised path, and progress is computed on write. Reads happen in server components, so the client has no requests to cache."
+        },
+        {
+          "title": "Diagram sources and file bytes stay inside",
+          "desc": "PlantUML is self-hosted with its sandbox profile pinned. Object storage issues no presigned URLs - file bytes are proxied by the app, so it has no reason to be reachable from outside. The build makes no outbound calls either, and telemetry is off."
+        },
+        {
+          "title": "Upgrades are two idempotent steps",
+          "desc": "First collections, validators and indexes, then the built-in manual - both steps are idempotent, so re-running them on upgrade writes nothing twice. Mail settings bump a version counter and take effect hot, so the worker never restarts."
+        }
+      ]
+    },
+    "cta": {
+      "badge": "WORKGRAPH",
+      "title": "Want to see it on your own schedule?",
+      "description": "Book 30 minutes: bring a real slice of your plan, we draw its dependencies and hierarchy as a graph, and you see on the spot which chain is stuck. Teams already on WorkSync can use the same call to talk through migration.",
+      "button": "Book a demo",
+      "note": "We reply within one business day",
+      "back": "Back to WorkSync"
+    }
+  },
+  "Shopping": {
+    "nav": {
+      "capabilities": "Capabilities",
+      "storefront": "Storefront",
+      "admin": "Admin",
+      "backHome": "Back home"
+    },
+    "hero": {
+      "eyebrow": "Mobile Store",
+      "title": "H5 mobile commerce platform",
+      "tagline": "A mobile store that already runs",
+      "description": "Products, categories, search, cart, accounts, and an admin are all in place, designed for the phone screen and reachable by QR code. Homepage banner and entries are edited in the admin, not in code; the whole thing deploys as a container onto your own server, with the data staying in your own database.",
+      "openShopping": "Enter store",
+      "viewCapabilities": "See the capabilities"
+    },
+    "core": {
+      "eyebrow": "Capabilities",
+      "title": "The handful of things a mobile store actually needs",
+      "lead": "No padded feature list. The six items below are what this store really does, and every one of them can be clicked through live.",
+      "items": [
+        {
+          "title": "Phone first",
+          "desc": "An H5 interface designed for the phone screen — browsing, searching, and adding to cart all stay within thumb reach, not a shrunken desktop site."
+        },
+        {
+          "title": "Products and categories",
+          "desc": "A product carries name, description, price, stock, category, and published state; the list page lays them out in a two-column grid with the category on a tag."
+        },
+        {
+          "title": "Search state lives in the URL",
+          "desc": "The keyword syncs to the address bar, so a set of results can be sent to someone else, bookmarked, and walked back with the browser's back button."
+        },
+        {
+          "title": "No sign-in to add to cart",
+          "desc": "The cart lives in the browser, so it survives closing the page and no account is needed to start picking; this version stops at the cart — checkout and orders are not built yet."
+        },
+        {
+          "title": "Homepage configured in the admin",
+          "desc": "Banner copy and quick entries (icon, label, target keyword, order, on/off) are all edited in the admin, so changing the copy does not need a release."
+        },
+        {
+          "title": "Command palette",
+          "desc": "Cmd / Ctrl + K opens a command palette with one-key jumps to home, products, search, and cart."
+        }
+      ]
+    },
+    "storefront": {
+      "eyebrow": "Storefront",
+      "title": "Three screens from browsing to cart",
+      "lead": "The homepage shows recommendations and entries, the list page scrolls two columns wide, the detail page shows the image, price, and stock — then it goes into the cart. No detours along the way.",
+      "highlights": [
+        "Home: configurable banner + quick entries + product feed",
+        "List: two-column grid with a category tag on each card",
+        "Detail: main image, price, stock, and description",
+        "Cart: persists in the browser, editable quantity and total"
+      ]
+    },
+    "search": {
+      "eyebrow": "Search and entries",
+      "title": "A search you can send as a link",
+      "lead": "Search syncs the keyword into the address bar: the results page can be sent to a colleague, bookmarked, walked back to the previous keyword, and survives a refresh. Each quick entry on the homepage is really just a preset search link — change the keyword in the admin and the entry points somewhere else.",
+      "highlights": [
+        "The keyword is reflected directly in the URL",
+        "Results are shareable, bookmarkable, and back-navigable",
+        "Quick entries = preset keywords, editable in the admin",
+        "Command palette Cmd / Ctrl + K jumps straight to search"
+      ]
+    },
+    "admin": {
+      "eyebrow": "Admin",
+      "title": "Products and homepage are yours to edit",
+      "lead": "Admins sign in and get the back office: adding, editing, publishing, and unpublishing products happens in one place, and the homepage banner and quick entries are configured there too. Admin identity comes from an allowlist in an environment variable, not from hiding buttons on the front end.",
+      "highlights": [
+        "Products: create, edit, publish state, stock, and category",
+        "Homepage: banner copy, quick entries, and their order",
+        "Admin allowlist controlled by the ADMIN_EMAILS env var",
+        "Sign-in on NextAuth v5, passwords stored hashed"
+      ]
+    },
+    "mobile": {
+      "eyebrow": "On the phone",
+      "title": "Add it to the home screen and it is a shop",
+      "lead": "Added to the phone's home screen, the H5 pages open as a standalone app — browsing and adding to cart feel the same as in a native app."
+    },
+    "scenarios": {
+      "eyebrow": "Where it fits",
+      "title": "When this is the right tool",
+      "items": [
+        {
+          "title": "Opening a shop quickly",
+          "desc": "You have a batch of products to put on sale and no appetite for building a storefront plus an admin from scratch."
+        },
+        {
+          "title": "A store for one event",
+          "desc": "A temporary shop for a single event or trade show — scan to enter, take it down when the event ends."
+        },
+        {
+          "title": "Internal picking and requests",
+          "desc": "Turn internal available items into a product list; colleagues browse by category, add to cart, and submit."
+        },
+        {
+          "title": "A base for custom work",
+          "desc": "Cleanly structured Next.js 16 + Drizzle code as the starting point for your own commerce project."
+        }
+      ]
+    },
+    "stack": {
+      "eyebrow": "Stack and deployment",
+      "title": "A modern stack that fits on your own server",
+      "lead": "The Next.js 16 standalone output is built into a container image, hosted on a private registry, and installed onto a server with one command. The database can be its own instance or share an existing PostgreSQL on the host; a backup script ships with the repo.",
+      "items": [
+        "Next.js 16 + React 19 + TypeScript",
+        "PostgreSQL + Drizzle ORM",
+        "NextAuth v5 authentication",
+        "Container deployment · private registry · backup script"
+      ]
+    },
+    "cta": {
+      "title": "Want to turn it into your own store?",
+      "lead": "Book 30 minutes: tell us what you are selling and who you are selling to, and we look together at which parts of this base need changing and how private deployment would work.",
+      "action": "Have a look at the store first",
+      "contact": "Book a consult"
+    },
+    "shots": {
+      "home": "Full homepage screen: banner + quick entries + the product feed below, scrolled far enough that product cards are visible",
+      "productsList": "The \"All products\" list page: a two-column grid with several product cards on screen",
+      "productDetail": "Product detail page: main image, name, price, stock, and the \"add to cart\" button in one screen",
+      "cart": "Cart page with 2-3 items, showing the quantity steppers and the total",
+      "search": "Search results page, address bar with the keyword parameter visible if possible, at least 4 results",
+      "me": "The account page in a signed-in state, showing account details and the cart entry",
+      "adminProducts": "Admin product management page with several products in the table, including the publish-state column",
+      "adminHome": "Admin homepage configuration page: banner copy form + quick-entry list"
+    }
+  },
+  "TimeSlot": {
+    "nav": {
+      "booking": "Booking site",
+      "dashboard": "Dashboard",
+      "plans": "Plans",
+      "backHome": "Back home"
+    },
+    "hero": {
+      "eyebrow": "TimeSlot",
+      "title": "Booking SaaS for solo practitioners",
+      "tagline": "Your own booking site in five minutes",
+      "description": "Sign up and you have a public booking site: one link, one QR code. Clients pick their own service, pick a slot, and leave their contact details. You maintain services and availability in the dashboard; how you take payment and what you charge is between you and your client — no money goes through the platform.",
+      "openBooking": "See a real booking site",
+      "viewCapabilities": "See the capabilities"
+    },
+    "core": {
+      "eyebrow": "Capabilities",
+      "title": "The handful of things one person's schedule actually needs",
+      "lead": "This is not a class-scheduling system for an institution — it is built for one person. The six items below are the whole point.",
+      "items": [
+        {
+          "title": "One booking site per person",
+          "desc": "Signing up assigns a public address and a QR code; send the link or post the code and bookings come in, with no app for the client to install."
+        },
+        {
+          "title": "Services you define",
+          "desc": "Configure name, duration, and price per service; one person can list several services at once, or take one of them down temporarily."
+        },
+        {
+          "title": "Availability you set",
+          "desc": "Set bookable windows by week, so clients only ever see times you can actually take; edits go live immediately."
+        },
+        {
+          "title": "Bookings and a client list",
+          "desc": "Every booking lands in the dashboard to confirm, reschedule, or cancel; clients who have been before build up into records with history."
+        },
+        {
+          "title": "Email reminders",
+          "desc": "A scheduled job sends an email reminder ahead of the appointment, so neither side forgets it."
+        },
+        {
+          "title": "No money through the platform",
+          "desc": "The platform charges a subscription only and never touches the transaction — how you collect from clients is up to you."
+        }
+      ]
+    },
+    "booking": {
+      "eyebrow": "The client's side",
+      "title": "Open the link, book in three steps",
+      "lead": "Clients do not register and do not install anything: they open your site, pick a service, pick a free slot on the calendar, submit their contact details, and get a booking confirmation.",
+      "highlights": [
+        "Public link + QR code, works pasted into a group chat",
+        "Pick a service: name, duration, and price are shown",
+        "Pick a slot: only the times you have set are offered",
+        "A confirmation after submitting, viewable any time by link"
+      ]
+    },
+    "dashboard": {
+      "eyebrow": "Your side",
+      "title": "A dashboard with only the parts you will use",
+      "lead": "Six pages cover the daily work: bookings, clients, availability, services, staff, and your profile with the QR code. Nothing extra, and nothing that needs training to operate.",
+      "highlights": [
+        "Bookings: this month at a glance and what is coming up, with confirm, reschedule and cancel in the same table",
+        "Services: name, duration, price, and whether it is listed",
+        "Availability: set by week, live as soon as you save",
+        "Staff: several people taking their own bookings, and visitors can ask for one by name",
+        "Clients: everyone who has been becomes a record with history",
+        "Profile: bio, contact details, and your site's QR code"
+      ]
+    },
+    "onboarding": {
+      "eyebrow": "Getting started and plans",
+      "title": "A three-step wizard to start, upgrade once it sticks",
+      "lead": "After signing up you walk a three-step setup wizard — fill in your profile, create your first service, set your availability — and you can take bookings. Sign-in works with phone number plus a code, or email plus a password. There are three plans; the free one is enough to run the whole flow end to end, and you upgrade once the service, client, or booking limits get in the way.",
+      "highlights": [
+        "Three steps: profile → service → availability",
+        "Two sign-in tracks: phone + code / email + password",
+        "The free plan runs the complete flow",
+        "Upgrading removes the watermark and turns on email reminders"
+      ],
+      "plansLink": "See plans and pricing"
+    },
+    "mobile": {
+      "eyebrow": "On the phone",
+      "title": "Clients book from their phones",
+      "lead": "The booking site is designed for the phone screen. Put the QR code on your door, on a business card, or in a group chat — scanning it opens the booking page."
+    },
+    "scenarios": {
+      "eyebrow": "Where it fits",
+      "title": "Who this is built for",
+      "items": [
+        {
+          "title": "Independent coaches",
+          "desc": "One-to-one fitness, music, or calligraphy sessions — clients book themselves instead of you scheduling from chat history."
+        },
+        {
+          "title": "Therapists",
+          "desc": "Fixed-length sessions on a schedule, with clients picking an open slot themselves and far less back and forth."
+        },
+        {
+          "title": "Tutors",
+          "desc": "List each subject as its own service; parents scan to book for their child and see conflicts on the spot."
+        },
+        {
+          "title": "Small studios",
+          "desc": "Two or three people share one site, list their services separately, and each maintain their own availability."
+        }
+      ]
+    },
+    "stack": {
+      "eyebrow": "Stack and deployment",
+      "title": "Multi-tenant, but everyone only sees their own",
+      "lead": "Middleware resolves the tenant and guards the routes, and plan limits are checked on the server rather than by hiding buttons on the front end. Email notifications and scheduled reminders are built in, with no third-party scheduling service involved.",
+      "items": [
+        "Next.js 16 + React 19 + TypeScript",
+        "PostgreSQL + Drizzle ORM · multi-tenant",
+        "NextAuth v5 · phone code / email password",
+        "Nodemailer + node-cron email reminders"
+      ]
+    },
+    "cta": {
+      "title": "Want a booking site of your own?",
+      "lead": "Book 30 minutes: tell us how your services are scheduled and how you set duration and price, we configure the site, and you can send out the QR code the same day.",
+      "action": "See a real site",
+      "contact": "Book a consult"
+    },
+    "shots": {
+      "publicSite": "Public booking site home (/u/username): studio name, bio, and the service list in one screen",
+      "servicePicker": "The service-picking step, at least 2 services, with duration and price visible",
+      "slotPicker": "Slot picking: the date strip plus that day's slot grid, with several clickable slots",
+      "bookingDone": "The success page or booking confirmation, including the time and the service name",
+      "dashboard": "Dashboard overview (/dashboard): this month's booking count and what is coming up",
+      "services": "Services page (/dashboard/services) with 2-3 services in the list",
+      "availability": "Availability page (/dashboard/availability): the by-week slot configuration UI",
+      "staff": "Staff page (/dashboard/staff) with 2-3 people and their bios",
+      "clients": "Clients (/dashboard/clients): switch to demo data before the screenshot, do not expose real names or phone numbers",
+      "qrcode": "The site's QR code on the profile page, or the QR share dialog"
+    }
+  },
+  "BusinessHome": {
+    "meta": {
+      "title": "Enterprise Software Architecture & AI Automation | Murphy Code Innovations",
+      "description": "Murphy Code Innovations: enterprise software architecture, AI automation platforms, and practical digital products. Registered in Austin, founder based in Houston, serving clients across the US remotely.",
+      "ogTitle": "Enterprise Software Architecture & AI Automation | Murphy Code Innovations",
+      "ogDescription": "From enterprise software architecture to AI-powered automation: reliable, verifiable, shippable software engineering. Registered in Austin, serving the US remotely.",
+      "orgDescription": "A software technology company registered in Austin, Texas in 2026: enterprise software architecture, AI automation platforms, cloud-native and distributed systems, DevOps engineering, and digital products that solve real business problems. Founder based in Houston, serving clients across the US remotely."
+    },
+    "header": {
+      "skip": "Skip to content",
+      "brand": "Murphy Code Innovations",
+      "navServices": "Services",
+      "navPlatform": "Platform",
+      "navSolutions": "Solutions",
+      "navAbout": "About",
+      "cta": "Contact Us"
+    },
+    "hero": {
+      "eyebrow": "Software Engineering · AI Automation",
+      "title": "We Build Software. We Engineer Intelligence.",
+      "lead": "From enterprise software architecture to AI-powered automation, we help businesses build, modernize, and operate intelligent software systems that deliver real results. Registered in Austin, founder based in Houston, serving clients across the US remotely.",
+      "ctaPrimary": "Explore Our Platform",
+      "ctaSecondary": "Discuss Your Project"
+    },
+    "systemMap": {
+      "title": "System map",
+      "governed": "Governed",
+      "current": "Current state",
+      "target": "Target state",
+      "currentNote": "Decisions live in tickets and the reasoning is lost.",
+      "targetNote": "Every decision has an owner and a written reason.",
+      "layers": [
+        {
+          "name": "Architecture",
+          "note": "Decisions with reasons",
+          "nodes": [
+            "Assessment",
+            "Target design",
+            "Tech choice"
+          ]
+        },
+        {
+          "name": "Cloud-native",
+          "note": "Services and runtime",
+          "nodes": [
+            "Containers",
+            "Services",
+            "Failover"
+          ]
+        },
+        {
+          "name": "DevOps",
+          "note": "Delivery and operations",
+          "nodes": [
+            "Pipelines",
+            "Environments",
+            "Observe"
+          ]
+        },
+        {
+          "name": "Transformation",
+          "note": "Change without stopping",
+          "nodes": [
+            "Modernize",
+            "Integrate",
+            "Automate"
+          ]
+        }
+      ]
+    },
+    "trust": {
+      "items": [
+        {
+          "value": "20+ years",
+          "label": "engineering career"
+        },
+        {
+          "value": "14 years",
+          "label": "at IBM, architecture and delivery"
+        },
+        {
+          "value": "4",
+          "label": "registered software copyrights"
+        },
+        {
+          "value": "Hourly or fixed",
+          "label": "price engagements"
+        }
+      ]
+    },
+    "stuck": {
+      "eyebrow": "The problem",
+      "title": "Where growing businesses get stuck",
+      "items": [
+        {
+          "title": "Manual work eats the week.",
+          "body": "Spreadsheets, re-keyed data, and email threads hold the process together, and every new customer makes it heavier."
+        },
+        {
+          "title": "Off-the-shelf tools don't fit.",
+          "body": "You bend your workflow to the software, or pay for features you never use, because nothing matches how you actually operate."
+        },
+        {
+          "title": "Customers feel the friction.",
+          "body": "Slow replies, scattered information, and no self-service make a company feel harder to work with than it is."
+        }
+      ]
+    },
+    "lines": {
+      "eyebrow": "Lines of business",
+      "title": "Our lines of business",
+      "currentFocus": "Current focus",
+      "items": [
+        {
+          "title": "Enterprise architecture and technical consulting",
+          "body": "For enterprise and mid-size teams: architecture review, target-state design, technology selection, and the written rationale behind them."
+        },
+        {
+          "title": "Platform engineering and digital transformation",
+          "body": "Cloud-native and distributed systems, DevOps and CI/CD, and modernization of systems that work but can no longer be changed safely."
+        },
+        {
+          "title": "Custom software for small businesses",
+          "body": "Custom web applications, SaaS products and MVPs, process automation and API integrations, and ongoing maintenance, starting with a practical first phase."
+        },
+        {
+          "title": "AI and machine learning solutions",
+          "body": "Applying AI and machine learning to business problems, built on the same architecture and delivery practice."
+        },
+        {
+          "title": "Logistics and supply chain technology",
+          "body": "Our first major engagement: a logistics tracking and supply chain traceability platform."
+        }
+      ]
+    },
+    "practice": {
+      "eyebrow": "Engineering practice",
+      "title": "Our engineering practice",
+      "items": [
+        {
+          "title": "Enterprise software architecture and technical consulting",
+          "body": "Architecture assessment, target-state design, technology selection, and the written rationale behind both. For a new product or application, this is how it gets a sound foundation."
+        },
+        {
+          "title": "Cloud-native and distributed systems",
+          "body": "Kubernetes and container platforms, microservice decomposition, and resilience design. This is the engineering behind SaaS and platform products that need to grow without being rebuilt."
+        },
+        {
+          "title": "DevOps and CI/CD engineering",
+          "body": "Build and release pipelines, environment strategy, and observability. This keeps applications reliable after launch and makes ongoing maintenance routine."
+        },
+        {
+          "title": "Digital transformation engineering",
+          "body": "Modernizing systems that work but can no longer be changed safely, automating manual processes, and connecting the systems around them through APIs."
+        }
+      ],
+      "footnote": "Built on this foundation, we also deliver high-end custom software and AI and machine learning solutions: web applications, SaaS products and MVPs, process automation and API integrations, and modernization of existing applications.",
+      "footnoteLink": "See our lines of business"
+    },
+    "how": {
+      "eyebrow": "Process",
+      "title": "How a project works",
+      "steps": [
+        {
+          "title": "Understand the business problem",
+          "body": "We start with what is slowing you down, not with technology."
+        },
+        {
+          "title": "Define a practical first phase",
+          "body": "A scoped piece that can ship, be used, and prove its value."
+        },
+        {
+          "title": "Build incrementally around measurable goals",
+          "body": "Each release is tied to a business result you can check."
+        }
+      ],
+      "reviewTitle": "Already running a system?",
+      "reviewBody": "We can start with a fixed-price architecture review: two to four weeks, ending in a written document that tells both sides whether a larger engagement is worth doing.",
+      "briefTitle": "Example project brief",
+      "briefChallenge": "The challenge",
+      "briefChallengeBody": "Shipment status lives in carrier emails and spreadsheets, and customers call to ask where an order is.",
+      "briefPhase": "The first phase",
+      "briefPhaseBody": "A tracking service that collects status events from each carrier, and a status page customers can check themselves.",
+      "briefMeasure": "How we measure it",
+      "briefMeasureBody": "Where-is-my-order calls per week, and time to detect a delayed shipment.",
+      "briefNote": "An illustration of how we frame a first phase, not a client case."
+    },
+    "why": {
+      "eyebrow": "Why Murphy Code",
+      "title": "Why Murphy Code",
+      "items": [
+        {
+          "title": "An architect leads the engagement.",
+          "body": "Every engagement is led by our CTO, who leads the company's technology strategy, software architecture, and technology innovation, and whose roughly twenty-year record includes fourteen years at IBM delivering platforms for a Fortune Global 500 retailer, China Mobile, Nike, and FAW."
+        },
+        {
+          "title": "Depth on the record.",
+          "body": "Our CTO wrote the Angular development textbook published by Posts and Telecom Press and used in universities and corporate training, holds four registered software copyrights, and was the 45th engineer worldwide to earn IBM's Full Stack Java and Open Source certification."
+        },
+        {
+          "title": "You keep the reasoning.",
+          "body": "Every engagement produces documentation you own and can hand to the next engineer: the decisions, why they were made, and what we chose not to do."
+        }
+      ]
+    },
+    "facts": {
+      "eyebrow": "At a glance",
+      "title": "Murphy Code at a glance",
+      "items": [
+        {
+          "term": "Legal name",
+          "value": "Murphy Code Innovations, LLC"
+        },
+        {
+          "term": "Also known as",
+          "value": "MurphyCode, MCI"
+        },
+        {
+          "term": "What we do",
+          "value": "Enterprise software architecture, cloud-native and distributed systems, DevOps and CI/CD engineering, and digital transformation engineering, plus high-end software development and AI and machine learning solutions"
+        },
+        {
+          "term": "Who we serve",
+          "value": "Businesses across the United States, from small businesses to enterprise teams"
+        },
+        {
+          "term": "Based in",
+          "value": "Austin, Texas"
+        },
+        {
+          "term": "Service area",
+          "value": "United States, with remote project delivery where appropriate"
+        },
+        {
+          "term": "Engagement",
+          "value": "Hourly or fixed-price"
+        },
+        {
+          "term": "Current focus",
+          "value": "Logistics tracking and supply chain traceability platform"
+        },
+        {
+          "term": "Founded",
+          "value": "2026, registered in Austin, Texas"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "title": "Questions we hear most",
+      "items": [
+        {
+          "q": "What does Murphy Code Innovations do?",
+          "a": "Murphy Code Innovations, LLC (MurphyCode) is a software technology company registered in Austin, Texas in 2026. It does enterprise software architecture, cloud-native and distributed systems, DevOps and CI/CD engineering, digital transformation, high-end software development, and AI and machine learning solutions."
+        },
+        {
+          "q": "Who are your clients?",
+          "a": "Businesses in the United States, from small-business owners to enterprise teams, that need sound architecture, a system that scales or integrates, or a new product built properly."
+        },
+        {
+          "q": "What kinds of software do you build?",
+          "a": "Custom web applications, SaaS products and MVPs, AI and machine learning solutions, business process automation and API integrations, and modernization and maintenance of existing applications, all built on our architecture, cloud-native, and DevOps practices."
+        },
+        {
+          "q": "How does a project start?",
+          "a": "You describe your business challenge and receive an initial project assessment. We then define a practical first phase and build incrementally around measurable business goals."
+        },
+        {
+          "q": "Can you improve software we already have?",
+          "a": "Yes. We modernize and maintain existing applications. For larger systems we can begin with a fixed-price architecture review that takes two to four weeks and ends in a written document."
+        },
+        {
+          "q": "Where do you work and how is pricing handled?",
+          "a": "We are based in Austin, Texas, serve the United States, and deliver remotely where appropriate. Engagements are offered hourly or at a fixed price."
+        },
+        {
+          "q": "What lines of business does Murphy Code Innovations have?",
+          "a": "Enterprise architecture and technical consulting; platform engineering and digital transformation; custom software for small businesses; AI and machine learning solutions; and logistics and supply chain technology, including a logistics tracking and traceability platform."
+        },
+        {
+          "q": "Do you work with both small businesses and enterprises?",
+          "a": "Yes. Small businesses typically engage us for custom web applications, SaaS products and MVPs, automation and integrations, and maintenance. Larger organizations typically engage us for architecture review, cloud-native platforms, DevOps, and digital transformation. Our CTO leads both."
+        },
+        {
+          "q": "Do you work in logistics and supply chain?",
+          "a": "Yes. Our first major engagement applies our architecture, cloud-native, and DevOps practice to logistics and supply chain: a logistics tracking and supply chain traceability platform."
+        },
+        {
+          "q": "Who leads the work?",
+          "a": "Every engagement is led by our CTO, an architect with roughly twenty years of engineering experience, including fourteen years at IBM."
+        }
+      ]
+    },
+    "closing": {
+      "title": "Tell us about your business challenge.",
+      "body": "You will receive an initial project assessment.",
+      "cta": "Get a project assessment",
+      "call": "Or call 346-515-8280"
+    },
+    "footer": {
+      "blurb": "Enterprise software architecture, cloud-native systems, DevOps engineering, and digital transformation, and custom software for businesses of any size. Austin, Texas.",
+      "contactTitle": "Contact",
+      "address1": "5900 Balcones Drive, Suite 100",
+      "address2": "Austin, TX 78731",
+      "companyTitle": "Company",
+      "about": "About",
+      "services": "Services",
+      "faq": "FAQ",
+      "copyright": "© 2026 Murphy Code Innovations, LLC. All rights reserved. Founded 2026."
+    },
+    "services": {
+      "eyebrow": "What we do",
+      "title": "Engineering. Automation. Platforms.",
+      "lead": "Three lines of business, one engineering standard: reliable, verifiable, shippable.",
+      "items": [
+        {
+          "icon": "code",
+          "title": "Software Engineering",
+          "body": "Enterprise architecture, custom software, cloud-native applications, and distributed systems — built for scale, designed for the long run."
+        },
+        {
+          "icon": "bot",
+          "title": "AI Automation",
+          "body": "AI-powered workflows and task orchestration: AI generates intent, deterministic systems execute, every step verifiable and traceable."
+        },
+        {
+          "icon": "layers",
+          "title": "Digital Platforms",
+          "body": "Practical applications and digital products that solve real business problems: booking, operations, management — complexity handled for you."
+        }
+      ]
+    },
+    "platform": {
+      "eyebrow": "AI Automation Platform",
+      "title": "From AI Intelligence to Reliable Execution.",
+      "lead": "Models understand and plan; deterministic systems execute and verify — every step in between stays visible, governable, and traceable.",
+      "features": [
+        {
+          "icon": "shield",
+          "title": "Governance & Control",
+          "body": "Human approval, policy constraints, change preview. AI proposes — you decide."
+        },
+        {
+          "icon": "check",
+          "title": "Integrity & Validation",
+          "body": "Controlled operations, backup before writes, verifiable outcomes. Evidence, not promises."
+        },
+        {
+          "icon": "history",
+          "title": "Traceability & Recovery",
+          "body": "Full audit trail, rollback on failure. Know why it broke, know how to fix it."
+        }
+      ]
+    },
+    "solutions": {
+      "eyebrow": "Solutions",
+      "title": "Intelligence for real-world workflows.",
+      "lead": "Platform capabilities, proven in real scenarios first: JobPipe is the flagship; general capabilities follow.",
+      "items": [
+        {
+          "name": "JobPipe",
+          "desc": "Intelligent job-search automation: a complete pipeline from discovery and qualification to tailored applications and tracking.",
+          "status": "In Development",
+          "live": false
+        },
+        {
+          "name": "eZBook",
+          "desc": "Scheduling platform for service businesses: bookings, rostering, and customer operations, built for service providers.",
+          "status": "Live",
+          "live": true
+        },
+        {
+          "name": "DevFlow",
+          "desc": "AI software engineering workflows: planning, controlled code changes, validation, and review.",
+          "status": "In Development",
+          "live": false
+        }
+      ]
+    },
+    "about": {
+      "eyebrow": "Why Murphy Code",
+      "title": "Deep engineering. Practical innovation.",
+      "lead": "20+ years of software architecture, including 14 at IBM building enterprise systems. No hype — just real problems solved.",
+      "pills": [
+        "Enterprise Software Architecture",
+        "Cloud-Native & Distributed Systems",
+        "DevOps & Platform Engineering",
+        "AI Engineering & Automation",
+        "Digital Transformation"
+      ]
+    },
+    "contact": {
+      "eyebrow": "Start a conversation",
+      "title": "Let's Build Something That Matters.",
+      "body": "Modernizing a system, building a product from scratch, or exploring what AI automation can do for you — let's talk first, then figure out the right way forward.",
+      "ctaPrimary": "Discuss an Engineering Project",
+      "ctaSecondary": "Explore AI Automation",
+      "phoneLabel": "or call +1 (346) 515-8280"
+    }
+  },
+  "ConceptHome": {
+    "meta": {
+      "title": "Murphy Code Innovations | We Build Software. We Engineer Intelligence.",
+      "description": "Murphy Code Innovations builds enterprise software, AI-powered automation platforms, and intelligent business solutions.",
+      "ogTitle": "Murphy Code Innovations | We Build Software. We Engineer Intelligence.",
+      "ogDescription": "From enterprise software architecture to AI-powered automation, we help businesses build intelligent software systems that deliver real-world results."
+    },
+    "header": {
+      "services": "Services",
+      "platform": "Platform",
+      "solutions": "Solutions",
+      "about": "About",
+      "cta": "Contact Us ↗",
+      "contact": "Contact"
+    },
+    "hero": {
+      "kicker": "Engineering Intelligence",
+      "title": "We Build Software. We Engineer Intelligence.",
+      "titleA": "We Build Software.",
+      "titleB": "We Engineer Intelligence.",
+      "lead": "From enterprise software architecture to AI-powered automation, we help businesses build, modernize, and operate intelligent software systems that deliver real-world results.",
+      "ctaPrimary": "Explore Our Platform ↗",
+      "ctaSecondary": "Discuss a Project",
+      "imageAlt": "Murphy Code AI automation architecture: intelligence, governance, deterministic execution, and business systems",
+      "trustNote": "Built for real-world business outcomes"
+    },
+    "services": {
+      "kicker": "What we do",
+      "title": "Engineering. Automation. Platforms.",
+      "lead": "From architecture and custom development to intelligent automation, we bring engineering depth to every stage of the journey.",
+      "items": [
+        {
+          "icon": "⌘",
+          "title": "Software Engineering",
+          "body": "Enterprise architecture, custom software, cloud-native applications, and distributed systems built for scale."
+        },
+        {
+          "icon": "✧",
+          "title": "AI Automation",
+          "body": "AI-powered workflows, intelligent task orchestration, and controlled automation designed for reliable outcomes."
+        },
+        {
+          "icon": "▦",
+          "title": "Digital Platforms",
+          "body": "Practical business applications and digital products that simplify operations and solve real-world challenges."
+        }
+      ]
+    },
+    "platform": {
+      "kicker": "AI Automation Platform",
+      "title": "From AI Intelligence to Reliable Execution.",
+      "lead": "AI can reason, analyze, and generate plans. Real-world automation needs governance, deterministic execution, validation, traceability, and recovery.",
+      "features": [
+        {
+          "icon": "✓",
+          "title": "Governance & Control",
+          "body": "Human approval, policy controls, and change preview."
+        },
+        {
+          "icon": "◎",
+          "title": "Integrity & Validation",
+          "body": "Controlled operations with verifiable outcomes."
+        },
+        {
+          "icon": "↻",
+          "title": "Traceability & Recovery",
+          "body": "Auditable activity, resilience, and recovery paths."
+        }
+      ]
+    },
+    "solutions": {
+      "kicker": "Solutions",
+      "title": "Intelligence for real-world workflows.",
+      "lead": "We apply AI and software engineering to practical business and operational challenges.",
+      "back": "All solutions",
+      "items": [
+        {
+          "icon": "⌕",
+          "name": "JobPipe",
+          "desc": "Intelligent job search automation—from discovery and qualification to tailored applications and tracking.",
+          "detailLead": "JobPipe tackles a core pain point of AI automation: AI can understand a business, generate plans, and execute tasks — but how do you ensure it never misoperates, never corrupts data, keeps every step traceable, verifies every result, and recovers when things go wrong?",
+          "features": [
+            "AI executor (Muse) paired with a deterministic engine — AI proposes, the engine enforces",
+            "Request tickets: every task is scoped and approved before execution",
+            "Execution receipts: verifiable proof of everything the AI did",
+            "Git rollback: any change can be reverted in one step",
+            "Web dashboard: full visibility into applications, status, and history",
+            "Intelligent matching and tailored applications, tracked end-to-end",
+            "Daily reconciliation: every application accounted for, nothing slips through",
+            "Resume versioning: know exactly which resume went to each application",
+            "Stuck-application alerts: immediate notice when something needs attention"
+          ],
+          "tag": "In Development",
+          "tagVariant": ""
+        },
+        {
+          "icon": "▦",
+          "name": "eZBook",
+          "desc": "Business management and scheduling for service-based businesses, including bookings and customer operations.",
+          "detailLead": "eZBook ends the daily chaos of service businesses: missed calls, double bookings, no-shows, and customer info scattered across notebooks and chat threads.",
+          "features": [
+            "24/7 online booking — customers book themselves, even at midnight",
+            "Automated reminders that cut no-shows",
+            "Customer profiles with full service history",
+            "Four languages (Chinese, English, Spanish, French) for diverse clientele",
+            "Simple $29/month membership — no commissions, no per-booking fees",
+            "Business directory listing to get discovered",
+            "Staff management: schedules, roles, and permissions per team member",
+            "Payment integration: deposits and balances collected at booking",
+            "Review engine: turn happy customers into public ratings"
+          ],
+          "tag": "Early Access",
+          "tagVariant": "mint"
+        },
+        {
+          "icon": "‹ ›",
+          "name": "DevFlow",
+          "desc": "AI software engineering workflows for planning, controlled code changes, validation, and review.",
+          "detailLead": "DevFlow answers the question every team asks about AI coding: generating code fast is easy — but how do you stay in control?",
+          "features": [
+            "Every AI change arrives as a proposal, never a surprise",
+            "AI-assisted planning breaks work into reviewable steps",
+            "Automated validation: tests and checks run before anything merges",
+            "Human review workflow — your team keeps final authority",
+            "Full audit trail: who approved what, when, and why",
+            "One-click rollback when reality disagrees with the plan",
+            "Scope guardrails: AI stays within the boundaries you set",
+            "Incremental delivery: small reviewable changes, no big-bang rewrites",
+            "Team analytics: see where AI accelerates and where humans add judgment"
+          ],
+          "tag": "In Development",
+          "tagVariant": "violet"
+        }
+      ]
+    },
+    "about": {
+      "kicker": "Why Murphy Code",
+      "title": "Deep engineering. Practical innovation.",
+      "lead": "Two decades of enterprise software engineering, distilled. Murphy Code brings the discipline of mission-critical systems to the intelligence age — building AI-driven platforms that are robust, reliable, and built to last.",
+      "pills": [
+        "Enterprise Software Architecture",
+        "Cloud-Native & Distributed Systems",
+        "DevOps & Platform Engineering",
+        "Custom Software & AI Engineering",
+        "Digital Transformation"
+      ]
+    },
+    "contact": {
+      "kicker": "Start a conversation",
+      "title": "Let's Build Something That Matters.",
+      "body": "Modernizing a system, building a product, or exploring AI automation? Let's discuss the challenge and the right way forward.",
+      "ctaPrimary": "Discuss an Engineering Project ↗",
+      "ctaSecondary": "Explore AI Automation ↗"
+    },
+    "footer": {
+      "rights": "© 2026 Murphy Code Innovations, LLC. All rights reserved.",
+      "tagline": "Software Engineering · AI Automation · Intelligent Solutions"
+    }
+  }
+}
