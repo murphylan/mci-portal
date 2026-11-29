@@ -7,4 +7,4 @@ export async function generateMetadata():Promise<Metadata>{
  const description=zh?"软件产品、企业定制开发与实用 AI 自动化解决方案。":"Software products, custom engineering and practical AI automation for businesses.";
  return {title,description,openGraph:{title,description,siteName:"Murphy Code Innovations",type:"website",locale:zh?"zh_CN":"en_US"},twitter:{card:"summary",title,description}};
 }
-export default function Home(){return <PortalHome/>;}
+export default function Home(){return <PortalHome locale="en"/>;}

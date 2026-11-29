@@ -14,5 +14,5 @@ export async function generateMetadata({params}:Props):Promise<Metadata>{
 export default async function Page({params}:Props){
  const {product}=await params;
  if(!valid(product)) notFound();
- return <ProductPage product={product}/>;
+ return <ProductPage product={product} locale="en"/>;
 }

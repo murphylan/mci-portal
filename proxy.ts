@@ -23,14 +23,6 @@ export function proxy(request: NextRequest) {
   const requestHeaders = new Headers(request.headers);
   requestHeaders.set("x-portal-locale", requestedLocale);
 
-  if (pathnameWithoutLocale !== pathname) {
-    const rewriteUrl = request.nextUrl.clone();
-    rewriteUrl.pathname = pathnameWithoutLocale;
-    return NextResponse.rewrite(rewriteUrl, {
-      request: { headers: requestHeaders },
-    });
-  }
-
   return NextResponse.next({
     request: { headers: requestHeaders },
   });
